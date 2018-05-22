@@ -4,7 +4,7 @@
 
 [Computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
 
-[Openbird](https://github.com/rhine3/lab-admin/wiki/OpenBird-developer-setup)
+[OpenBird](https://github.com/rhine3/lab-admin/wiki/OpenBird-setup)
 
 ***
 
