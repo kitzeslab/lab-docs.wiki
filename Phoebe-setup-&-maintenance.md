@@ -1,17 +1,15 @@
-# Setting up & maintaining `phoebe`
-
 If you ever have to trash the OS, you can use this document to reconfigure it.
 
 Just remember, trashing the OS will also trash any data--so make sure to unplug the external 
 hard drive to eliminate the risk of mistakes, and ensure there is a second copy of all
 data and backups on the cloud.
 
-## Initial setup
+# Initial setup
 
-### The basics
+## The basics
 Install Ubuntu 18.04 with a single administrator account, `kitzeslab`. **Do not add user accounts yet!**
        
-### Set up SSHing
+## Set up SSHing
 
 Install packages necessary for SSHing:
 
@@ -22,7 +20,7 @@ Then each user should follow
 [these instructions](https://gist.github.com/rhine3/5bd93ed0d3bb2cab6290e46e6dcb0627)
 to set up their easy SSHing
 
-### Python packages
+## Python packages
 Set up Anaconda/JupyterHub using 
 [these instructions](https://gist.github.com/rhine3/369ba7588091f8c5b3eb2214465bbe4d).
 
@@ -31,7 +29,7 @@ Install necessary Python packages using `conda`:
        $ conda install pymongo
       
 
-### Misc. packages
+## Misc. packages
 
 Linux packages:
 
@@ -39,7 +37,7 @@ Linux packages:
        $ sudo apt-get install mongodb
        $ sudo apt-get install filezilla
 
-### Setting up external hard drive
+## Setting up external hard drive
 
 Our external hard drive should mount automatically on startup.
 
@@ -63,7 +61,7 @@ Add the following line to `/etc/fstab`, separated by **tabs**
       UUID=3CB2CD7FB2CD3E60   /media/seagate ntfs  async,auto,rw   0  2
 
 
-### Enable firewall
+## Enable firewall
 
 One time only: enable firewall on startup 
 (only necessary to run if you ever randomly decide to disable the firewall--DON'T)
@@ -72,10 +70,10 @@ One time only: enable firewall on startup
 $ sudo ufw enable
 ```
 
-#### Figure out ip range
+### Figure out ip range
 While on VPN, run `ifconfig`: IP address on the VPN is utun1 (or whatever, maybe utun0, just depends)
 
-#### Allow computers on VPN to punch through firewall to various ports
+### Allow computers on VPN to punch through firewall to various ports
 
 /24 means any ipaddr from 0 to 255
 
@@ -85,7 +83,7 @@ $ sudo ufw allow from 10.195.77.0/24 to any port 27017 # exposing mongo from com
 $ sudo ufw allow from 10.195.77.0/24 to any port 8000 # exposing jupyterhub from computers on the VPN
 ```
 
-### Make a default profile
+## Make a default profile
 Make a backup of the current `/etc/profile`:
 ```
 cp /etc/profile ~/etc_profile.bak
@@ -103,9 +101,9 @@ done
 export PATH
 ```
 
-### Finally -- add user accounts
+## Finally -- add user accounts
 
-## Maintenance
+# Maintenance
 
 To update packages (i.e. whenever you log in and see 
 "X packages can be updated; X updates are security updates."
@@ -115,19 +113,19 @@ $ sudo apt-get update && sudo apt-get dist-upgrade
 ```
 
 
-### Monitor services
+## Monitor services
 
 Check whether our services (`mongodb`, `jupyter`, `ufw`) are running (UFW: "uncomplicated firewall")
 ```
 $ systemctl status <service>
 ```
 
-### Use virtual terminals
+## Use virtual terminals
 login manager runs from 1 (ctrl+alt+f1)
 
 visual interface runs from 2 (ctrl+alt+f2)
 
-### Sudo commands
+## Sudo commands
 
 Some commands, e.g. `pip`, aren't in our `sudo` path. For these types of commands, run:
 
@@ -135,7 +133,7 @@ Some commands, e.g. `pip`, aren't in our `sudo` path. For these types of command
 $ sudo $(which pip) <rest of command>
 ```
 
-### Data directory
+## Data directory
 
 Our data are stored in `/home/kitzeslab/Data/`. 
 
