@@ -14,9 +14,9 @@ $ mongo
 
 # `bash` commands
 
-## Moving collections around using dumps & loads
+## Moving collections around
 
-### Dumps
+### Dumping collection
 Dump a collection into the current directory:
 ```
 $ mongodump -d <db_name> -c <collection_name>
@@ -31,7 +31,7 @@ $ tar cvf <name>.tar.gz dump
 ```
 
 
-### Load
+### Loading / restoring a collection
 Will automatically try to load to a database & collection with the same name as the one it came from. 
 (Or you can specify a new collection name using `-d` and `-c`). If the collection already exists, the `mongorestore` will fail.
 
