@@ -1,4 +1,3 @@
-# Kitzes Lab: new lab member general setup
 
 ## Software to install
 
