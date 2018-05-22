@@ -1,8 +1,8 @@
-If you ever have to trash the OS, you can use this document to reconfigure it.
+If you ever have to trash `phoebe`'s OS, you can use this document to reconfigure it.
 
 Just remember, trashing the OS will also trash any data--so make sure to unplug the external 
 hard drive to eliminate the risk of mistakes, and ensure there is a second copy of all
-data and backups on the cloud.
+`/home/` directory data and backups on the cloud.
 
 # Initial setup
 
