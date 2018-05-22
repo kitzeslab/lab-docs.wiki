@@ -5,13 +5,11 @@ I was keeping all this information in a series of Gists, but that eventually got
 ## Table of contents
 
 #### Setup materials
-[General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
+* [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 
-[Computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
+* [Computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
 
-[Openbird (incomplete)](https://github.com/rhine3/lab-admin/wiki/OpenBird-developer-setup)
-
-***
+* [Openbird (incomplete)](https://github.com/rhine3/lab-admin/wiki/OpenBird-developer-setup)
 
 #### Reference & how-to guides
 
