@@ -16,6 +16,8 @@
 
 [MongoDB](https://github.com/rhine3/lab-admin/wiki/Using-Mongo)
 
+[R (external link)](https://mikoontz.github.io/data-carpentry-week/)
+
 ***
 
 #### Lab setup & maintenance
