@@ -1,10 +1,10 @@
 ## Initial setup (aka Gitting Started)
-Make sure you have git installed, etc.
+Make a GitHub account and make sure you have Git installed on your computer
 
 Make a folder for repositories in your home folder. I call mine `Repositories/`, with a capital R to match 
 the syntax of other directories in Linux, Mac, etc.
 
-### Set up user info
+### Configure user info
 
 ```
 $ git config --global user.email "tessa.rhinehart@gmail.com" 
