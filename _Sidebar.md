@@ -1,15 +1,21 @@
 ***
 
-#### New lab members
+#### Setup materials
 [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 
 [Computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
 
 [Openbird (incomplete)](https://github.com/rhine3/lab-admin/wiki/OpenBird-developer-setup)
 
+***
+
+#### Reference & how-to guides
+
 [Git (incomplete)](https://github.com/rhine3/lab-admin/wiki/How-to-use-Git)
 
 [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
+
+[MongoDB](https://github.com/rhine3/lab-admin/wiki/Using-Mongo)
 
 ***
 
