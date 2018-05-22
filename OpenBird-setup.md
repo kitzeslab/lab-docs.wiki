@@ -1,4 +1,4 @@
-Set up your own fork of `openbird`:
+# Set up your own fork of `openbird`:
 
 - `git clone <your fork>` into a nice directory, e.g. directory, e.g. `~/Repositories`
 - If the data you need aren't already saved on the laptop, put them in an accessible place
