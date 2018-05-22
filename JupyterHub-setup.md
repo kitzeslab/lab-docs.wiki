@@ -144,7 +144,7 @@ c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
 ```
 # Install R for JupyterHub
 
-I accidentally install Rstudio first so I'm going to uninstall the R that came installed with it:
+I had previously installed RStudio, so first I uninstall it and the R that came with it:
 
 ```
 $ sudo apt-get remove rstudio
@@ -154,6 +154,7 @@ $ sudo apt autoremove
 Now `$ which R` gives no response (after reloading the PATH), so we're ready to proceed.
 ```
 $ conda install -c r r
+$ conda install -c r r-irkernel 
 ```
 
 
