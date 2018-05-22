@@ -15,6 +15,8 @@ document.
 Because we have no sense of self-preservation, 
 we are just going to install Anaconda--and JupyterHub--
 on the `kitzeslab` administrator account.
+Note that this means any `conda` updates or installs 
+have to be done from the `kitzeslab` account.
 
 [Download Anaconda for Linux (Python 3.6 version)](https://www.anaconda.com/download/#linux) 
 and run the script to install it:
@@ -142,7 +144,8 @@ Specify its location by uncommenting and modifying the relevant line in the conf
 ```
 c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
 ```
-# Install R for JupyterHub
+
+## Install R for JupyterHub
 
 I had previously installed RStudio, so first I uninstall it and the R that came with it:
 
@@ -152,11 +155,13 @@ $ sudo apt autoremove
 ```
 
 Now `$ which R` gives no response (after reloading the PATH), so we're ready to proceed.
+Keep in mind that due to installing `conda` in the `kitzeslab` home directory, we need
+to be on the `kitzeslab` account to run these commands.
+
 ```
 $ conda install -c r r
 $ conda install -c r r-irkernel 
 ```
-
 
 
 # Additional information
