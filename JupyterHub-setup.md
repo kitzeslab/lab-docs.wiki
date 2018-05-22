@@ -1,5 +1,3 @@
-# Setting up JupyterHub as a service
-
 JupyterHub is a service that allows multiple users to run Jupyter Notebooks from one server. 
 This document describes how to install JupyterHub and its dependencies onto a machine running Ubuntu 18.04.
 
@@ -144,6 +142,20 @@ Specify its location by uncommenting and modifying the relevant line in the conf
 ```
 c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
 ```
+# Install R for JupyterHub
+
+I accidentally install Rstudio first so I'm going to uninstall the R that came installed with it:
+
+```
+$ sudo apt-get remove rstudio
+$ sudo apt autoremove
+```
+
+Now `$ which R` gives no response (after reloading the PATH), so we're ready to proceed.
+```
+$ conda install -c r r
+```
+
 
 
 # Additional information
