@@ -1,22 +1,22 @@
 ***
 
 #### New lab members
-[New lab member general setup](https://gist.github.com/rhine3/b2fac86fa5c731dca2645464de0cab55)
+[New lab member general setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 
-[New lab member computing setup](https://gist.github.com/rhine3/5bd93ed0d3bb2cab6290e46e6dcb0627)
+[New lab member computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
 
-[How to use Git (incomplete)](https://gist.github.com/rhine3/3a1e4589a3218f0c16be4924a12373ab)
+[How to use Git (incomplete)](https://github.com/rhine3/lab-admin/wiki/How-to-use-Git)
 
-[Forking openbird (incomplete)](https://gist.github.com/rhine3/c936de1ba248b317a6b77a5ff1f3ff9b)
+[Forking openbird (incomplete)](https://github.com/rhine3/lab-admin/wiki/OpenBird-developer-setup)
 
 [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
 
 ***
 
-#### Lab setup (techs only)
-[Phoebe setup (incomplete)](https://gist.github.com/rhine3/b41317eccf3357b1cfda93b82b16e8d8)
+#### Lab setup & maintenance
+[Phoebe](Phoebe setup & maintenance)
 
-[JupyterHub setup](https://gist.github.com/rhine3/369ba7588091f8c5b3eb2214465bbe4d)
+[JupyterHub](https://github.com/rhine3/lab-admin/wiki/JupyterHub-Setup)
 
 [Backup protocol](https://github.com/rhine3/lab-admin/wiki/Backup-protocol)
 
