@@ -21,8 +21,3 @@
 [Backup protocol (massively incorrect)](https://gist.github.com/rhine3/f6a174472398d51cfa5e3b8f2d3b10f0)
 
 ***
-
-#### Other
-[AudioMoth name convert](https://gist.github.com/rhine3/40e8f69181efe56c09d853cf55c920d5)
-
-[Things to change when I leave](https://gist.github.com/rhine3/33ed4b487d95c11ff715280e3cff3a91)
