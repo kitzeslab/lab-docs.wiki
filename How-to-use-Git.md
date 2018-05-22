@@ -1,6 +1,4 @@
-# Gitting Started
-
-## Initial setup
+## Initial setup (aka Gitting Started)
 Make sure you have git installed, etc.
 
 Make a folder for repositories in your home folder. I call mine `Repositories/`, with a capital R to match 
