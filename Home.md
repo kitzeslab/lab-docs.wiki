@@ -12,16 +12,11 @@ I was keeping all this information in a series of Gists, but that eventually got
 #### Reference & how-to guides
 
 * [Git (incomplete)](https://github.com/rhine3/lab-admin/wiki/How-to-use-Git)
-
 * [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
-
 * [MongoDB](https://github.com/rhine3/lab-admin/wiki/Using-Mongo)
-
 * [R (external link)](https://mikoontz.github.io/data-carpentry-week/)
 
 #### Lab setup & maintenance
 * [Phoebe](https://github.com/rhine3/lab-admin/wiki/Phoebe-setup-&-maintenance)
-
 * [JupyterHub](https://github.com/rhine3/lab-admin/wiki/JupyterHub-Setup)
-
 * [Backup protocol](https://github.com/rhine3/lab-admin/wiki/Backup-protocol)
