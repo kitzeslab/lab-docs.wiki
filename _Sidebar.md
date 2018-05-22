@@ -9,7 +9,7 @@
 
 [Forking openbird (incomplete)](https://gist.github.com/rhine3/c936de1ba248b317a6b77a5ff1f3ff9b)
 
-[Code style notes](https://gist.github.com/rhine3/80c3bdc64a7b58028531a1bfefda23e5)
+[Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
 
 ***
 
@@ -18,6 +18,6 @@
 
 [JupyterHub setup](https://gist.github.com/rhine3/369ba7588091f8c5b3eb2214465bbe4d)
 
-[Backup protocol (massively incorrect)](https://gist.github.com/rhine3/f6a174472398d51cfa5e3b8f2d3b10f0)
+[Backup protocol](https://github.com/rhine3/lab-admin/wiki/Backup-protocol)
 
 ***
