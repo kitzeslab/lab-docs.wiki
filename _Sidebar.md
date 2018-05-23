@@ -18,6 +18,8 @@
 
 [R (external link)](https://mikoontz.github.io/data-carpentry-week/)
 
+[Slurm](https://github.com/rhine3/lab-admin/wiki/Slurm)
+
 ***
 
 #### Lab setup & maintenance
