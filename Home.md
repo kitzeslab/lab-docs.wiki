@@ -15,6 +15,7 @@ I was keeping all this information in a series of Gists, but that eventually got
 * [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
 * [MongoDB](https://github.com/rhine3/lab-admin/wiki/Using-Mongo)
 * [R (external link)](https://mikoontz.github.io/data-carpentry-week/)
+* [Slurm](https://github.com/rhine3/lab-admin/wiki/Slurm)
 
 #### Lab setup & maintenance
 * [Phoebe](https://github.com/rhine3/lab-admin/wiki/Phoebe-setup-&-maintenance)
