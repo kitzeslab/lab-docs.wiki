@@ -20,3 +20,7 @@ I was keeping all this information in a series of Gists, but that eventually got
 * [Phoebe](https://github.com/rhine3/lab-admin/wiki/Phoebe-setup-&-maintenance)
 * [JupyterHub](https://github.com/rhine3/lab-admin/wiki/JupyterHub-Setup)
 * [Backup protocol](https://github.com/rhine3/lab-admin/wiki/Backup-protocol)
+
+#### Other
+
+* [Moth filename conversion script](https://github.com/rhine3/lab-admin/blob/master/scripts/moth-name-convert.md)
