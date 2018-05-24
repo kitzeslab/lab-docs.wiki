@@ -159,3 +159,7 @@ dr-xr-xr-x 7 kitzeslab kitzeslab 4096 May 15 22:21 moth-testing
 dr-xr-xr-x 2 kitzeslab kitzeslab 4096 May 15 18:32 MSD-0026-test
 dr-xr-xr-x 5 kitzeslab kitzeslab 4096 May 16 10:05 nips4b
 ```
+
+## Manage R
+
+Manage installation using R's package manager, through the R command line interpreter.
