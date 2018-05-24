@@ -1,27 +1,45 @@
 
 ## Software to install
 
-Programming software:
+Here is a list of software you may or may not need to install. Some of these are optional, i.e. they aren't required for working in the lab.
+
+  * [Zotero + browser connector](https://www.zotero.org/download/)
+  * Akamai, the Pitt software manager:
+  * Pulse Secure
+     - Log in to [my.pitt.edu](https://www.my.pitt.edu/)
+     - Click on "Software Download Service" in the right menu
+  * Skype for Business (same directions as above)
+  * Chrome (optional)
+
+If you want to do programming on your own computer, here are some suggested downloads for Mac, but they are optional. (You'll be able to SSH into our lab computer to program from it.)
+
 * (Mac) Python & module manager: [Anaconda/conda](https://conda.io/docs/user-guide/install/macos.html)
 * (Mac) Manage packages outside Python ecosystem: [HomeBrew](https://brew.sh/)
 * iTerm2
-* Pulse Secure 
 * Bash-it
 
-Miscellaneous software:
-  * Chrome
-  * Zotero + browser connector
-  * Akamai (Pitt software manager)
-  * Skype
+## Accounts to make
+
+If you haven't made these already, please do!
+  - A Google account for your preferred email address
+    * Go to Google.com > Sign in > Create account
+    * Click "Use my current email address instead"
+    * Fill in your information
+  - A Zotero account
+  - A Git account
+
+## Tutorials to follow
+
+After you've done the above, try the following to set up your computing resources, and to learn about or brush up on helpful computing tools.
+
+* Set up computing resources using our [manual](https://gist.github.com/rhine3/5bd93ed0d3bb2cab6290e46e6dcb0627)
+* Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
+* Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
 
 ## Other things to consider
-* Gmail forwarding & sending
-* Familiarize yourself with slurm (if you're using the CRC)
-* Set up computing resources using our [manual](https://gist.github.com/rhine3/5bd93ed0d3bb2cab6290e46e6dcb0627)
-* Make accounts if you haven't already:
-  * A google account for your Pitt email
-  * A Zotero account
-  * A git account
+
+* Set up Gmail forwarding & sending to/from your Pitt account
+* If you're using the CRC, familiarize yourself with `slurm`
 
 ## Things Justin or Tessa may have to set up:
 
