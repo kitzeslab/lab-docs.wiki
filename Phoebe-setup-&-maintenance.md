@@ -162,4 +162,10 @@ dr-xr-xr-x 5 kitzeslab kitzeslab 4096 May 16 10:05 nips4b
 
 ## Manage R
 
-Manage installation using R's package manager, through the R command line interpreter.
+Manage installation using R's package manager, through the R command line interpreter, e.g.:
+
+```
+$ R
+> install.packages("spatstat")
+> update.packages()
+```
