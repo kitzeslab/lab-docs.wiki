@@ -163,7 +163,11 @@ $ conda install -c r r
 $ conda install -c r r-irkernel 
 ```
 
-Manage installation using R's package manager, through the R command line interpreter.
+Manage installation using R's package manager, through the R command line interpreter:
+```
+$ R
+> install.packages("spatstat")
+```
 
 
 # Additional information
