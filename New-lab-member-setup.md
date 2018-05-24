@@ -7,7 +7,8 @@ Here is a list of software you may or may not need to install. Some of these are
   * Akamai, the Pitt software manager:
   * Pulse Secure
      - Log in to [my.pitt.edu](https://www.my.pitt.edu/)
-     - Click on "Software Download Service" in the right menu
+     - Click on "Software Download Service" in the right menu'
+     - Search for Pulse Secure
   * Skype for Business (same directions as above)
   * Chrome (optional)
 
