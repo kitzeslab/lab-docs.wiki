@@ -1,11 +1,10 @@
 # Time machine-like
 
-Back up:
-/home/
-/etc/
+This option is used to back up home folders (`/home`), 
+user settings (`/etc`), and
+service configurations (`/srv`).
 
 Use [Back In Time](https://github.com/bit-team/backintime)
-
 
 Install using
 ```
