@@ -20,7 +20,7 @@ I was keeping all this information in a series of Gists, but that eventually got
 #### Lab setup & maintenance
 * [Phoebe](https://github.com/rhine3/lab-admin/wiki/Phoebe-setup-&-maintenance)
 * [JupyterHub](https://github.com/rhine3/lab-admin/wiki/JupyterHub-Setup)
-* [Backup protocol](https://github.com/rhine3/lab-admin/wiki/Backup-protocol)
+* [Backups](https://github.com/rhine3/lab-admin/wiki/Backups)
 
 #### Other
 
