@@ -4,7 +4,16 @@ This option is used to back up home folders (`/home`),
 user settings (`/etc`), and
 service configurations (`/srv`).
 
-Use [Back In Time](https://github.com/bit-team/backintime)
+If we start storing important files elsewhere 
+(e.g. we could throw helpful bash scripts in `/usr/local`)
+this protocol should be updated to include those files.
+
+Right now, we're also storing a ton of extra data in our home
+folders... we may want to revise that as time goes on.
+
+### Setting up Back In Time
+We'll use [Back In Time](https://github.com/bit-team/backintime)
+for our incremental backups of home folders.
 
 Install using
 ```
