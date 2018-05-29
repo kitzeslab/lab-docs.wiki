@@ -101,6 +101,11 @@ done
 export PATH
 ```
 
+## Backups
+
+Follow the backup protocol!
+
+
 ## Finally -- add user accounts
 
 # Maintenance
