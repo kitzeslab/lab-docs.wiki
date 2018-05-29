@@ -27,7 +27,7 @@
 
 [JupyterHub](https://github.com/rhine3/lab-admin/wiki/JupyterHub-Setup)
 
-[Backup protocol](https://github.com/rhine3/lab-admin/wiki/Backup-protocol)
+[Backups](https://github.com/rhine3/lab-admin/wiki/Backups)
 
 ***
 
