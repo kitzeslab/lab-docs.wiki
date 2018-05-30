@@ -119,6 +119,12 @@ Fast-forward
 ```
 
 This could be a LOT of changes, depending on how much has happened upstream!
+Finally, merge these changes onto your remote.
+
+```
+$ git push
+```
+
 
 ## Submitting a pull request
 
