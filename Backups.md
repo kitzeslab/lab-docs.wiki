@@ -12,7 +12,9 @@ We just use Deja Dup, the standard backup manager for Ubuntu.
 It assumes that safety of data is paramount and that storage
 is cheap--which is true for us. 
 
-Deja Dup backs up to `/media/seagate/phoebe-backups/`
+Deja Dup backs up to `/media/seagate/phoebe-backups/`. 
+It is set to restore without a password, since we don't store
+any sensitive data on `phoebe`.
 
 # Box data backup
 # Recovery protocol
