@@ -8,22 +8,11 @@ If we start storing important files elsewhere
 (e.g. we could throw helpful bash scripts in `/usr/local`)
 this protocol should be updated to include those files.
 
-Right now, we're also storing a ton of extra data in our home
-folders... we may want to revise that as time goes on.
+We just use Deja Dup, the standard backup manager for Ubuntu.
+It assumes that safety of data is paramount and that storage
+is cheap--which is true for us. 
 
-### Setting up Back In Time
-We'll use [Back In Time](https://github.com/bit-team/backintime)
-for our incremental backups of home folders.
-
-**Install** using
-```
-sudo add-apt-repository ppa:bit-team/stable
-sudo apt-get update
-sudo apt-get install backintime-qt4
-```
-
-Set up backups:
-
+Deja Dup backs up to `/media/seagate/phoebe-backups/`
 
 # Box data backup
 # Recovery protocol
