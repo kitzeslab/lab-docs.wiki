@@ -15,12 +15,15 @@ folders... we may want to revise that as time goes on.
 We'll use [Back In Time](https://github.com/bit-team/backintime)
 for our incremental backups of home folders.
 
-Install using
+**Install** using
 ```
 sudo add-apt-repository ppa:bit-team/stable
 sudo apt-get update
 sudo apt-get install backintime-qt4
 ```
+
+Set up backups:
+
 
 # Box data backup
 # Recovery protocol
