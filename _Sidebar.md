@@ -1,5 +1,5 @@
 
-[Home](https://github.com/rhine3/lab-admin/wiki)
+* [Home](https://github.com/rhine3/lab-admin/wiki)
 
 
 #### Setup materials
