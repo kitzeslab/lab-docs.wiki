@@ -5,8 +5,6 @@
 
 [Computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
 
-[OpenBird setup](https://github.com/rhine3/lab-admin/wiki/OpenBird-setup)
-
 ***
 
 #### Reference & how-to guides
