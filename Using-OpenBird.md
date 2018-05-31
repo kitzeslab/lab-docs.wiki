@@ -1,7 +1,9 @@
-### Set up the repository (see GitHub instructions)
-### Put your data somewhere
+### 1. Set up the repository (see GitHub instructions)
+### 2. Put your data somewhere
 
-### Make a new .ini file. 
+You will also have to make a `.csv` listing of your files--see below for more information about that.
+
+### 3. Make a new .ini file. 
 
 Some guidance on how to make this:
 
