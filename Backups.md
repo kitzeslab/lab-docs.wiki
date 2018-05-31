@@ -40,6 +40,7 @@ And add this line to it (note that since this is in `root`'s crontab, `sudo` is 
 0 0 * * * duplicity --verbosity 8 --no-encryption --include-filelist /usr/local/scripts/globbing-filelist.txt / file:///media/seagate/phoebe-backup/ > /home/kitzeslab/dup-dump.txt
 ```
 
+# TODO: full backup--monthly?
 
 
 # Box data backup
