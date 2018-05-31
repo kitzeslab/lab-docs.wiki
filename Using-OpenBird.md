@@ -14,11 +14,22 @@ The .ini file specifies what database will be created or used. Within that datab
 
 Be careful you're not overwriting someone else's data--try to pick unique and descriptive names for your DBs and collections. Other than that, a general naming convention: one project should be contained within one database, but different aspects or versions of that project can be put in different collections within that database. 
 
-#### 4. Where are your data?
+#### Where are your data?
 The `data_dir` is the directory in which your raw data are located. There may be subdirectories beneath it that subdivide the data, but the data are in there somewhere! 
 
 If you want something to happen, you also have to specify one of the following .csv files: `train_file`, `test_file`, `validate_file`, or `predict_file`. 
 
 The first column of this file must contain the paths of all files you're analyzing. Furthermore, these paths must be relative to `data_dir`. Different files have different specifications, for instance a `train_file` contains labels--check out `/home/kitzeslab/Data/nips4b/train.csv` for an example.
 
-### Check the results (see MongoDB instructions)
+### 4. Check the results 
+
+Use these functions on MongoDB to make sure everything worked alright:
+
+```
+$ mongo
+> show dbs
+> use <your db name here>
+> db.<your collection name here>.stats()
+```
+
+Note that if your collection name includes a hyphen, you need to use `db.getCollection('<your collection name>').stats()`.
