@@ -1,12 +1,9 @@
 # Time machine-like
 
 This option is used to back up home folders (`/home`), 
-user settings (`/etc`), and
-service configurations (`/srv`).
-
-If we start storing important files elsewhere 
-(e.g. we could throw helpful bash scripts in `/usr/local`)
-this protocol should be updated to include those files.
+user settings (`/etc`), 
+service configurations (`/srv`), 
+and helpful scripts (`/usr/local/scripts`)
 
 We just use `duplicity`, an incremental backup manager that comes with Ubuntu.
 It assumes that safety of data is paramount and that storage
@@ -23,6 +20,7 @@ TODO: make the globbing filelist
 + /home/ 
 + /etc/ 
 + /srv/ 
++ /usr/local/scripts/
 - **
 ```
 
