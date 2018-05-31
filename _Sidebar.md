@@ -4,6 +4,7 @@
 ***
 
 #### Setup materials
+
 [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 
 [Computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
