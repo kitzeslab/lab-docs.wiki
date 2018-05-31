@@ -7,7 +7,6 @@ I was keeping all this information in a series of Gists, but that eventually got
 #### Setup materials
 * [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 * [Computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
-* [OpenBird setup](https://github.com/rhine3/lab-admin/wiki/OpenBird-setup)
 
 #### Reference & how-to guides
 
