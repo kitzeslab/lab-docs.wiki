@@ -17,10 +17,7 @@ I was keeping all this information in a series of Gists, but that eventually got
 * [R (external link)](https://mikoontz.github.io/data-carpentry-week/)
 * [Slurm](https://github.com/rhine3/lab-admin/wiki/Slurm)
 
-#### Lab setup & maintenance
-* [JupyterHub](https://github.com/rhine3/lab-admin/wiki/JupyterHub-Setup)
-* [Backups](https://github.com/rhine3/lab-admin/wiki/Backups)
-
 #### Other
 
+* [Backups](https://github.com/rhine3/lab-admin/wiki/Backups)
 * [Moth filename conversion script](https://github.com/rhine3/lab-admin/blob/master/scripts/moth-name-convert.md)
