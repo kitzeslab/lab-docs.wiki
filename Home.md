@@ -10,7 +10,7 @@ I was keeping all this information in a series of Gists, but that eventually got
 
 #### Reference & how-to guides
 
-* [Git & Github](https://github.com/rhine3/lab-admin/wiki/How-to-use-Git)
+* [Using Git](https://github.com/rhine3/lab-admin/wiki/Using-Git)
 * [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
 * [MongoDB](https://github.com/rhine3/lab-admin/wiki/Using-Mongo)
 * [R (external link)](https://mikoontz.github.io/data-carpentry-week/)
