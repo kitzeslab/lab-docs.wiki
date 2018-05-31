@@ -10,7 +10,7 @@
 
 #### Reference & how-to guides
 
-[Git & GitHub](https://github.com/rhine3/lab-admin/wiki/How-to-use-Git)
+[Git & GitHub](https://github.com/rhine3/lab-admin/wiki/Using-Git)
 
 [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
 
