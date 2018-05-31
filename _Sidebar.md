@@ -1,3 +1,4 @@
+[Home](https://github.com/rhine3/lab-admin/wiki)
 
 #### Setup materials
 [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
