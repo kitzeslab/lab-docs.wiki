@@ -1,6 +1,3 @@
-#### 
-
-* [Home](https://github.com/rhine3/lab-admin/wiki)
 
 
 #### Setup materials
@@ -17,5 +14,6 @@
 
 #### Other
 
+* [Home](https://github.com/rhine3/lab-admin/wiki)
 * [Backup protocol (outdated!)](https://github.com/rhine3/lab-admin/wiki/Backups)
 * [Moth filename conversion](https://github.com/rhine3/lab-admin/blob/master/scripts/moth-name-convert.md)
