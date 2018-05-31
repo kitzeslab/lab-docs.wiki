@@ -44,7 +44,9 @@ After you've done the above, try the following to set up your computing resource
 
 ## Things Justin or Tessa may have to set up:
 
-You might not need access to all of these things, but here's a list of some things we might want to consider. 
+You might not need all of these things, but here's a list of some things we might want to consider. 
+
+Get you something interesting to read
 
 Make you an account for:
 * Phoebe
