@@ -18,7 +18,6 @@ I was keeping all this information in a series of Gists, but that eventually got
 * [Slurm](https://github.com/rhine3/lab-admin/wiki/Slurm)
 
 #### Lab setup & maintenance
-* [Phoebe](https://github.com/rhine3/lab-admin/wiki/Phoebe-setup-&-maintenance)
 * [JupyterHub](https://github.com/rhine3/lab-admin/wiki/JupyterHub-Setup)
 * [Backups](https://github.com/rhine3/lab-admin/wiki/Backups)
 
