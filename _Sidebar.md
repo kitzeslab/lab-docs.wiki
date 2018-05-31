@@ -23,7 +23,6 @@
 ***
 
 #### Lab setup & maintenance
-[Phoebe](https://github.com/rhine3/lab-admin/wiki/Phoebe-setup-&-maintenance)
 
 [JupyterHub](https://github.com/rhine3/lab-admin/wiki/JupyterHub-Setup)
 
