@@ -21,7 +21,13 @@ If you want something to happen, you also have to specify one of the following .
 
 The first column of this file must contain the paths of all files you're analyzing. Furthermore, these paths must be relative to `data_dir`. Different files have different specifications, for instance a `train_file` contains labels--check out `/home/kitzeslab/Data/nips4b/train.csv` for an example.
 
-### 4. Check the results 
+### 4. Preprocess & check the results 
+
+Here's an example preprocessing command, run from within the directory that contains `openbird.py`.
+
+```
+$ ./openbird.py spect_gen -i detections.ini
+```
 
 Use these functions on MongoDB to make sure everything worked alright:
 
@@ -33,3 +39,5 @@ $ mongo
 ```
 
 Note that if your collection name includes a hyphen, you need to use `db.getCollection('<your collection name>').stats()`.
+
+### 5. Use the results
