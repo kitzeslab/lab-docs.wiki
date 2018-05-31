@@ -11,6 +11,7 @@
 * [MongoDB](https://github.com/rhine3/lab-admin/wiki/Using-Mongo)
 * [R (external link)](https://mikoontz.github.io/data-carpentry-week/)
 * [Slurm](https://github.com/rhine3/lab-admin/wiki/Slurm)
+* [Using OpenBird](https://github.com/rhine3/lab-admin/wiki/Using-OpenBird)
 
 #### Other
 
