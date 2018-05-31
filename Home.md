@@ -19,4 +19,4 @@ I was keeping all this information in a series of Gists, but that eventually got
 #### Other
 
 * [Backup protocol (outdated!)](https://github.com/rhine3/lab-admin/wiki/Backups)
-* [Moth filename conversion script](https://github.com/rhine3/lab-admin/blob/master/scripts/moth-name-convert.md)
+* [Moth filename conversion](https://github.com/rhine3/lab-admin/blob/master/scripts/moth-name-convert.md)
