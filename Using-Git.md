@@ -2,8 +2,10 @@
 ## Initial setup
 Make a GitHub account and make sure you have Git installed on your computer
 
-Make a folder for repositories in your home folder. I call mine `Repositories/`, with a capital R to match 
-the syntax of other directories in Linux, Mac, etc.
+Make a folder for repositories in your home folder on whatever place you're setting up Git--for instance, you'll probably want to set up some repositories on `phoebe`. 
+
+I call my repo folder `~/Repositories` with a capital R to match 
+the syntax of other user home directories in Linux, Mac, etc.
 
 ## Learn the basics
 
@@ -12,34 +14,41 @@ Read [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you are
 # Our lab workflow
 ## Forking OpenBird
 
-- `git clone <your fork>` into a nice directory, e.g. directory, e.g. `~/Repositories`
-- If the data you need aren't already saved on the laptop, put them in an accessible place
-- Get all of the necessary packages:
+Create a fork of OpenBird by forking either Tessa's or Barry's repository. (If you're not sure which one to fork, ask Tessa.)
 
-      $ sudo apt-get install libsamplerate0 libsamplerate0-dev
-      $ sudo $(which pip) install git+https://github.com/gregorias/samplerate
-
-  While inside the repo dir, e.g. `~/Repositories/openbird`:
-
-      $ sudo $(which pip) install -r requirements.txt
-- Obviously need to have mongo running...
-
-
-### TODO
-
-## Cloning a repository online
 Go to the repository's main page and click the green "clone or download" button.
 Copy the URL.
 
-Switch into the directory where you store your repositories, then clone the repository:
+Clone the repository locally into your preferred directory, e.g. `~/Repositories`:
 
 ```
-$ cd ~/Repositories
-$ git clone https://github.com/rhine3/openbird.git
+cd ~/Repositories
+git clone https://URL-to-your-fork
 ```
 
-## Maintaining your repositories
-To commit to your own repositories
+### Setup not on `phoebe`
+The next steps are already complete on `phoebe`, and don't need to be redone. If you are setting up OpenBird on another computer, these steps should help you finish up the setup.
+
+#### Installing packages
+OpenBird has some dependencies that you'll need to get. These are already installed on `phoebe`, but 
+
+```
+$ sudo apt-get install libsamplerate0 libsamplerate0-dev
+$ sudo $(which pip) install git+https://github.com/gregorias/samplerate
+```
+
+And move inside the repo dir, e.g. `~/Repositories/openbird`, to install the other requirements
+
+```
+$ sudo $(which pip) install -r requirements.txt
+```
+
+#### Odds & ends
+
+You'll need to have MongoDB running on your instance as well. See the guide to that if you have trouble with it
+
+Make sure you save your data to an accessible place on your laptop (i.e. somewhere with fast read & write speeds, if you're planning on doing big analyses!).
+
 
 ## Maintaining forked repositories
 If you want to contribute to a larger project, you will typically fork the project
