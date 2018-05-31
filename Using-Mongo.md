@@ -3,7 +3,8 @@ Mongo is a nesting structure: many collections can lie within a single database
 
 ```
 $ mongo
-> help
+> help # help for large-scale Mongo methods
+> db.help() # help for methods to manage DBs
 > show dbs # view all databases
 > use <db name> # use a databse
 > db.getCollectionNames() # get collection names while using a database
