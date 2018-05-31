@@ -9,7 +9,7 @@ the syntax of other user home directories in Linux, Mac, etc.
 
 ## Learn the basics
 
-Read [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you are a first-time user, or need a refresher on how to use Git.
+Follow [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you are a first-time user, or need a refresher on how to use Git.
 
 # Our lab workflow
 ## Forking OpenBird
