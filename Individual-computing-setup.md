@@ -12,14 +12,9 @@ To SSH,
    
 2. SSH into `phoebe` with your username, e.g.:
 
-        ssh tessa@phoebe.bio.pitt.edu
-        
-   If you'd prefer to use the actual IP address, use this command:
-
-        ssh tessa@136.142.224.227
+        ssh username@phoebe.bio.pitt.edu
 
 3. Enter your password for your account on `phoebe` when prompted.
-
 
 ## Configuring an SSH alias
 If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log in with the command `ssh phoebe`.
@@ -28,14 +23,14 @@ If the idea of typing in a long address every time you SSH doesn't excite you, i
 
         nano ~/.ssh/config
 
-2. Insert these lines with your own Pitt username after `User`. Note that each indented line must be tabbed, not spaced
+2. Insert these lines with your own Phoebe username after `User`. Note that each indented line must be tabbed, not spaced
 
         Host phoebe
                 HostName %h.bio.pitt.edu
                 ForwardX11 yes
                 ForwardX11Trusted yes
                 Compression yes
-                User tessa
+                User username
 
 
 3. Now write your file and exit back to the terminal.
@@ -65,7 +60,7 @@ The [Center for Research Computing](https://crc.pitt.edu/) has several clusters.
 
 2. SSH with your Pitt username at `h2p.crc.pitt.edu`, e.g.:
 
-        ssh ter38@h2p.crc.pitt.edu
+        ssh abc123@h2p.crc.pitt.edu
 
 3. Enter your Pitt password when prompted.
 
@@ -76,7 +71,7 @@ The [Center for Research Computing](https://crc.pitt.edu/) has several clusters.
                 ForwardX11 yes
                 ForwardX11Trusted yes
                 Compression yes
-                User ter38        
+                User abc123        
 
 ## Configuring cluster account
 Actually accessing the computing nodes requires that you set up another key in your home folder at `h2p.crc.pitt.edu`. 
@@ -97,4 +92,4 @@ Lastly, set yourself up a storage directory on the cluster.
 
 4. Make a personal storage directory with your Pitt username within `/zfs1/jkitzes`
 
-        mkdir /zfs1/jkitzes/user123
+        mkdir /zfs1/jkitzes/abc123
