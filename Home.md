@@ -8,7 +8,7 @@ I was keeping all this information in a series of Gists, but that eventually got
 * [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 * [Computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
 
-#### Reference & how-to guides
+#### Reference
 
 * [Using Git](https://github.com/rhine3/lab-admin/wiki/Using-Git)
 * [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
