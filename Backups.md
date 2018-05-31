@@ -33,7 +33,7 @@ To make this command run frequently, edit the root's `cron` job:
 sudo crontab -e
 ```
 
-And add this line to it:
+And add this line to it (note that since this is in `root`'s crontab, `sudo` is not required):
 
 ```
 # Back up our lab's data at 12AM daily
