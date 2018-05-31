@@ -11,7 +11,7 @@
 
 ***
 
-#### Reference & how-to guides
+#### Reference
 
 [Using Git](https://github.com/rhine3/lab-admin/wiki/Using-Git)
 
