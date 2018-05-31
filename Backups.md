@@ -24,8 +24,22 @@ is cheap--which is true for us.
 The command:
 
 ```
-sudo duplicity --verbosity 8 --no-encryption --include-globbing-filelist /path/to/filelist!!! / file:///media/seagate/phoebe-backup/ > /home/kitzeslab/dup-dump.txt
+sudo duplicity --verbosity 8 --no-encryption --include-filelist /usr/local/scripts/globbing-filelist.txt / file:///media/seagate/phoebe-backup/ > /home/kitzeslab/dup-dump.txt
 ```
+
+To make this command run frequently, edit the root's `cron` job:
+
+```
+sudo crontab -e
+```
+
+And add this line to it:
+
+```
+# Back up our lab's data at 12AM daily
+0 0 * * * duplicity --verbosity 8 --no-encryption --include-filelist /usr/local/scripts/globbing-filelist.txt / file:///media/seagate/phoebe-backup/ > /home/kitzeslab/dup-dump.txt
+```
+
 
 
 # Box data backup
