@@ -27,6 +27,6 @@
 
 #### Other
 
-[Backups](https://github.com/rhine3/lab-admin/wiki/Backups)
+[Backup protocol (outdated!)](https://github.com/rhine3/lab-admin/wiki/Backups)
 
 [Moth filename conversion script](https://github.com/rhine3/lab-admin/blob/master/scripts/moth-name-convert.md)
