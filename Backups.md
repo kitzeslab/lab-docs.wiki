@@ -12,6 +12,7 @@ The list of directories to save is itself saved in `/usr/local/scripts/globbing-
 + /home/ 
 + /etc/ 
 + /srv/ 
++ /root/
 + /usr/local/scripts/
 - **
 ```
