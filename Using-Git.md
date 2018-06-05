@@ -64,7 +64,7 @@ upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 ```
 
 # External setup 
-The next steps are already complete on `phoebe`, and don't need to be redone unless you're planning to run the code on another computer. If you're not running OpenBird on a computer other than `phoebe`, skip to the "Maintaining forked repositories" section. 
+The next steps are already complete on `phoebe`, and don't need to be redone unless you're planning to run the code on another computer. If you're not running OpenBird on a computer other than `phoebe`, you can skip this section.
 
 #### Installing packages
 OpenBird has some dependencies that you'll need to get. These are already installed on `phoebe`, but 
