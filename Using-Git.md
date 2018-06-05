@@ -1,14 +1,9 @@
 Table of contents:
-
-[Initial setup](#initial-setup)
-
-[Forking OpenBird](#forking-openbird)
-
-[Setup not on `phoebe](#external-setup)
-
-[Pull upstream changes](#pull-upstream)
-
-[Branches and pull requests](#branches-and-pull-requests)
+* [Initial setup](#initial-setup)
+* [Forking OpenBird](#forking-openbird)
+* [Set up OpenBird](#external-setup)
+* [Pull upstream changes](#pull-upstream)
+* [Branches and pull requests](#branches-and-pull-requests)
 
 
 
