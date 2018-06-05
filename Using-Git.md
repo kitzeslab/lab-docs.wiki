@@ -1,7 +1,8 @@
 Table of contents:
 [Initial setup](#initial-setup)
 
-# Initial setup (#initial-setup)
+(#initial-setup)
+# Initial setup
 Make a GitHub account and make sure you have Git installed on your computer
 
 Make a folder for repositories in your home folder on whatever place you're setting up Git--for instance, you'll probably want to set up some repositories on `phoebe`. 
