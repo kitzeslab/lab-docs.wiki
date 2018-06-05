@@ -1,4 +1,4 @@
-# Table of contents:
+# Table of contents
 * [Initial setup](#initial-setup)
 * [Forking a repository](#forking-a-repository)
 * [Set up OpenBird on a computer other than `phoebe`](#external-setup)
@@ -9,6 +9,7 @@
 
 # Initial setup
 [back to top](#table-of-contents)
+
 Make a GitHub account and make sure you have Git installed on your computer
 
 Make a folder for repositories in your home folder on whatever place you're setting up Git--for instance, you'll probably want to set up some repositories on `phoebe`. 
@@ -23,6 +24,7 @@ Follow [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you a
 Our lab workflow is called the fork-pull request workflow. For a quick reference to this style of using Git, see [here](https://github.com/susam/gitpr). A more detailed reference follows below.
 
 # Forking a repository
+[back to top](#table-of-contents)
 
 The fork-pull workflow starts with a fork. For our lab projects, you'll create a fork of OpenBird by forking either Tessa's or Barry's repository. (If you're not sure which one to fork, ask Tessa.) 
 
@@ -65,6 +67,8 @@ upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 ```
 
 # External setup 
+[back to top](#table-of-contents)
+
 The next steps are already complete on `phoebe`, and don't need to be redone unless you're planning to run the code on another computer. If you're not running OpenBird on a computer other than `phoebe`, you can skip this section.
 
 #### Installing packages
@@ -89,6 +93,7 @@ Make sure you save your data to an accessible place on your laptop (i.e. somewhe
 
 
 # Pull upstream changes
+[back to top](#table-of-contents)
 
 (Adapted from [this article](https://help.github.com/articles/syncing-a-fork/).)
 You will likely want to keep your project up-to-date with the upstream, as it may include helpful bug fixes and features. 
@@ -154,6 +159,7 @@ $ git push
 
 
 # Branches and pull requests
+[back to top](#table-of-contents)
 
 If you're working on an ongoing bug fix or new feature implementation, use a separate, descriptively named branch. 
 This helps to:
