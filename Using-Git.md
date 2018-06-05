@@ -1,7 +1,7 @@
 Table of contents:
 [Initial setup](#initial-setup)
+[Forking OpenBird](#forking-openbird)
 
-(#initial-setup)
 # Initial setup
 Make a GitHub account and make sure you have Git installed on your computer
 
@@ -16,7 +16,7 @@ Follow [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you a
 
 Our lab workflow is called the fork-pull request workflow. For a quick reference to this style of using Git, see [here](https://github.com/susam/gitpr). A more detailed reference follows below.
 
-# Forking OpenBird (#fork)
+# Forking OpenBird
 
 Create a fork of OpenBird by forking either Tessa's or Barry's repository. (If you're not sure which one to fork, ask Tessa.) 
 
