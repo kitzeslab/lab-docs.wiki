@@ -31,11 +31,15 @@ If you haven't made these already, please do!
 
 ## Tutorials to follow
 
+** Folks using computing resources:**
 After you've done the above, try the following to set up your computing resources, and to learn about or brush up on helpful computing tools.
 
 * Set up computing resources using our [manual](https://gist.github.com/rhine3/5bd93ed0d3bb2cab6290e46e6dcb0627)
 * Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
 * Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
+
+** Folks who will be out in the field:**
+Read the Field Safety Manual in the Google Drive folder.
 
 ## Other things to consider
 
