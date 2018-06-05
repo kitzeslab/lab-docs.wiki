@@ -1,6 +1,16 @@
 Table of contents:
+
 [Initial setup](#initial-setup)
+
 [Forking OpenBird](#forking-openbird)
+
+[Setup not on `phoebe](#external-setup)
+
+[Pull upstream changes](#pull-upstream)
+
+[Branches and pull requests](#branches-and-pull-requests)
+
+
 
 # Initial setup
 Make a GitHub account and make sure you have Git installed on your computer
@@ -58,7 +68,7 @@ upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
 upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 ```
 
-# Setup not on `phoebe`: (#external-setup)
+# External setup 
 The next steps are already complete on `phoebe`, and don't need to be redone unless you're planning to run the code on another computer. If you're not running OpenBird on a computer other than `phoebe`, skip to the "Maintaining forked repositories" section. 
 
 #### Installing packages
@@ -82,7 +92,7 @@ You'll need to have MongoDB running on your instance as well. See the guide to t
 Make sure you save your data to an accessible place on your laptop (i.e. somewhere with fast read & write speeds, if you're planning on doing big analyses!).
 
 
-# Pull upstream changes (#pull-upstream)
+# Pull upstream changes
 
 (Adapted from [this article](https://help.github.com/articles/syncing-a-fork/).)
 You will likely want to keep your project up-to-date with the upstream, as it may include helpful bug fixes and features. 
@@ -147,7 +157,7 @@ $ git push
 ```
 
 
-# Submitting a pull request (#pull-request)
+# Branches and pull requests
 
 If you're working on an ongoing bug fix or new feature implementation, use a separate, descriptively named branch. 
 This helps to:
