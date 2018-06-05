@@ -211,3 +211,5 @@ $ git branch -D <branch_name>
 # delete remote branch
 $ git push -d origin <branch_name>
 ```
+
+[back to top](#table-of-contents)
