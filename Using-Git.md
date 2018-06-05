@@ -2,7 +2,7 @@
 * [Initial setup](#initial-setup)
 * [Forking a repository](#forking-a-repository)
 * [Set up OpenBird on a computer other than `phoebe`](#external-setup)
-* [Pull upstream changes](#pull-upstream)
+* [Pull upstream changes](#pull-upstream-changes)
 * [Branches and pull requests](#branches-and-pull-requests)
 
 
