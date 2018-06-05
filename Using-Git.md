@@ -149,33 +149,55 @@ $ git push
 
 ## Submitting a pull request
 
-If this is an ongoing bug fix or new feature implementation, use a separate, descriptively named branch. 
-This helps:
+If you're working on an ongoing bug fix or new feature implementation, use a separate, descriptively named branch. 
+This helps to:
 * Keep track of all the changes happening in one project
 * Allow for testing of the feature/fix while keeping a standard version of the code around
 
-This command will switch to that branch, making it if it's not already made:
+#### 0. Check what branch you're on
+
+This checks the available branches and lets you know which one you're on.
 
 ```
-$ git checkout -b <branch_name>
+$ git branch
 ```
 
 
-(Use `git branch` to check the available branches and which one you're currently on, if you're not sure.)
+#### 1. Create a branch and/or switch to it
 
+```
+# Create and switch to branch
+$ git checkout -b <new_branch_name>
+
+# OR: switch to a branch that's already created
+$ git checkout <branch_name>
+```
+
+
+#### 2. Add relevant changes 
 Then add the changes that are relevant to that branch and commit them with 
 a descriptive message.
 
 ```
-git add <files_you_modified>
-git commit -m "<descriptive_message>"
+$ git add <files_you_modified>
+$ git commit -m "<descriptive_message>"
+
+# push while signifying origin was the branch
+$ git push origin <branch_name>
 ```
 
-Finally, push while signifying the origin was the aforementioned branch.
-```
-git push origin <branch_name>
-```
+#### 3. Submit pull request
+Then go to your repository on GitHub, switch to the branch using the drop-down menu, and submit the pull request.
 
-Then go to your fork and submit the PR.
+#### 4. Delete pull request after merge
+Once the pull request is merged, you can delete your feature branch:
 
-Once the feature is complete or the bug is fixed, you can delete your feature branch.
+```
+$ git checkout master
+
+# delete local branch
+$ git branch -D <branch_name>
+
+# delete remote branch
+$ git push -d origin <branch_name>
+```
