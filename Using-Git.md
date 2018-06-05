@@ -1,4 +1,4 @@
-Table of contents:
+# Table of contents:
 * [Initial setup](#initial-setup)
 * [Forking a repository](#forking-a-repository)
 * [Set up OpenBird on a computer other than `phoebe`](#external-setup)
@@ -8,6 +8,7 @@ Table of contents:
 
 
 # Initial setup
+[back to top](#table-of-contents)
 Make a GitHub account and make sure you have Git installed on your computer
 
 Make a folder for repositories in your home folder on whatever place you're setting up Git--for instance, you'll probably want to set up some repositories on `phoebe`. 
