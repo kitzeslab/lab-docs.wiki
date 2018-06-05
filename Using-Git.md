@@ -1,5 +1,5 @@
 Table of contents:
-(Initial setup)[#initial-setup]
+[Initial setup](#initial-setup)
 
 # Initial setup (#initial-setup)
 Make a GitHub account and make sure you have Git installed on your computer
