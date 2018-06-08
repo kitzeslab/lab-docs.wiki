@@ -5,10 +5,12 @@ Here is a list of software you may or may not need to install. Some of these are
 
   * [Zotero + browser connector](https://www.zotero.org/download/)
   * Akamai, the Pitt software manager:
-  * Pulse Secure
+  * Pulse Secure (Pitt students & staff)
      - Log in to [my.pitt.edu](https://www.my.pitt.edu/)
      - Click on "Software Download Service" in the right menu'
      - Search for Pulse Secure
+  * Pulse Secure (temporary employees)
+     - Grab from [this link](http://technology.pitt.edu/software/pulse-client-installers)
   * Skype for Business (same directions as above)
   * Chrome (optional)
 
