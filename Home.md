@@ -6,7 +6,7 @@ I was keeping all this information in a series of Gists, but that eventually got
 
 #### Setup materials
 * [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
-* [Computing setup](https://github.com/rhine3/lab-admin/wiki/Individual-computing-setup)
+* [Computing setup](https://github.com/rhine3/lab-admin/wiki/Computing-setup)
 
 #### Reference
 
