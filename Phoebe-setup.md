@@ -20,12 +20,12 @@ Install packages necessary for SSHing:
 Search for other packages using `apt search <package name>` 
 
 Then each user can follow 
-[these instructions](https://gist.github.com/rhine3/5bd93ed0d3bb2cab6290e46e6dcb0627)
+[these instructions](https://github.com/rhine3/lab-docs/wiki/Computing-setup)
 to set up easy SSH
 
 ### Python packages
 Set up Anaconda/JupyterHub using 
-[these instructions](https://gist.github.com/rhine3/369ba7588091f8c5b3eb2214465bbe4d).
+[these instructions](https://github.com/rhine3/lab-docs/wiki/JupyterHub-setup).
 
 Install necessary Python & R packages using `conda`:
 
