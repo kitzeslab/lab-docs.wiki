@@ -3,6 +3,7 @@
 #### Setup materials
 * [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 * [Computing setup](https://github.com/rhine3/lab-admin/wiki/Computing-setup)
+* [Phoebe setup](https://github.com/rhine3/lab-docs/wiki/Phoebe-setup)
 
 #### Reference
 
