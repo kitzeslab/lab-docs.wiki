@@ -29,6 +29,19 @@ Add shortcut (Ctrl + Option + T) to open iTerm2:
 
 Move all `.dmg`s and other download files to trash!
 
+### JupyterHub
+* After installing Anaconda (link above), verify location of Python:
+    $ which python
+    /anaconda3/bin/python
+
+# TODO: maybe need to install xcode?
+
+* Update conda: `$ conda update -n base conda`
+* Install dependencies: `$ brew install node`
+* Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
+* Install JupyterHub: `$ conda install -c conda-forge jupyterhub`
+* Install Jupyter Notebook (to run servers locally): `$ conda install notebook`
+
 ### Misc. packages
 
 Homebrew packages:
