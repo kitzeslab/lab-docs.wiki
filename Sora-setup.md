@@ -10,7 +10,8 @@ Start with a single administrator account, `kitzeslab`.
 [Homebrew](https://brew.sh/)
 
 [iTerm2](https://www.iterm2.com/)
---> Add shortcut (Ctrl + Option + T) to open terminal:
+
+Add shortcut (Ctrl + Option + T) to open iTerm2:
 * Open Automator
 * File > New > Service > Choose
 * At the top of Automator's editor, choose "no input" and "any application"
