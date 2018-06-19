@@ -113,8 +113,24 @@ c.JupyterHub.cookie_secret_file = <insert secure directory here>
 
 (To get out of JupyterLab mode, the user only has to replace `/lab` with `/tree` in the URL while accessing the server.)
 
-#### Cookie secret
+Now we can run using:
 
+```
+sudo env="PATH=$PATH" jupyterhub -f /etc/jupyterhub/jupyterhub_config.py
+```
+
+### R for JupyterHub
+
+* Install R using conda:
+```
+$ conda install -c r r
+$ conda install -c r r-ikernel
+```
+* But manage R using R's package manager, through the R CLI:
+```
+$ R
+> install.packages("spatstat")
+```
 
 ## Enable SSH
 
