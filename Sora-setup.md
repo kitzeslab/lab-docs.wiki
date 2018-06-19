@@ -64,8 +64,11 @@ $ brew services list
 
 ### Initial setup
 * After installing Anaconda (link above), verify location of Python:
-    $ which python
-    /anaconda3/bin/python
+
+```
+$ which python 
+/anaconda3/bin/python
+```
 
 # TODO
 maybe need to install xcode?
