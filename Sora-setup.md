@@ -23,6 +23,9 @@ Start with a single administrator account, `kitzeslab`.
 
 [Box](https://www.box.com/resources/downloads/drive)
 
+[Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login)
+* Activate subscription to Kaleidoscope Pro by going to License > Activate subscription
+
 Move all `.dmg`s and other download files to trash!
 
 ### Misc. packages
@@ -55,7 +58,8 @@ $ brew services start mongodb
 $ brew services list
 ```
 
-# TODO: might need to create `/data/db`, etc.
+# TODO
+might need to create `/data/db`, etc., set service to start on startup, etc.
 
 
 ## Enable SSH
