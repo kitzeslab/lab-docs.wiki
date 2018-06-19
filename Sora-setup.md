@@ -60,6 +60,9 @@ $ brew services list
 ```
 
 
+# TODO
+might need to create `/data/db`, etc., set service to start on startup, etc.
+
 ## Set up JupyterHub
 
 ### Initial setup
@@ -95,22 +98,22 @@ $ sudo mkdir /etc/jupyterhub
 $ sudo mv jupyterhub_config.py /etc/jupyterhub/
 ```
 
-* Add the following lines to the config file:
+* Uncomment & edit the default lines in the config file to:
 
 ```
-# Add logging file
-c.JupyterHub.extra_log_file = '/var/log/jupyterhub.log'
-
 # Configure administrators
 c.Authenticator.admin_users = {'kitzeslab'}
 
 # Automatically start into JupyterLab
 c.Spawner.default_url = '/lab'
+
+# Set location of cookie secret
+c.JupyterHub.cookie_secret_file = <insert secure directory here>
 ```
 
+(To get out of JupyterLab mode, the user only has to replace `/lab` with `/tree` in the URL while accessing the server.)
 
-# TODO
-might need to create `/data/db`, etc., set service to start on startup, etc.
+#### Cookie secret
 
 
 ## Enable SSH
@@ -138,6 +141,8 @@ Navigate to the `anaconda` directory and run `conda update conda`.
 
 https://hashrocket.com/blog/posts/keep-anaconda-from-constricting-your-homebrew-installs
 
-## JupyterHub
+## Check logs
+We should establish logs for:
 
-Check logging file at `/var/log/jupyterhub.log`
+* JupyterHub - through output redirection (e.g. `jupyterhub &>> /var/log/jupyterhub.log`)
+* Backups
