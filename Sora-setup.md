@@ -1,7 +1,6 @@
 # Initial setup
 
-## The basics
-Install with a single administrator account, `kitzeslab`.
+Start with a single administrator account, `kitzeslab`.
 
 ## Install packages
 
