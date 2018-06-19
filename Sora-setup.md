@@ -3,7 +3,9 @@
 ## The basics
 Install with a single administrator account, `kitzeslab`.
 
-## Install programs
+## Install packages
+
+### Web downloads
 [Google Chrome](https://www.google.com/chrome/)
 
 [Homebrew](https://brew.sh/)
@@ -24,16 +26,20 @@ Install with a single administrator account, `kitzeslab`.
 
 Move all `.dmg`s and other download files to trash!
 
-## Install packages using Homebrew
+### Misc. packages
+
+Homebrew packages:
 
 ```
-brew install vim git
+$ brew install vim git mongodb
+$ brew tap homebrew/services
 ```
 
-Install `brew services`:
-
+Conda packages:
 ```
-brew tap homebrew/services
+$ conda install pymongo
+$ conda install -c r r-igraph 
+$ conda install -c conda-forge opencv
 ```
 
 ## Set up `mongodb`
