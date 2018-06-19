@@ -20,8 +20,37 @@ Install with a single administrator account, `kitzeslab`.
 
 [Anaconda](https://www.anaconda.com/download/#macos), Python 3.6 version
 
+[Box](https://www.box.com/resources/downloads/drive)
+
+Move all `.dmg`s and other download files to trash!
 
 ## Install packages using Homebrew
+
+```
+brew install vim git
+```
+
+Install `brew services`:
+
+```
+brew tap homebrew/services
+```
+
+## Set up `mongodb`
+
+Install `mongodb`:
+
+```
+$ brew install mongodb
+```
+
+Start the service:
+```
+$ brew services start mongodb
+$ brew services list
+```
+
+# TODO: might need to create `/data/db`, etc.
 
 
 ## Enable SSH
@@ -32,13 +61,19 @@ Install with a single administrator account, `kitzeslab`.
 
 # Maintaining `sora`
 
+## Mongo
+
+run the daemon
+
 ## Updates
+
+### Homebrew
+` brew update`
 
 ### Anaconda
 
 Navigate to the `anaconda` directory and run `conda update conda`.
 
 ## Homebrew challenges
-```
+
 https://hashrocket.com/blog/posts/keep-anaconda-from-constricting-your-homebrew-installs
-```
