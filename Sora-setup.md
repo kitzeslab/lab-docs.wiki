@@ -29,19 +29,6 @@ Add shortcut (Ctrl + Option + T) to open iTerm2:
 
 Move all `.dmg`s and other download files to trash!
 
-### JupyterHub
-* After installing Anaconda (link above), verify location of Python:
-    $ which python
-    /anaconda3/bin/python
-
-# TODO: maybe need to install xcode?
-
-* Update conda: `$ conda update -n base conda`
-* Install dependencies: `$ brew install node`
-* Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
-* Install JupyterHub: `$ conda install -c conda-forge jupyterhub`
-* Install Jupyter Notebook (to run servers locally): `$ conda install notebook`
-
 ### Misc. packages
 
 Homebrew packages:
@@ -72,6 +59,53 @@ $ brew services start mongodb
 $ brew services list
 ```
 
+
+## Set up JupyterHub
+
+### Initial setup
+* After installing Anaconda (link above), verify location of Python:
+    $ which python
+    /anaconda3/bin/python
+
+# TODO
+maybe need to install xcode?
+
+continued from above...
+
+* Update conda: `$ conda update -n base conda`
+* Install dependencies: `$ brew install node`
+* Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
+* Install JupyterHub: `$ conda install -c conda-forge jupyterhub`
+* Install Jupyter Notebook (to run servers locally): `$ conda install notebook`
+
+At this point, you should be able to use JupyterHub. Run it using:
+```
+$ sudo env "PATH=$PATH" jupyterhub
+```
+
+### Configuration
+
+* Generate a configuration file and move it to the recommended directory:
+```
+$ jupyterhub --generate-config 
+$ sudo mkdir /etc/jupyterhub
+$ sudo mv jupyterhub_config.py /etc/jupyterhub/
+```
+
+* Add the following lines to the config file:
+
+```
+# Add logging file
+c.JupyterHub.extra_log_file = '/var/log/jupyterhub.log'
+
+# Configure administrators
+c.Authenticator.admin_users = {'kitzeslab'}
+
+# Automatically start into JupyterLab
+c.Spawner.default_url = '/lab'
+```
+
+
 # TODO
 might need to create `/data/db`, etc., set service to start on startup, etc.
 
@@ -100,3 +134,7 @@ Navigate to the `anaconda` directory and run `conda update conda`.
 ## Homebrew challenges
 
 https://hashrocket.com/blog/posts/keep-anaconda-from-constricting-your-homebrew-installs
+
+## JupyterHub
+
+Check logging file at `/var/log/jupyterhub.log`
