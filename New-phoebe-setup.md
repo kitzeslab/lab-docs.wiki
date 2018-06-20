@@ -123,14 +123,14 @@ $ sudo mv jupyterhub_config.py /etc/jupyterhub/
 * Uncomment & edit the default lines in the config file to:
 
 ```
-# Configure administrators
-c.Authenticator.admin_users = {'kitzeslab'}
+# Set location of cookie secret
+c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
 
 # Automatically start into JupyterLab
 c.Spawner.default_url = '/lab'
 
-# Set location of cookie secret
-c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
+# Configure administrators
+c.Authenticator.admin_users = {'kitzeslab'}
 ```
 
 (To get out of JupyterLab mode, the user only has to replace `/lab` with `/tree` in the URL while accessing the server.)
@@ -170,18 +170,12 @@ run the daemon
 ### Homebrew
 ` brew update`
 
-### Anaconda & R
+### Maintaining Anaconda, R, and JupyterHub
 
 To update: navigate to the `anaconda` directory and run `conda update conda`.
 
-Environments:
-
-Create an environment called `r` with the base anaconda packages:
-```
-$ conda create -n r anaconda
-```
-
-Switch to that environment and install the necessities:
+Only install packages from the kitzeslab account. 
+Furthermore, try to avoid installing them in base conda.
 
 
 ## Homebrew challenges
