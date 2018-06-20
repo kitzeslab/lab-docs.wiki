@@ -95,10 +95,9 @@ $ which python
 * Install desired packages (note that `r-essentials` includes the R kernel for JupyterHub): 
   
   ```conda install -c conda-forge jupyterhub r-essentials r-igraph```
-  
-  N
 
-At this point, you should be able to use JupyterHub. Run it using:
+At this point, you should be able to use JupyterHub while in the `jupyterhub` environment.
+Run it using:
 ```
 $ sudo env "PATH=$PATH" jupyterhub
 ```
