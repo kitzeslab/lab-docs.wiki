@@ -49,6 +49,18 @@ $ conda install -c conda-forge r-essentials
  r-igraph 
 $ conda install -c conda-forge opencv
 ```
+#TODO: on installing r-essentials, got:
+```
+   If this is your first install of dbus, automatically load on login with:
+        mkdir -p ~/Library/LaunchAgents
+        cp /anaconda3/envs/jupyter_test/org.freedesktop.dbus-session.plist ~/Library/LaunchAgents/
+        launchctl load -w ~/Library/LaunchAgents/org.freedesktop.dbus-session.plist
+
+    If this is an upgrade and you already have the org.freedesktop.dbus-session.plist loaded:
+        launchctl unload -w ~/Library/LaunchAgents/org.freedesktop.dbus-session.plist
+        cp /anaconda3/envs/jupyter_test/org.freedesktop.dbus-session.plist ~/Library/LaunchAgents/
+        launchctl load -w ~/Library/LaunchAgents/org.freedesktop.dbus-session.plist
+```
 
 ## Set up `mongodb`
 
