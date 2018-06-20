@@ -29,7 +29,7 @@ Add shortcut (Ctrl + Option + T) to open iTerm2:
 
 [XQuartz](https://www.xquartz.org/)
 
-[Java](https://www.java.com/en/download/mac_download.jsp)
+[Java](https://www.java.com/en/download/mac_download.jsp) and [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 Move all `.dmg`s and other download files to trash!
 
