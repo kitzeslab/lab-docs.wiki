@@ -92,9 +92,9 @@ $ which python
 * Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
 * Create new conda environment: `conda create -n jupyterhub anaconda`
 * Switch to environment: `conda activate jupyterhub`
-* Install desired packages: `conda install -c conda-forge jupyterhub r-essentials r-igraph`
+* Install desired packages (note that `r-essentials` includes the R kernel for JupyterHub, `r-irkernel`): ```conda install -c conda-forge jupyterhub r-essentials r-igraph```
   
-  Note that `r-essentials` includes the R kernel for JupyterHub.
+  N
 
 At this point, you should be able to use JupyterHub. Run it using:
 ```
