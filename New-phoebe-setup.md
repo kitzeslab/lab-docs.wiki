@@ -90,8 +90,6 @@ $ which python
 * Update conda: `$ conda update -n base conda`
 * Install dependencies: `$ brew install node`
 * Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
-* Create new conda environment: `conda create -n jupyterhub anaconda`
-* Switch to environment: `conda activate jupyterhub`
 * Install desired packages (note that `r-essentials` includes the R kernel for JupyterHub): 
   
   ```conda install -c conda-forge jupyterhub r-essentials r-igraph```
@@ -174,9 +172,7 @@ run the daemon
 
 To update: navigate to the `anaconda` directory and run `conda update conda`.
 
-Only install packages from the kitzeslab account. 
-Furthermore, try to avoid installing them in base conda.
-
+Only install packages from the kitzeslab account for now
 
 ## Homebrew challenges
 
