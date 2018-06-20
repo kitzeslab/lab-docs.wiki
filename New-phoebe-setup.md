@@ -27,6 +27,8 @@ Add shortcut (Ctrl + Option + T) to open iTerm2:
 [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login)
 * Activate subscription to Kaleidoscope Pro by going to License > Activate subscription
 
+[XQuartz](https://www.xquartz.org/) - needed for R
+
 Move all `.dmg`s and other download files to trash!
 
 ### Misc. packages
