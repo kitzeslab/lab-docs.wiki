@@ -141,21 +141,16 @@ sudo env="PATH=$PATH" jupyterhub -f /etc/jupyterhub/jupyterhub_config.py
 
 ### R for JupyterHub
 
-R should already be installed on the machine at this point (see above). 
-* Install the kernel required to run R: `$ conda install -c r r-irkernel`
-* But manage R using R's package manager, through the R CLI:
+R should already be installed on the machine at this point (see above).
+Manage R using R's command line package manager
 ```
 $ R
 > install.packages("spatstat")
 ```
 
-# TODO: weird error here--R build failed somehow
-
 ## Enable SSH
 
 # TODO: ask Eric
-
-## Anaconda envs?
 
 # Maintaining `sora`
 
