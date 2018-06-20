@@ -102,7 +102,7 @@ $ sudo env "PATH=$PATH" jupyterhub
 
 ### Configuration
 
-
+<!--
 * Create a cookie secret:
 ```
 $ sudo mkdir /srv/jupyterhub
@@ -110,6 +110,7 @@ $ openssl rand -hex 32 > "cookie_secret"
 $ sudo mv cookie_secret /srv/jupyterhub/
 $ chmod 600 /srv/jupyterhub/cookie_secret
 ```
+-->
 
 * Generate a configuration file and move it to the recommended directory:
 ```
