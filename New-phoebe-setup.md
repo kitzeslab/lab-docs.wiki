@@ -22,12 +22,14 @@ Add shortcut (Ctrl + Option + T) to open iTerm2:
 
 [Anaconda](https://www.anaconda.com/download/#macos), Python 3.6 version
 
-[Box](https://www.box.com/resources/downloads/drive)
+[Box](https://www.box.com/resources/downloads/drive) - set up with JAKLAB account
 
 [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login)
 * Activate subscription to Kaleidoscope Pro by going to License > Activate subscription
 
-[XQuartz](https://www.xquartz.org/) - needed for R
+[XQuartz](https://www.xquartz.org/)
+
+[Java](https://www.java.com/en/download/mac_download.jsp)
 
 Move all `.dmg`s and other download files to trash!
 
@@ -150,9 +152,19 @@ run the daemon
 ### Homebrew
 ` brew update`
 
-### Anaconda
+### Anaconda & R
 
-Navigate to the `anaconda` directory and run `conda update conda`.
+To update: navigate to the `anaconda` directory and run `conda update conda`.
+
+Environments:
+
+Create an environment called `r` with the base anaconda packages:
+```
+$ conda create -n r anaconda
+```
+
+Switch to that environment and install the necessities:
+
 
 ## Homebrew challenges
 
