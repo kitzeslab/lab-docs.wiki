@@ -45,7 +45,8 @@ $ brew tap homebrew/services
 Conda packages:
 ```
 $ conda install pymongo
-$ conda install -c r r-igraph 
+$ conda install -c conda-forge r-essentials
+ r-igraph 
 $ conda install -c conda-forge opencv
 ```
 
