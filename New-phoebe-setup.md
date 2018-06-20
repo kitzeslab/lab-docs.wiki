@@ -110,6 +110,12 @@ $ openssl rand -hex 32 > "cookie_secret"
 $ sudo mv cookie_secret /srv/jupyterhub/
 $ chmod 600 /srv/jupyterhub/cookie_secret
 ```
+
+Set its location in the config file:
+```
+# Set location of cookie secret
+c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
+```
 -->
 
 * Generate a configuration file and move it to the recommended directory:
@@ -122,8 +128,6 @@ $ sudo mv jupyterhub_config.py /etc/jupyterhub/
 * Uncomment & edit the default lines in the config file to:
 
 ```
-# Set location of cookie secret
-c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
 
 # Automatically start into JupyterLab
 c.Spawner.default_url = '/lab'
