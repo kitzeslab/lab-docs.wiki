@@ -76,12 +76,6 @@ might need to create `/data/db`, etc., set service to start on startup, etc.
 $ which python 
 /anaconda3/bin/python
 ```
-
-# TODO
-maybe need to install xcode?
-
-continued from above...
-
 * Update conda: `$ conda update -n base conda`
 * Install dependencies: `$ brew install node`
 * Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
@@ -94,6 +88,15 @@ $ sudo env "PATH=$PATH" jupyterhub
 ```
 
 ### Configuration
+
+
+* Create a cookie secret:
+```
+$ sudo mkdir /srv/jupyterhub
+$ openssl rand -hex 32 > "cookie_secret"
+$ sudo mv cookie_secret /srv/jupyterhub/
+$ chmod 600 /srv/jupyterhub/cookie_secret
+```
 
 * Generate a configuration file and move it to the recommended directory:
 ```
@@ -112,7 +115,7 @@ c.Authenticator.admin_users = {'kitzeslab'}
 c.Spawner.default_url = '/lab'
 
 # Set location of cookie secret
-c.JupyterHub.cookie_secret_file = <insert secure directory here>
+c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
 ```
 
 (To get out of JupyterLab mode, the user only has to replace `/lab` with `/tree` in the URL while accessing the server.)
