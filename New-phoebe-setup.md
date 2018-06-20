@@ -45,8 +45,6 @@ $ brew tap homebrew/services
 Conda packages:
 ```
 $ conda install pymongo
-$ conda install -c conda-forge r-essentials
- r-igraph 
 $ conda install -c conda-forge opencv
 ```
 #TODO: on installing r-essentials, got:
@@ -92,8 +90,10 @@ $ which python
 * Update conda: `$ conda update -n base conda`
 * Install dependencies: `$ brew install node`
 * Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
-* Install JupyterHub: `$ conda install -c conda-forge jupyterhub`
-* Install Jupyter Notebook (to run servers locally): `$ conda install notebook`
+* Create new conda environment: `conda create -n jupyterhub anaconda`
+* Switch to environment: `conda activate jupyterhub`
+* Install desired packages: `conda install -c conda-forge jupyterhub r-essentials r-igraph`
+  Note that `r-essentials` includes the R kernel for JupyterHub.
 
 At this point, you should be able to use JupyterHub. Run it using:
 ```
