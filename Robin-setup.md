@@ -31,6 +31,8 @@ Add shortcut (Ctrl + Option + T) to open iTerm2:
 
 [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
+[NTFS driver](https://www.seagate.com/support/downloads/item/ntfs-driver-for-mac-os-master-dl/)
+
 Move all `.dmg`s and other download files to trash!
 
 ### Misc. packages
@@ -38,7 +40,7 @@ Move all `.dmg`s and other download files to trash!
 Homebrew packages:
 
 ```
-$ brew install vim git mongodb
+$ brew install vim git
 $ brew tap homebrew/services
 ```
 
@@ -100,6 +102,7 @@ Run it using:
 $ sudo env "PATH=$PATH" jupyterhub
 ```
 
+# TODO: is this working?
 ### Configuration
 
 <!--
@@ -153,11 +156,13 @@ $ R
 > install.packages("spatstat")
 ```
 
+# TODO: as service
+
 ## Enable SSH
 
 # TODO: ask Eric
 
-# Maintaining `sora`
+# Maintaining `robin`
 
 ## Mongo
 
