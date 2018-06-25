@@ -1,3 +1,5 @@
+# Deprecated
+
 If you ever have to trash `phoebe`'s OS, you can use this document to reconfigure it. This also describes how to maintain the operating system during regular usage.
 
 Just remember, trashing the OS will also trash any data--so make sure to safely unmount and unplug the external 
