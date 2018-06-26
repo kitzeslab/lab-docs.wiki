@@ -5,33 +5,17 @@ Start with a single administrator account, `kitzeslab`.
 ## Install packages
 
 ### Web downloads
-[Google Chrome](https://www.google.com/chrome/)
+* [Google Chrome](https://www.google.com/chrome/)
+* [Homebrew](https://brew.sh/)
+* [iTerm2](https://www.iterm2.com/)
+* [Anaconda](https://www.anaconda.com/download/#macos), Python 3.6 version
+* [Box](https://www.box.com/resources/downloads/drive) - set up with JAKLAB account
+* [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login)
+  
+   Activate subscription to Kaleidoscope Pro by going to License > Activate subscription
 
-[Homebrew](https://brew.sh/)
-
-[iTerm2](https://www.iterm2.com/)
-
-Add shortcut (Ctrl + Option + T) to open iTerm2:
-* Open Automator
-* File > New > Service > Choose
-* At the top of Automator's editor, choose "no input" and "any application"
-* Drag the "Launch Application" action from the left menu into the editing area, then select iTerm in that action
-* Save it (e.g. "Launch iTerm") and close Automator
-* Open System Preferences > Keyboard > Shortcuts 
-* Select Services in the right menu and scroll down to "General." Then set the shortcut under your service.
-
-[Anaconda](https://www.anaconda.com/download/#macos), Python 3.6 version
-
-[Box](https://www.box.com/resources/downloads/drive) - set up with JAKLAB account
-
-[Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login)
-* Activate subscription to Kaleidoscope Pro by going to License > Activate subscription
-
-[XQuartz](https://www.xquartz.org/)
-
-[Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-
-[NTFS driver](https://www.seagate.com/support/downloads/item/ntfs-driver-for-mac-os-master-dl/)
+* [XQuartz](https://www.xquartz.org/)
+* [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 Move all `.dmg`s and other download files to trash!
 
