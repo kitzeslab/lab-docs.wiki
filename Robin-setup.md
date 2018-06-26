@@ -21,18 +21,14 @@ Move all `.dmg`s and other download files to trash!
 
 ### Misc. packages
 
-Homebrew packages:
+Homebrew & conda packages:
 
 ```
 $ brew install vim git
-$ brew tap homebrew/services
-```
-
-Conda packages:
-```
 $ conda install pymongo
 $ conda install -c conda-forge opencv
 ```
+
 #TODO: on installing r-essentials, got:
 ```
    If this is your first install of dbus, automatically load on login with:
@@ -48,17 +44,12 @@ $ conda install -c conda-forge opencv
 
 ## Set up `mongodb`
 
-Install `mongodb`:
+* Install `mongodb`: `$ brew install mongodb`
+* Set up Homebrew service manager:
 
-```
-$ brew install mongodb
-```
-
-Start the service:
-```
-$ brew services start mongodb
-$ brew services list
-```
+    $ brew tap homebrew/services
+    $ sudo brew services start mongodb
+    $ brew services list
 
 
 # TODO
