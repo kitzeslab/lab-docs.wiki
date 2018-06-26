@@ -47,10 +47,11 @@ $ conda install -c conda-forge opencv
 * Install `mongodb`: `$ brew install mongodb`
 * Set up Homebrew service manager:
 
-    $ brew tap homebrew/services
-    $ sudo brew services start mongodb
-    $ brew services list
-
+```
+$ brew tap homebrew/services
+$ sudo brew services start mongodb
+$ brew services list
+```
 
 # TODO
 might need to create `/data/db`, etc., set service to start on startup, etc.
@@ -59,11 +60,11 @@ might need to create `/data/db`, etc., set service to start on startup, etc.
 
 ### Initial setup
 * After installing Anaconda (link above), verify location of Python:
-
 ```
 $ which python 
 /anaconda3/bin/python
 ```
+
 * Update conda: `$ conda update -n base conda`
 * Install dependencies: `$ brew install node`
 * Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
@@ -77,7 +78,6 @@ Run it using:
 $ sudo env "PATH=$PATH" jupyterhub
 ```
 
-# TODO: is this working?
 ### Configuration
 
 <!--
@@ -94,7 +94,6 @@ Set its location in the config file:
 # Set location of cookie secret
 c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
 ```
--->
 
 * Generate a configuration file and move it to the recommended directory:
 ```
@@ -106,21 +105,66 @@ $ sudo mv jupyterhub_config.py /etc/jupyterhub/
 * Uncomment & edit the default lines in the config file to:
 
 ```
-
 # Automatically start into JupyterLab
 c.Spawner.default_url = '/lab'
 
 # Configure administrators
-c.Authenticator.admin_users = {'kitzeslab'}
+c.Authenticator.admin_users = {'admin'}
 ```
-
-(To get out of JupyterLab mode, the user only has to replace `/lab` with `/tree` in the URL while accessing the server.)
 
 Now we can run using:
 
 ```
 sudo env="PATH=$PATH" jupyterhub -f /etc/jupyterhub/jupyterhub_config.py
 ```
+
+
+sudo jupyterhub 
+cookie secret file
+admin users
+lab
+start into /Users/kitzeslab/Documents
+environment variables
+
+
+(To get out of JupyterLab mode, the user only has to replace `/lab` with `/tree` in the URL while accessing the server.)
+-->
+
+# TODO: Desires in comments above
+
+Save the following in `/Library/LaunchDaemons/local.jupyterhub.plist`:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>local.jupyterhub</string>
+	<key>ProgramArguments</key>
+	<array>	
+		<string>/anaconda3/bin/jupyterhub</string>
+		<string>--Spawner.default_url='/lab'</string>
+	</array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/anaconda3/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/X11/bin</string>
+	</dict>
+	<key>StandardOutPath</key>
+	<string>/Users/admin/Logs/jupyterhub.stout</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/admin/Logs/jupyterhub.stderr</string>
+	<key>RunAtLoad</key>
+	<true/>
+</dict>
+</plist>
+```
+
+Change permissions: `chmod 644 /Library/LaunchDaemons/local.jupyterhub.plist`
+
+Load into launchd: `sudo launchctl load -w /Library/LaunchDaemons/local.jupyterhub.plist`
+
+
 
 ### R for JupyterHub
 
