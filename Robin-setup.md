@@ -106,18 +106,8 @@ sudo env="PATH=$PATH" jupyterhub -f /etc/jupyterhub/jupyterhub_config.py
 ```
 
 
-sudo jupyterhub 
-cookie secret file
-admin users
-lab
-start into /Users/kitzeslab/Documents
-environment variables
-
 
 (To get out of JupyterLab mode, the user only has to replace `/lab` with `/tree` in the URL while accessing the server.)
--->
-
-# TODO: Desires in comments above
 
 Save the following in `/Library/LaunchDaemons/local.jupyterhub.plist`:
 ```
@@ -151,6 +141,20 @@ Change permissions: `chmod 644 /Library/LaunchDaemons/local.jupyterhub.plist`
 
 Load into launchd: `sudo launchctl load -w /Library/LaunchDaemons/local.jupyterhub.plist`
 
+DESIRES:
+
+sudo jupyterhub 
+cookie secret file
+admin users
+lab
+start into /Users/kitzeslab/Documents
+environment variables
+
+--> 
+
+
+# TODO: Desires in commented-out notes above
+
 
 
 ### R for JupyterHub
@@ -159,16 +163,16 @@ R should already be installed on the machine at this point--it was installed wit
 Manage R using R's command line package manager
 ```
 $ R
-> install.packages("spatstat")
+> install.packages("spatstat", "nimble")
 ```
 
+## Enable SSH for users
 
+Make sure Eric has enabled the desired port/hostname. 
 
-# TODO: as service
+Open System Preferences > Sharing > enable Remote Login
 
-## Enable SSH
-
-# TODO: ask Eric
+To allow users to SSH, you'll have to add them to the SSH group, `com.apple.access_ssh`.
 
 # Maintaining `robin`
 
