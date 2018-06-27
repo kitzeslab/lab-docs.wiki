@@ -168,11 +168,9 @@ $ R
 
 ## Enable SSH for users
 
-Make sure Eric has enabled the desired port/hostname. 
+Make sure Eric has enabled the desired port/hostname. To allow users to SSH, you'll have to add them to the SSH group, `com.apple.access_ssh`.
 
-Open System Preferences > Sharing > enable Remote Login
-
-To allow users to SSH, you'll have to add them to the SSH group, `com.apple.access_ssh`.
+Edit some system settings as well: open System Preferences > Sharing > enable Remote Login. Prevent the computer from sleeping when its screen is off at System Preferences > Energy Saver.
 
 # Maintaining `robin`
 
@@ -189,7 +187,7 @@ run the daemon
 
 To update: navigate to the `anaconda` directory and run `conda update conda`.
 
-To update packages: `conda update --all`
+To update packages (be careful! Using this could break how programs work!): `conda update --all`
 
 Only install packages from the `admin` account
 
