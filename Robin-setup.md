@@ -185,7 +185,9 @@ run the daemon
 
 To update: navigate to the `anaconda` directory and run `conda update conda`.
 
-Only install packages from the kitzeslab account for now
+To update packages: `conda update --all`
+
+Only install packages from the `admin` account
 
 ## Homebrew challenges
 
