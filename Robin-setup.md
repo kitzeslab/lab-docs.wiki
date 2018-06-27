@@ -29,19 +29,6 @@ $ conda install pymongo
 $ conda install -c conda-forge opencv
 ```
 
-#TODO: on installing r-essentials, got:
-```
-   If this is your first install of dbus, automatically load on login with:
-        mkdir -p ~/Library/LaunchAgents
-        cp /anaconda3/envs/jupyter_test/org.freedesktop.dbus-session.plist ~/Library/LaunchAgents/
-        launchctl load -w ~/Library/LaunchAgents/org.freedesktop.dbus-session.plist
-
-    If this is an upgrade and you already have the org.freedesktop.dbus-session.plist loaded:
-        launchctl unload -w ~/Library/LaunchAgents/org.freedesktop.dbus-session.plist
-        cp /anaconda3/envs/jupyter_test/org.freedesktop.dbus-session.plist ~/Library/LaunchAgents/
-        launchctl load -w ~/Library/LaunchAgents/org.freedesktop.dbus-session.plist
-```
-
 ## Set up `mongodb`
 
 * Install `mongodb`: `$ brew install mongodb`
@@ -168,12 +155,14 @@ Load into launchd: `sudo launchctl load -w /Library/LaunchDaemons/local.jupyterh
 
 ### R for JupyterHub
 
-R should already be installed on the machine at this point (see above).
+R should already be installed on the machine at this point--it was installed with JupyterHub. (See above)
 Manage R using R's command line package manager
 ```
 $ R
 > install.packages("spatstat")
 ```
+
+
 
 # TODO: as service
 
