@@ -200,3 +200,9 @@ We should establish logs for:
 
 * JupyterHub - through output redirection (e.g. `jupyterhub &>> /var/log/jupyterhub.log`)
 * Backups
+
+# OTHER TODO
+
+conda install -c conda-forge python.app
+
+Might have to install python as a framework
