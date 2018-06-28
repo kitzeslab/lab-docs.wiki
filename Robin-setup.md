@@ -204,16 +204,14 @@ Edit some system settings as well: open System Preferences > Sharing > enable Re
 
 ## Updates
 
-### Homebrew
+### TODO: update this - Homebrew
 ` brew update`
 
-### Anaconda, R, and JupyterHub
+### TODO: update this - Anaconda, R, and JupyterHub
 
-To update: navigate to the `anaconda` directory and run `conda update conda`.
-
-To update packages (be careful! Using this could break how programs work!): `conda update --all`
-
-Only install packages from the `admin` account
+* To update: navigate to the `anaconda` directory and run `conda update conda`.
+* To update packages (be careful! Using this could break how programs work!): `conda update --all`
+* Only install packages from the `admin` account
 
 ## TODO: Homebrew challenges
 
