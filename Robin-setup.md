@@ -1,3 +1,14 @@
+# OTHER TODO: openbird
+
+conda install -c conda-forge python.app
+
+Might have to install python as a framework
+
+Now python in /usr/bin/pythonw
+
+If using conda, use pythonw, otherwise use python
+
+
 # Initial setup
 
 Start with a single administrator account, `kitzeslab`.
@@ -200,9 +211,3 @@ We should establish logs for:
 
 * JupyterHub - through output redirection (e.g. `jupyterhub &>> /var/log/jupyterhub.log`)
 * Backups
-
-# OTHER TODO
-
-conda install -c conda-forge python.app
-
-Might have to install python as a framework
