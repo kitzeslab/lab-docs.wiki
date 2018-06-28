@@ -54,7 +54,7 @@ $ conda install -c conda-forge opencv
 ## Set up `mongodb` as a service
 
 
-<! --
+<!--
 
 Set up Homebrew service manager - don't do this. Brew services manager assumes you want single-user services.
 
@@ -67,7 +67,7 @@ Thanks to `brew services start mongodb`, mongodb is started and will restart on 
 ```
 -->
 
-
+* See commented-out notes above about not using `brew services`...
 * Install `mongodb`: `$ brew install mongodb`
 * Save the following in `/Library/LaunchDaemons/local.mongodb.plist`:
 
