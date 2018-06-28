@@ -25,10 +25,8 @@ Start with a single administrator account, `kitzeslab`.
 * [iTerm2](https://www.iterm2.com/)
 * [Anaconda](https://www.anaconda.com/download/#macos), Python 3.6 version
 * [Box](https://www.box.com/resources/downloads/drive) - set up with JAKLAB account
-* [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login)
-  
+* [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login);
    Activate subscription to Kaleidoscope Pro by going to License > Activate subscription
-
 * [XQuartz](https://www.xquartz.org/)
 * [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
