@@ -269,8 +269,12 @@ Edit some system settings as well: open System Preferences > Sharing > enable Re
 
 https://hashrocket.com/blog/posts/keep-anaconda-from-constricting-your-homebrew-installs
 
-## TODO: Check logs
-We should establish logs for:
+## Check logs
 
-* JupyterHub - through output redirection (e.g. `jupyterhub &>> /var/log/jupyterhub.log`)
-* Backups
+As specified by our plist files above, we have logs for MongoDB and JupyterHub in the following locations:
+* MongoDB: `/usr/local/var/log/mongodb/output.log`
+* JupyterHub:
+   * Error: /var/log/jupyterhub.stdout
+   * Output: /var/log/jupyterhub.stderr
+
+## TODO: establish logs for backups
