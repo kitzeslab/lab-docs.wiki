@@ -47,7 +47,7 @@ $ conda install -c conda-forge opencv
 
 ```
 $ brew tap homebrew/services
-$ sudo brew services start mongodb
+$ brew services start mongodb
 $ brew services list
 ```
 
