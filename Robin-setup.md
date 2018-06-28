@@ -55,8 +55,11 @@ $ brew services start mongodb
 $ brew services list
 ```
 
-# TODO
-might need to create `/data/db`, etc., set service to start on startup, etc.
+Thanks to `brew services start mongodb`, mongodb is started and will restart on startup.
+
+Data are stored in `/data/db`.
+
+#TODO: how to move /data/db if necessary?
 
 ## Set up JupyterHub
 
@@ -170,8 +173,6 @@ environment variables
 
 # TODO: Desires in commented-out notes above
 
-
-
 ### R for JupyterHub
 
 R should already be installed on the machine at this point--it was installed with JupyterHub. (See above)
@@ -181,6 +182,8 @@ $ R
 > install.packages("spatstat", "nimble")
 ```
 
+
+
 ## Enable SSH for users
 
 Make sure Eric has enabled the desired port/hostname. To allow users to SSH, you'll have to add them to the SSH group, `com.apple.access_ssh`.
@@ -189,16 +192,22 @@ Edit some system settings as well: open System Preferences > Sharing > enable Re
 
 # Maintaining `robin`
 
-## Mongo
+## Storage
 
-run the daemon
+* List block devices: `diskutil list`
+* Show where filesystems are mounted: `mount`
+* View percentage storage capacity used on mounts: `df -h`
+
+## Services
+
+`mongo` is using `brew services`, e.g. `brew services restart mongodb`. 
 
 ## Updates
 
 ### Homebrew
 ` brew update`
 
-### Maintaining Anaconda, R, and JupyterHub
+### Anaconda, R, and JupyterHub
 
 To update: navigate to the `anaconda` directory and run `conda update conda`.
 
@@ -206,11 +215,11 @@ To update packages (be careful! Using this could break how programs work!): `con
 
 Only install packages from the `admin` account
 
-## Homebrew challenges
+## TODO: Homebrew challenges
 
 https://hashrocket.com/blog/posts/keep-anaconda-from-constricting-your-homebrew-installs
 
-## Check logs
+## TODO: Check logs
 We should establish logs for:
 
 * JupyterHub - through output redirection (e.g. `jupyterhub &>> /var/log/jupyterhub.log`)
