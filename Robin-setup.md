@@ -114,7 +114,7 @@ Thanks to `brew services start mongodb`, mongodb is started and will restart on 
 
 Now MongoDB should start automatically on login. Its data are stored in `/data/db`.
 
-#TODO: how to move /data/db if necessary?
+# TODO: how to move /data/db if necessary?
 
 
 ## Set up JupyterHub
@@ -274,7 +274,7 @@ https://hashrocket.com/blog/posts/keep-anaconda-from-constricting-your-homebrew-
 As specified by our plist files above, we have logs for MongoDB and JupyterHub in the following locations:
 * MongoDB: `/usr/local/var/log/mongodb/output.log`
 * JupyterHub:
-   * Error: /var/log/jupyterhub.stdout
-   * Output: /var/log/jupyterhub.stderr
+   * Error: `/var/log/jupyterhub.stdout`
+   * Output: `/var/log/jupyterhub.stderr`
 
 ## TODO: establish logs for backups
