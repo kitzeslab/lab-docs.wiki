@@ -37,7 +37,7 @@ Move all `.dmg`s and other download files to trash!
 Homebrew & conda packages:
 
 ```
-$ brew install vim git libsamplerate
+$ brew install vim git libsamplerate tmux
 $ conda install pymongo
 $ conda install -c conda-forge opencv
 ```
