@@ -62,21 +62,14 @@ Data are stored in `/data/db`.
 ## Set up JupyterHub
 
 ### Initial setup
-* After installing Anaconda (link above), verify location of Python:
-```
-$ which python 
-/anaconda3/bin/python
-```
-
+* After installing Anaconda (link above), verify location of Python: `$ which python` (expected output: `/anaconda3/bin/python`)
 * Update conda: `$ conda update -n base conda`
 * Install dependencies: `$ brew install node`
 * Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
 * Install desired packages (note that `r-essentials` includes the R kernel for JupyterHub): 
-  
   ```conda install -c conda-forge jupyterhub r-essentials r-igraph```
 
-At this point, you should be able to use JupyterHub while in the `jupyterhub` environment.
-Run it using:
+At this point, you should be able to use JupyterHub:
 ```
 $ sudo env "PATH=$PATH" jupyterhub
 ```
