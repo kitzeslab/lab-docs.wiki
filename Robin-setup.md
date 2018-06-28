@@ -1,5 +1,5 @@
-# OTHER TODO: openbird
-
+# TODO: openbird info
+[reorganize this section]
 conda install -c conda-forge python.app
 
 Might have to install python as a framework
@@ -7,6 +7,10 @@ Might have to install python as a framework
 Now python in /usr/bin/pythonw
 
 If using conda, use pythonw, otherwise use python
+
+-- packages --
+
+For openbird: we have used `pip install --user` - can just delete these if there are problems - should install in ~/.local
 
 
 # Initial setup
@@ -35,7 +39,7 @@ Move all `.dmg`s and other download files to trash!
 Homebrew & conda packages:
 
 ```
-$ brew install vim git
+$ brew install vim git libsamplerate
 $ conda install pymongo
 $ conda install -c conda-forge opencv
 ```
