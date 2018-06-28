@@ -51,32 +51,83 @@ $ conda install pymongo
 $ conda install -c conda-forge opencv
 ```
 
-## Set up `mongodb`
+## Set up `mongodb` as a service
 
-* Install `mongodb`: `$ brew install mongodb`
-* Set up Homebrew service manager:
+
+<! --
+
+Set up Homebrew service manager - don't do this. Brew services manager assumes you want single-user services.
 
 ```
 $ brew tap homebrew/services
 $ brew services start mongodb
 $ brew services list
-```
 
 Thanks to `brew services start mongodb`, mongodb is started and will restart on startup.
+```
+-->
 
-Data are stored in `/data/db`.
+
+* Install `mongodb`: `$ brew install mongodb`
+* Save the following in `/Library/LaunchDaemons/local.mongodb.plist`:
+
+```
+   <?xml version="1.0" encoding="UTF-8"?>
+   <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+   <plist version="1.0">
+   <dict>
+     <key>Label</key>
+     <string>homebrew.mxcl.mongodb</string>
+     <key>ProgramArguments</key>
+     <array>
+       <string>/usr/local/opt/mongodb/bin/mongod</string>
+       <string>--config</string>
+       <string>/usr/local/etc/mongod.conf</string>
+     </array>
+     <key>RunAtLoad</key>
+     <true/>
+     <key>KeepAlive</key>
+     <false/>
+     <key>WorkingDirectory</key>
+     <string>/usr/local</string>
+     <key>StandardErrorPath</key>
+     <string>/usr/local/var/log/mongodb/output.log</string>
+     <key>StandardOutPath</key>
+     <string>/usr/local/var/log/mongodb/output.log</string>
+     <key>HardResourceLimits</key>
+     <dict>
+       <key>NumberOfFiles</key>
+       <integer>4096</integer>
+     </dict>
+     <key>SoftResourceLimits</key>
+     <dict>
+       <key>NumberOfFiles</key>
+       <integer>4096</integer>
+     </dict>
+   </dict>
+   </plist>
+```
+
+* Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.mongodb.plist`
+* Load into launchd: `launchctl load /Library/LaunchDaemons/local.mongodb.plist`
+* Start it: `launchctl start local.mongodb`
+
+Now MongoDB should start automatically on login. Its data are stored in `/data/db`.
 
 #TODO: how to move /data/db if necessary?
+
 
 ## Set up JupyterHub
 
 ### Initial setup
 * After installing Anaconda (link above), verify location of Python: `$ which python` (expected output: `/anaconda3/bin/python`)
 * Update conda: `$ conda update -n base conda`
-* Install dependencies: `$ brew install node`
+* Install dependencies: `$ brew install node` 
+* More dependencies: `$sudo npm install -g configurable-http-proxy`
 * Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
 * Install desired packages (note that `r-essentials` includes the R kernel for JupyterHub): 
   ```conda install -c conda-forge jupyterhub r-essentials r-igraph```
+
 
 At this point, you should be able to use JupyterHub:
 ```
@@ -85,35 +136,27 @@ $ sudo env "PATH=$PATH" jupyterhub
 
 ### Configuration
 
-<!--
-* Create a cookie secret:
-```
-$ sudo mkdir /srv/jupyterhub
-$ openssl rand -hex 32 > "cookie_secret"
-$ sudo mv cookie_secret /srv/jupyterhub/
-$ chmod 600 /srv/jupyterhub/cookie_secret
-```
+Create a config file and move it to the recommended directory, `/etc/jupyterhub/`:
 
-Set its location in the config file:
-```
-# Set location of cookie secret
-c.JupyterHub.cookie_secret_file = '/srv/jupyterhub/cookie_secret'
-```
-
-* Generate a configuration file and move it to the recommended directory:
 ```
 $ jupyterhub --generate-config 
 $ sudo mkdir /etc/jupyterhub
 $ sudo mv jupyterhub_config.py /etc/jupyterhub/
 ```
 
-* Uncomment & edit the default lines in the config file to:
+Make a directory for the cookie secret:
+```
+$ sudo mkdir /etc/jupyterhub/jupyterhub_cookie_secret
+```
+
+Add the following lines to the config file (all of the defaults are commented out 
+in the generated config file; they can be kept around for reference):
 
 ```
-# Automatically start into JupyterLab
+c.JupyterHub.cookie_secret_file = '/etc/jupyterhub/jupyterhub_cookie_secret'
+c.JupyterHub.port = 80
+c.Spawner.cmd = ['/anaconda3/bin/jupyter-labhub']
 c.Spawner.default_url = '/lab'
-
-# Configure administrators
 c.Authenticator.admin_users = {'admin'}
 ```
 
@@ -127,51 +170,57 @@ sudo env="PATH=$PATH" jupyterhub -f /etc/jupyterhub/jupyterhub_config.py
 
 (To get out of JupyterLab mode, the user only has to replace `/lab` with `/tree` in the URL while accessing the server.)
 
+### As a service
+
 Save the following in `/Library/LaunchDaemons/local.jupyterhub.plist`:
 ```
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>KeepAlive</key>
+	<true/>
+
 	<key>Label</key>
 	<string>local.jupyterhub</string>
+
 	<key>ProgramArguments</key>
-	<array>	
+	<array>
 		<string>/anaconda3/bin/jupyterhub</string>
-		<string>--Spawner.default_url='/lab'</string>
+		<string>--config=/etc/jupyterhub/jupyterhub_config.py</string>
 	</array>
+
+	<key>OnDemand</key>
+	<false/>
+
+	<key>ServiceDescription</key>
+	<string>JupyterHub Service</string>
+
+	<key>WorkingDirectory</key>
+	<string>/etc/jupyterhub</string>
+
+	<key>StandardOutPath</key>
+	<string>/var/log/jupyterhub.stdout</string>
+
+	<key>StandardErrorPath</key>
+	<string>/var/log/jupyterhub.stderr</string>
+
 	<key>EnvironmentVariables</key>
 	<dict>
 		<key>PATH</key>
 		<string>/anaconda3/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/X11/bin</string>
 	</dict>
-	<key>StandardOutPath</key>
-	<string>/Users/admin/Logs/jupyterhub.stout</string>
-	<key>StandardErrorPath</key>
-	<string>/Users/admin/Logs/jupyterhub.stderr</string>
+
 	<key>RunAtLoad</key>
 	<true/>
 </dict>
 </plist>
 ```
 
-Change permissions: `chmod 644 /Library/LaunchDaemons/local.jupyterhub.plist`
+* Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.jupyterhub.plist`
+* Load into launchd: `launchctl load /Library/LaunchDaemons/local.jupyterhub.plist`
+* Start it: `launchctl start local.jupyterhub`
 
-Load into launchd: `sudo launchctl load -w /Library/LaunchDaemons/local.jupyterhub.plist`
+Now JupyterHub should start automatically on login.
 
-DESIRES:
-
-sudo jupyterhub 
-cookie secret file
-admin users
-lab
-start into /Users/kitzeslab/Documents
-environment variables
-
---> 
-
-
-# TODO: Desires in commented-out notes above
 
 ### R for JupyterHub
 
@@ -203,6 +252,7 @@ Edit some system settings as well: open System Preferences > Sharing > enable Re
 ## Services
 
 `mongo` is using `brew services`, e.g. `brew services restart mongodb`. 
+
 
 ## Updates
 
