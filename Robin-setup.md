@@ -251,7 +251,8 @@ Edit some system settings as well: open System Preferences > Sharing > enable Re
 
 ## Services
 
-`mongo` is using `brew services`, e.g. `brew services restart mongodb`. 
+Both MongoDB and JupyterHub are system services under `/Library/LaunchDaemons/`.
+To maintain these services, use `launchctl`.
 
 
 ## Updates
