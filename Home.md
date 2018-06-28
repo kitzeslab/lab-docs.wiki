@@ -7,7 +7,7 @@ I was keeping all this information in a series of Gists, but that eventually got
 #### Setup materials
 * [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 * [Computing setup](https://github.com/rhine3/lab-admin/wiki/Computing-setup)
-* [Phoebe setup](https://github.com/rhine3/lab-docs/wiki/Phoebe-setup)
+* [Robin setup](https://github.com/rhine3/lab-docs/wiki/Robin-setup)
 * [JupyterHub setup](https://github.com/rhine3/lab-docs/wiki/JupyterHub-setup)
 
 #### Reference
