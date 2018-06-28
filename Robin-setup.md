@@ -12,6 +12,15 @@ If using conda, use pythonw, otherwise use python
 
 For openbird: we have used `pip install --user` - can just delete these if there are problems - should install in ~/.local
 
+-- tmux --
+
+for things that have to run a long time & you want to keep running if you have to leave
+
+* New tmux session: `tmux new -s <descriptive-session-name>`
+* Detach from session: ^B then D
+* View sessions: `tmux ls`
+* Reattach to session: `tmux attach -t <descriptive-session-name>`
+
 
 # Initial setup
 
