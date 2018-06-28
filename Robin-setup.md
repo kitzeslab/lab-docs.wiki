@@ -123,7 +123,7 @@ Now MongoDB should start automatically on login. Its data are stored in `/data/d
 * After installing Anaconda (link above), verify location of Python: `$ which python` (expected output: `/anaconda3/bin/python`)
 * Update conda: `$ conda update -n base conda`
 * Install dependencies: `$ brew install node` 
-* More dependencies: `$sudo npm install -g configurable-http-proxy`
+* More dependencies (NOT ENTIRELY SURE IF THIS IS NECESSARY): `$ sudo npm install -g configurable-http-proxy`
 * Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
 * Install desired packages (note that `r-essentials` includes the R kernel for JupyterHub): 
   ```conda install -c conda-forge jupyterhub r-essentials r-igraph```
