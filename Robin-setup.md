@@ -192,6 +192,8 @@ Edit some system settings as well: open System Preferences > Sharing > enable Re
 
 # Maintaining `robin`
 
+## TODO: Backups 
+
 ## Storage
 
 * List block devices: `diskutil list`
