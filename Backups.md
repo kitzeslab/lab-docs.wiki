@@ -1,3 +1,16 @@
+# Time machine
+Backs up computer
+
+# Backblaze
+Backs up computer & `seagate1`
+
+# Box
+Backs up `seagate1` and databases
+
+FTP to Box
+
+
+<!--
 # Time machine-like
 
 This option is used to back up home folders (`/home`), 
@@ -47,7 +60,6 @@ And add this line to it (note that since this is in `root`'s crontab, `sudo` is 
 # Box data backup
 # Recovery protocol
 
-<!--
 This document is a WIP. It includes protocols for both backing up and recovering data.
 
 # Backup Protocol
