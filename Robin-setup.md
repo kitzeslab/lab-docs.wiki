@@ -114,8 +114,6 @@ Thanks to `brew services start mongodb`, mongodb is started and will restart on 
 
 Now MongoDB should start automatically on login. Its data are stored in `/data/db`.
 
-# TODO: how to move /data/db if necessary?
-
 
 ## Set up JupyterHub
 
