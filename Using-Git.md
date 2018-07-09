@@ -27,7 +27,7 @@ Our lab workflow is called the fork-pull request workflow. For a quick reference
 #### Fork & clone
 The fork-pull workflow starts with a fork. For our lab projects, you'll fork Barry's repository by clicking the "Fork" button on its GitHub page.
 
-Go to the repository's main page and click the green "clone or download" button.
+After forking the repository, go to **your** fork's the main page and click the green "clone or download" button.
 Copy the URL. Then clone the repository locally into your preferred directory, e.g. `~/Repositories`:
 
 ```
