@@ -1,7 +1,7 @@
 # Table of contents
 * [Initial setup](#initial-setup)
 * [Forking a repository](#forking-a-repository)
-* [Set up OpenBird on a computer other than `phoebe`](#external-setup)
+* [Set up OpenBird](#setup)
 * [Pull upstream changes](#pull-upstream-changes)
 * [Branches and pull requests](#branches-and-pull-requests)
 
@@ -65,12 +65,11 @@ upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 ```
 
 [back to top](#table-of-contents)
-# External setup 
+# Setup
 
-The next steps are already complete on `phoebe`, and don't need to be redone unless you're planning to run the code on another computer. If you're not running OpenBird on a computer other than `phoebe`, you can skip this section.
 
 #### Installing packages
-OpenBird has some dependencies that you'll need to get. These are already installed on `phoebe`, but 
+OpenBird has some dependencies that you'll need to get:
 
 ```
 $ sudo apt-get install libsamplerate0 libsamplerate0-dev
@@ -82,6 +81,9 @@ And move inside the repo dir, e.g. `~/Repositories/openbird`, to install the oth
 ```
 $ sudo $(which pip) install -r requirements.txt
 ```
+
+On our own computer, we used `pip install --user` to install these programs in `~/.local`.
+
 
 #### Odds & ends
 
