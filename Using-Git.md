@@ -1,7 +1,6 @@
 # Table of contents
 * [Initial setup](#initial-setup)
 * [Forking a repository](#forking-a-repository)
-* [Set up OpenBird](#set-up-openbird)
 * [Pull upstream changes](#pull-upstream-changes)
 * [Branches and pull requests](#branches-and-pull-requests)
 
@@ -63,34 +62,6 @@ origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
 upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
 upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 ```
-
-[back to top](#table-of-contents)
-# Set up OpenBird
-
-
-#### Installing packages
-OpenBird has some dependencies that you'll need to get:
-
-```
-$ sudo apt-get install libsamplerate0 libsamplerate0-dev
-$ sudo $(which pip) install git+https://github.com/gregorias/samplerate
-```
-
-And move inside the repo dir, e.g. `~/Repositories/openbird`, to install the other requirements
-
-```
-$ sudo $(which pip) install -r requirements.txt
-```
-
-On our own computer, we used `pip install --user` to install these programs in `~/.local`.
-
-
-#### Odds & ends
-
-You'll need to have MongoDB running on your instance as well. See the guide to that if you have trouble with it
-
-Make sure you save your data to an accessible place on your laptop (i.e. somewhere with fast read & write speeds, if you're planning on doing big analyses!).
-
 
 [back to top](#table-of-contents)
 # Pull upstream changes
