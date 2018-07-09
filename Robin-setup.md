@@ -229,7 +229,9 @@ Edit some system settings as well: open System Preferences > Sharing > enable Re
 
 # Maintaining `robin`
 
-## TODO: Backups 
+## Backups
+
+See the Backups document for more information
 
 ## Storage
 
@@ -251,9 +253,9 @@ To maintain these services, use `launchctl`.
 
 ### Anaconda
 
+* Only install packages from the `admin` account
 * To update: navigate to the `anaconda` directory and run `conda update conda`.
 * To update packages (be careful! Using this could break how programs work!): `conda update --all`
-* Only install packages from the `admin` account
 
 ### TODO: R, JupyterHub
 
