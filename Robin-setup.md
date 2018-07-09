@@ -1,29 +1,3 @@
-# TODO: openbird info
-[reorganize this section]
-conda install -c conda-forge python.app
-
-Might have to install python as a framework
-
-
-
-Now python in /usr/bin/pythonw
-
-If using conda, use pythonw, otherwise use python
-
--- packages --
-
-For openbird: we have used `pip install --user` - can just delete these if there are problems - should install in ~/.local
-
--- tmux --
-
-for things that have to run a long time & you want to keep running if you have to leave
-
-* New tmux session: `tmux new -s <descriptive-session-name>`
-* Detach from session: ^B then D
-* View sessions: `tmux ls`
-* Reattach to session: `tmux attach -t <descriptive-session-name>`
-
-
 # Initial setup
 
 Start with a single administrator account, `kitzeslab`.
@@ -293,3 +267,13 @@ As specified by our plist files above, we have logs for MongoDB and JupyterHub i
    * Output: `/var/log/jupyterhub.stderr`
 
 ## TODO: establish logs for backups
+
+## Running long programs: `tmux`
+
+This package allows you run programs in the background. This is helpful for long programs that you'd like to keep running, even if you leave.
+
+* New tmux session: `tmux new -s <descriptive-session-name>`
+* Detach from session: ^B then D
+* View sessions: `tmux ls`
+* Reattach to session: `tmux attach -t <descriptive-session-name>`
+
