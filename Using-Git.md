@@ -1,6 +1,6 @@
 # Table of contents
 * [Initial setup](#initial-setup)
-* [Forking a repository](#forking-a-repository)
+* [Configuring a fork](#configuring-a-fork)
 * [Pull upstream changes](#pull-upstream-changes)
 * [Branches and pull requests](#branches-and-pull-requests)
 
@@ -21,11 +21,12 @@ Follow [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you a
 Our lab workflow is called the fork-pull request workflow. For a quick reference to this style of using Git, see [here](https://github.com/susam/gitpr). A more detailed reference follows below.
 
 [back to top](#table-of-contents)
-# Forking a repository
+# Configuring a fork
 
-The fork-pull workflow starts with a fork. For our lab projects, you'll create a fork of OpenBird by forking either Tessa's or Barry's repository. (If you're not sure which one to fork, ask Tessa.) 
 
-#### Clone fork
+#### Fork & clone
+The fork-pull workflow starts with a fork. For our lab projects, you'll fork Barry's repository by clicking the "Fork" button on its GitHub page.
+
 Go to the repository's main page and click the green "clone or download" button.
 Copy the URL. Then clone the repository locally into your preferred directory, e.g. `~/Repositories`:
 
