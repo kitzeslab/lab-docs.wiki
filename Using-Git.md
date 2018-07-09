@@ -1,7 +1,7 @@
 # Table of contents
 * [Initial setup](#initial-setup)
 * [Forking a repository](#forking-a-repository)
-* [Set up OpenBird](#setup)
+* [Set up OpenBird] (#set-up-openbird)
 * [Pull upstream changes](#pull-upstream-changes)
 * [Branches and pull requests](#branches-and-pull-requests)
 
@@ -65,7 +65,7 @@ upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 ```
 
 [back to top](#table-of-contents)
-# Set up OpenBird(#setup)
+# Set up OpenBird (#set-up-openbird)
 
 
 #### Installing packages
