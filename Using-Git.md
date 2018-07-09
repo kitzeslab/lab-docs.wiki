@@ -65,7 +65,7 @@ upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 ```
 
 [back to top](#table-of-contents)
-# Set up OpenBird
+# Set up OpenBird(#setup)
 
 
 #### Installing packages
