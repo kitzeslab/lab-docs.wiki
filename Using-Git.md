@@ -1,7 +1,7 @@
 # Table of contents
 * [Initial setup](#initial-setup)
 * [Forking a repository](#forking-a-repository)
-* [Set up OpenBird] (#set-up-openbird)
+* [Set up OpenBird](#set-up-openbird)
 * [Pull upstream changes](#pull-upstream-changes)
 * [Branches and pull requests](#branches-and-pull-requests)
 
