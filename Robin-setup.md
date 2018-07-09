@@ -245,8 +245,9 @@ To maintain these services, use `launchctl`.
 
 ## Updates
 
-### TODO: update this - Homebrew
-` brew update`
+### Homebrew
+* To update Homebrew itself and download package updates: ` brew update`
+* To install package upgrades: `brew upgrade`
 
 ### TODO: update this - Anaconda, R, and JupyterHub
 
