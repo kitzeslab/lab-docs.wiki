@@ -243,19 +243,25 @@ Both MongoDB and JupyterHub are system services under `/Library/LaunchDaemons/`.
 To maintain these services, use `launchctl`.
 
 
-## Updates
+## Perform updates
 
 ### Homebrew
 * To update Homebrew itself and download package updates: ` brew update`
 * To install package upgrades: `brew upgrade`
 
-### TODO: update this - Anaconda, R, and JupyterHub
+### Anaconda
 
 * To update: navigate to the `anaconda` directory and run `conda update conda`.
 * To update packages (be careful! Using this could break how programs work!): `conda update --all`
 * Only install packages from the `admin` account
 
+### TODO: R, JupyterHub
+
+Will update this when it comes up
+
 ## TODO: Homebrew challenges
+
+Will update this when it comes up
 
 https://hashrocket.com/blog/posts/keep-anaconda-from-constricting-your-homebrew-installs
 
@@ -268,8 +274,9 @@ As specified by our plist files above, we have logs for MongoDB and JupyterHub i
    * Output: `/var/log/jupyterhub.stderr`
 
 ## TODO: establish logs for backups
+Will update this when it comes up
 
-## Running long programs: `tmux`
+## Run long programs: `tmux`
 
 This package allows you run programs in the background. This is helpful for long programs that you'd like to keep running, even if you leave.
 
