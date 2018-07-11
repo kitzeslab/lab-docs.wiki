@@ -1,13 +1,15 @@
+
+# Box
+Backs up `seagate1` and databases
+
+## `seagate1`
+After all data from a certain field date are added to the computer, zip the date folder and store the zipped folder on the desktop. Then use FileZilla to log into the Kitzes Lab Pitt account and back up to Box with server `ftp.box.com` and port `21`.
+
 # Time machine
 Backs up computer
 
 # Backblaze
 Backs up computer & `seagate1`
-
-# Box
-Backs up `seagate1` and databases
-
-FTP to Box
 
 
 <!--
