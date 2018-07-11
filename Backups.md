@@ -7,7 +7,7 @@ Backs up `seagate1` and databases
 coming soon--both data (from OSS) and metadata (from field)
 
 ### `seagate1`
-After all data from a certain field date are added to the computer, zip the date folder and store the zipped folder on the desktop. Then use FileZilla to log into the Kitzes Lab Pitt account and back up to Box with server `ftp.box.com` and port `21`.
+After all data from a certain field date are added to the computer, zip the date folder and store the zipped folder on the desktop. Then use FileZilla to log into the Kitzes Lab Pitt account and back up the zipped folder to Box. Use server `ftp.box.com` and port `21`.
 
 # Time machine
 Backs up computer
