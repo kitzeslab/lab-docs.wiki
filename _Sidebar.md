@@ -8,6 +8,7 @@
 
 #### Reference
 
+* [Helpful shell commands](https://github.com/rhine3/lab-docs/wiki/Helpful-shell-commands)
 * [Using Git](https://github.com/rhine3/lab-admin/wiki/Using-Git)
 * [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
 * [MongoDB](https://github.com/rhine3/lab-admin/wiki/Using-Mongo)
