@@ -245,7 +245,10 @@ Both MongoDB and JupyterHub are system services under `/Library/LaunchDaemons/`.
 To maintain these services, use `launchctl`.
 
 If you need to edit the services' configurations, you can do so by editing the respective
-`.plist` file under `/Library/LaunchDaemons/` and reloading the service using the following:
+`.plist` file under `/Library/LaunchDaemons/` and reloading the service using the following code. 
+Before doing this, **ensure that no processes will be interrupted**, e.g. choose "Running" from the 
+side menu in JupyterLab and double-check that any notebooks with running kernels are saved and
+aren't actively running code.
 
 ```
 launchctl unload /Library/LaunchDaemons/<.plist name>
