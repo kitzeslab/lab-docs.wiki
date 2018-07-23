@@ -194,7 +194,7 @@ Save the following in `/Library/LaunchDaemons/local.jupyterhub.plist`:
 	<key>EnvironmentVariables</key>
 	<dict>
 		<key>PATH</key>
-		<string>/anaconda3/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/X11/bin</string>
+		<string>/Library/TeX/Distributions/.DefaultTeX/Contents/Programs/texbin:/anaconda3/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/X11/bin</string>
 	</dict>
 
 	<key>RunAtLoad</key>
