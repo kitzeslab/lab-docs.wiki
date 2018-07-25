@@ -1,11 +1,14 @@
-### 1. Set up the repository 
+# 1. Set up the repository 
 
 If you are a user, you'll want to [clone](https://help.github.com/articles/cloning-a-repository/) the OpenBird repository. If you're a contributor, you'll want to [fork and clone](https://github.com/rhine3/lab-docs/wiki/Using-Git#configuring-a-fork) it.
 
 After getting the code onto your machine, you will need to make sure the code's dependencies are installed.
 
-#### Installing packages
-OpenBird has some dependencies that you'll need to get:
+## TODO: conda version and pip version - Installing packages
+
+### conda version: unsatisfiable error...
+
+### Pip version
 
 ```
 $ sudo apt-get install libsamplerate0 libsamplerate0-dev
