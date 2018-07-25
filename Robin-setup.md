@@ -37,9 +37,9 @@ On Mac, using `matplotlib` requires that we use python as a framework. Not doing
 
 We did several things to try to fix this error, but we aren't sure which was the true ticket. I wasn't here for most of this process, so I can only recount bits and pieces of it.
 
-* We installed `python.app`: `$ conda install -c conda-forge python.app`
-* With Python in `/usr/bin/pythonw`, we started Python files with the following line: `#!/usr/bin/env pythonw`. The instruction at this point was that if we were using `conda`, we were to use `pythonw`, otherwise use regular Python.
-* But we were still getting errors with `matplotlib`. We ended up creating a file, `/Users/kitzeslab/.matplotlib/matplotlibrc`, with the text `backend: TkAgg`. That seemed to fix the problem, and we were able to take away the line at the beginning of files.
+* We installed `python.app`: `$ conda install -c conda-forge python.app`, but decided we could work around it.
+* The `matplotlib` documentation suggested that we use `pythonw` instead of `python`. With Python in `/usr/bin/pythonw`, we started Python files with the following line: `#!/usr/bin/env pythonw`. The instruction at this point was that if we were using `conda`, we were to use `pythonw`, otherwise use regular Python. 
+* But we were still getting errors with `matplotlib`. We ended up creating a file, `/Users/kitzeslab/.matplotlib/matplotlibrc`, with the text `backend: TkAgg`. That seemed to fix the problem. Now, all files are prepended with the line `#!/usr/bin/env python` instead of `pythonw`.
 
 ## Set up `mongodb` as a service
 
