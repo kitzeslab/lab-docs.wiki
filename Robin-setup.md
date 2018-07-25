@@ -25,6 +25,7 @@ Homebrew & conda packages:
 $ brew install vim git libsamplerate tmux
 $ conda install pymongo
 $ conda install -c conda-forge opencv
+$ conda install -c anaconda docopt
 ```
 
 ## Python as a framework
