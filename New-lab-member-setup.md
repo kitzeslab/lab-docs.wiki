@@ -65,7 +65,7 @@ Make you an account for:
 Give you or your account access to:
 * Durrant Lab VPN
 * The lab (by card)
-* OpenBird on Git
-* Box data folder (not the backup folder)
+* Kitzes Lab Google Drive 
 * Kitzes Lab Zotero
-* Kitzes Lab Google Drive
+* Box data folder (not the backup folder)
+* OpenBird on Git
