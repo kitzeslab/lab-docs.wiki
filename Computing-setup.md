@@ -10,14 +10,14 @@ To SSH,
    * Enter your Pitt username and password.
    * Select the Durrant Lab role after completing the Duo login
    
-2. SSH into `phoebe` with your username, e.g.:
+2. SSH into `robin` with the lab username:
 
-        ssh username@phoebe.<rest of domain name>
+        ssh <username>@robin.<rest of domain name>
 
-3. Enter your password for your account on `phoebe` when prompted.
+3. Enter your password for your account on `robin` when prompted.
 
 ## Configuring an SSH alias
-If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log in with the command `ssh phoebe`.
+If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log in with the command `ssh robin`.
 
 1. Open (or create) an SSH config file, `~/.ssh/config` on your local machine (i.e. the one you're sitting at). Use whatever text editor you're familiar with, or `nano` if you're not sure what to use.
 
@@ -25,7 +25,7 @@ If the idea of typing in a long address every time you SSH doesn't excite you, i
 
 2. Insert these lines with your own Phoebe username after `User`, and the correct domain name for HostName. Note that each indented line must be tabbed, not spaced
 
-        Host phoebe
+        Host robin
                 HostName %h.<rest of domain name>
                 ForwardX11 yes
                 ForwardX11Trusted yes
