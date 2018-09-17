@@ -255,6 +255,7 @@ aren't actively running code.
 launchctl unload /Library/LaunchDaemons/<.plist name>
 launchctl load /Library/LaunchDaemons/<.plist name>
 launchctl start /Library/LaunchDaemons/<.plist name>
+launchctl list
 ```
 
 If `launchctl start` doesn't start the service, restart the computer.
