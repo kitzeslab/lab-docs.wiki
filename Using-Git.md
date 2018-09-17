@@ -136,12 +136,10 @@ This helps to:
 * Allow for testing of the feature/fix while keeping a standard version of the code around
 
 In general, the workflow is as follows: 
-* Fetch from the `develop` branch upstream
-* Make a branch in your own repository for the feature
-* Build the feature, committing to your feature branch as it is built
-* Then, submit a pull request (PR) from your feature branch onto the main repo's `develop` branch
-* Once the PR is accepted you can delete your feature branch, and pull from the `develop` branch again.
-
+* Make a branch for your feature off of the `develop` branch
+* Build the feature, committing to the feature branch as it is built
+* Then, submit a pull request (PR) to the `develop` branch
+* Once the PR is accepted, delete your feature branch
 
 Here are some helpful commands.
 
