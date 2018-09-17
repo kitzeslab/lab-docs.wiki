@@ -138,6 +138,14 @@ This helps to:
 * Keep track of all the changes happening in one project
 * Allow for testing of the feature/fix while keeping a standard version of the code around
 
+You have forked from master.
+First, pull from the `develop` branch.
+Then branch off of `develop` called `my_feature`.
+Commit to `my_feature` as you build the feature.
+Then, pull request from your `my_feature` branch onto the main repo's `develop` branch. 
+Once the PR is accepted you can delete your `my_feature` branch, and pull from the `develop` branch again.
+
+
 #### Check what branch you're on
 
 This checks the available branches and lets you know which one you're on.
