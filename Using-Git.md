@@ -25,7 +25,7 @@ Our lab workflow is called the fork-pull request workflow. For a quick reference
 
 
 #### Fork & clone
-The fork-pull workflow starts with a fork. For our lab projects, you'll fork Barry's repository by clicking the "Fork" button on its GitHub page.
+The fork-pull workflow starts with a fork. Just click the "Fork" button on the main repository's GitHub page.
 
 After forking the repository, go to **your** fork's the main page and click the green "clone or download" button.
 Copy the URL. Then clone the repository locally into your preferred directory, e.g. `~/Repositories`:
@@ -35,20 +35,17 @@ $ cd ~/Repositories
 $ git clone https://URL-to-your-fork
 ```
 
-#### Configure upstream remote
-Right after you clone your fork, you should also configure the remote (i.e., online) location 
-for the upstream repository, i.e. Barry's or Tessa's, whichever repo you forked from.
+#### Configure remotes
+Run this command to view your fork's current remotes. At first, it should produce this output:
 
-Run this command to view your fork's current remotes. If the upstream remote hasn't been configured,
-the command will produce this output: 
 ```
 $ git remote -v
 origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
 origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
 ```
 
-Go to the upstream repo on GitHub.com and click the green "clone or download" button to copy the link.
-Then run this command to add the upstream:
+Right after you clone your fork, you should also configure the remote (i.e., online) location 
+for the upstream repository, i.e. the main repo you forked from. Go to the upstream repo on GitHub.com and click the green "clone or download" button to copy the link. Then run this command to add the upstream:
 
 ```
 $ git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git
@@ -138,13 +135,15 @@ This helps to:
 * Keep track of all the changes happening in one project
 * Allow for testing of the feature/fix while keeping a standard version of the code around
 
-You have forked from master.
-First, pull from the `develop` branch.
-Then branch off of `develop` called `my_feature`.
-Commit to `my_feature` as you build the feature.
-Then, pull request from your `my_feature` branch onto the main repo's `develop` branch. 
-Once the PR is accepted you can delete your `my_feature` branch, and pull from the `develop` branch again.
+In general, the workflow is as follows: 
+* Fetch from the `develop` branch upstream
+* Make a branch in your own repository for the feature
+* Build the feature, committing to your feature branch as it is built
+* Then, submit a pull request (PR) from your feature branch onto the main repo's `develop` branch
+* Once the PR is accepted you can delete your feature branch, and pull from the `develop` branch again.
 
+
+Here are some helpful commands.
 
 #### Check what branch you're on
 
