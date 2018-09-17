@@ -21,7 +21,7 @@ Follow [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you a
 Our lab workflow is called the fork-pull request workflow. For a quick reference to this style of using Git, see [here](https://github.com/susam/gitpr). A more detailed reference follows below.
 
 [back to top](#table-of-contents)
-# Configuring a fork
+# Configure a fork
 
 
 #### Fork & clone
