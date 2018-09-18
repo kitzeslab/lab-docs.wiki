@@ -255,7 +255,7 @@ aren't actively running code.
 launchctl unload /Library/LaunchDaemons/<.plist name>
 launchctl load /Library/LaunchDaemons/<.plist name>
 launchctl start /Library/LaunchDaemons/<.plist name>
-sudo launchctl list #sudo is required due to root having a separate list than user
+sudo launchctl list | grep local #sudo is required due to root having a separate list than user
 ```
 
 If `launchctl start` doesn't start the service, restart the computer.
