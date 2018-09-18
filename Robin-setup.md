@@ -252,9 +252,9 @@ side menu in JupyterLab and double-check that any notebooks with running kernels
 aren't actively running code.
 
 ```
-launchctl unload /Library/LaunchDaemons/<.plist name>
-launchctl load /Library/LaunchDaemons/<.plist name>
-launchctl start /Library/LaunchDaemons/<.plist name>
+sudo launchctl unload /Library/LaunchDaemons/<.plist name>
+sudo launchctl load /Library/LaunchDaemons/<.plist name>
+sudo launchctl start /Library/LaunchDaemons/<.plist name>
 sudo launchctl list | grep local #sudo is required due to root having a separate list than user
 ```
 
