@@ -178,7 +178,7 @@ Save the following in `/Library/LaunchDaemons/local.jupyterhub.plist`:
 	</array>
 
 	<key>OnDemand</key>
-	<false/>
+	<true/> 
 
 	<key>ServiceDescription</key>
 	<string>JupyterHub Service</string>
