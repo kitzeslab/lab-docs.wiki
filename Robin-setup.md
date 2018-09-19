@@ -1,6 +1,6 @@
 # Initial setup
 
-Start with a single administrator account, `kitzeslab`.
+Start with a single administrator account, `admin`. 
 
 ## Install packages
 
@@ -224,9 +224,7 @@ $ R
 
 ## Enable SSH for users
 
-Make sure Eric has enabled the desired port/hostname. To allow users to SSH, you'll have to add them to the SSH group, `com.apple.access_ssh`.
-
-Edit some system settings as well: open System Preferences > Sharing > enable Remote Login. Prevent the computer from sleeping when its screen is off at System Preferences > Energy Saver.
+Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
 
 # Maintaining `robin`
 
