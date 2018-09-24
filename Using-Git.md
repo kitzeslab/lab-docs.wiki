@@ -123,7 +123,7 @@ This could be a LOT of changes, depending on how much has happened upstream!
 Now that your local repository is updated, update your repository on GitHub.com as well:
 
 ```
-$ git push
+$ git push -u origin
 ```
 
 
