@@ -22,7 +22,7 @@ Move all `.dmg`s and other download files to trash!
 Homebrew & conda packages:
 
 ```
-$ brew install vim git libsamplerate tmux
+$ brew install vim git libsamplerate tmux wget
 $ conda install pymongo
 $ conda install -c conda-forge opencv
 $ conda install -c anaconda docopt shapely
