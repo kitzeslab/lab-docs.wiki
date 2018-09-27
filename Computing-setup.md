@@ -1,5 +1,5 @@
-## SSH into `phoebe`: 
-Our lab computer, `phoebe`, can be used for data storage and small analyses. If you don't already have an account, see an admin (Justin or Tessa) to create one. We will also have to ask for you to be added to the Durrant Lab VPN role.
+## SSH into `robin`: 
+Our lab computer, `robin`, can be used for data storage and small analyses. If you don't already have an account, see an admin (Justin or Tessa) to create one. We will also have to ask for you to be added to the Durrant Lab VPN role.
 
 To SSH, 
 1. Get onto the Durrant Lab VPN using Pulse Secure. (You'll have to select the Durrant Lab role.) :
