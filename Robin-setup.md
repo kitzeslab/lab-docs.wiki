@@ -302,3 +302,7 @@ This package allows you run programs in the background. This is helpful for long
 * View sessions: `tmux ls`
 * Reattach to session: `tmux attach -t <descriptive-session-name>`
 
+## User accounts
+
+TODO: add `conda` to users' `.bash_profile` automatically
+
