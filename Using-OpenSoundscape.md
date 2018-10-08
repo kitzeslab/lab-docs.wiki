@@ -1,6 +1,6 @@
 # 1. Set up the repository 
 
-If you are a user, you'll want to [clone](https://help.github.com/articles/cloning-a-repository/) the OpenBird repository. If you're a contributor, you'll want to [fork and clone](https://github.com/rhine3/lab-docs/wiki/Using-Git#configuring-a-fork) it.
+If you are a user, you'll want to [clone](https://help.github.com/articles/cloning-a-repository/) the OpenSoundscape repository. If you're a contributor, you'll want to [fork and clone](https://github.com/rhine3/lab-docs/wiki/Using-Git#configuring-a-fork) it.
 
 After getting the code onto your machine, you will need to make sure the code's dependencies are installed.
 
@@ -15,7 +15,7 @@ $ sudo apt-get install libsamplerate0 libsamplerate0-dev
 $ sudo $(which pip) install git+https://github.com/gregorias/samplerate
 ```
 
-And move inside the repo dir, e.g. `~/Repositories/openbird`, to install the other requirements
+And move inside the repo dir, e.g. `~/Repositories/opensoundscape`, to install the other requirements
 
 ```
 $ sudo $(which pip) install -r requirements.txt
@@ -40,7 +40,7 @@ You will also have to make a `.csv` listing of your files--see below for more in
 
 Some guidance on how to make this:
 
-First, copy the default configuration and rename it descriptively, e.g.: ```cp config/openbird.ini ./preprocessing_tests.ini```
+First, copy the default configuration and rename it descriptively, e.g.: ```cp config/opensoundscape.ini ./preprocessing_tests.ini```
 
 #### MongoDB databases
 The .ini file specifies what database will be created or used. Within that database, data are stored in collections, the name of which is also specified by this project. 
@@ -56,10 +56,10 @@ The first column of this file must contain the paths of all files you're analyzi
 
 ### 4. Preprocess & check the results 
 
-Here's an example preprocessing command, run from within the directory that contains `openbird.py`.
+Here's an example preprocessing command, run from within the directory that contains `opensoundscape.py`.
 
 ```
-$ ./openbird.py spect_gen -i detections.ini
+$ ./opensoundscape.py spect_gen -i detections.ini
 ```
 
 Use these functions on MongoDB to make sure everything worked alright:
