@@ -1,6 +1,6 @@
 Table of contents:
 
-* [Installing packages](#packages)
+* [Install packages](#install-packages)
 * [User setup](#user-setup)
 * [MongoDB](#mongodb)
 * [JupyterHub](#jupyterhub)
