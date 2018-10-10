@@ -42,6 +42,12 @@ We did several things to try to fix this error, but we aren't sure which was the
 * The `matplotlib` documentation suggested that we use `pythonw` instead of `python`. With Python in `/usr/bin/pythonw`, we started Python files with the following line: `#!/usr/bin/env pythonw`. The instruction at this point was that if we were using `conda`, we were to use `pythonw`, otherwise use regular Python. 
 * But we were still getting errors with `matplotlib`. We ended up creating a file, `/Users/kitzeslab/.matplotlib/matplotlibrc`, with the text `backend: TkAgg`. That seemed to fix the problem. Now, all files are prepended with the line `#!/usr/bin/env python` instead of `pythonw`.
 
+
+## Enable SSH for users
+
+Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
+
+
 ## Set up `mongodb` as a service
 
 
@@ -219,90 +225,3 @@ Manage R using R's command line package manager
 $ R
 > install.packages("spatstat", "nimble")
 ```
-
-
-
-## Enable SSH for users
-
-Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
-
-# Maintaining `robin`
-
-## Backups
-
-See the Backups document for more information
-
-## Storage
-
-* List block devices: `diskutil list`
-* Show where filesystems are mounted: `mount`
-* View percentage storage capacity used on mounts: `df -h`
-
-## Services
-
-Both MongoDB and JupyterHub are system services under `/Library/LaunchDaemons/`.
-To maintain these services, use `launchctl`.
-
-If you need to edit the services' configurations, you can do so by editing the respective
-`.plist` file under `/Library/LaunchDaemons/` and reloading the service using the following code. 
-Before doing this, **ensure that no processes will be interrupted**, e.g. choose "Running" from the 
-side menu in JupyterLab and double-check that any notebooks with running kernels are saved and
-aren't actively running code.
-
-```
-sudo launchctl unload /Library/LaunchDaemons/<.plist name>
-sudo launchctl load /Library/LaunchDaemons/<.plist name>
-sudo launchctl start /Library/LaunchDaemons/<.plist name>
-sudo launchctl list | grep local #sudo is required due to root having a separate list than user
-```
-
-If `launchctl start` doesn't start the service, restart the computer.
-
-
-
-## Perform updates
-
-### Homebrew
-* To update Homebrew itself and download package updates: ` brew update`
-* To install package upgrades: `brew upgrade`
-
-### Anaconda
-
-* Only install packages from the `admin` account
-* To update: navigate to the `anaconda` directory and run `conda update conda`.
-* To update packages (be careful! Using this could break how programs work!): `conda update --all`
-
-### TODO: R, JupyterHub
-
-Will update this when it comes up
-
-## TODO: Homebrew challenges
-
-Will update this when it comes up
-
-https://hashrocket.com/blog/posts/keep-anaconda-from-constricting-your-homebrew-installs
-
-## Check logs
-
-As specified by our plist files above, we have logs for MongoDB and JupyterHub in the following locations:
-* MongoDB: `/usr/local/var/log/mongodb/output.log`
-* JupyterHub:
-   * Error: `/var/log/jupyterhub.stdout`
-   * Output: `/var/log/jupyterhub.stderr`
-
-## TODO: establish logs for backups
-Will update this when it comes up
-
-## Run long programs: `tmux`
-
-This package allows you run programs in the background. This is helpful for long programs that you'd like to keep running, even if you leave.
-
-* New tmux session: `tmux new -s <descriptive-session-name>`
-* Detach from session: ^B then D
-* View sessions: `tmux ls`
-* Reattach to session: `tmux attach -t <descriptive-session-name>`
-
-## User accounts
-
-TODO: add `conda` to users' `.bash_profile` automatically
-
