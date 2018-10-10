@@ -1,3 +1,4 @@
+# Standard commands
 
 * `ssh kitzeslab@<robin's URL>`
 * `pwd` - print working directory. This is the directory, aka the "folder", that you're issuing commands from.
@@ -12,3 +13,14 @@
 * `mkdir /Users/tessa/Recordings/MSD-0001` - make the directory `MSD-0001` within preexisting directory `/Users/tessa/Recordings/`. 
 * `scp kitzeslab@<robin's URL>:/Volumes/seagate1/data/field-data/<date folder>/<card folder>/<filename>.WAV .` - copy a file into your current working directory (specified by `.`). 
 * `scp kitzeslab@<robin's URL>:/Volumes/seagate1/data/field-data/<date folder>/<card folder>/<filename>.WAV /Users/<username>/Recordings` - copy a file into the directory `/Users/<username>/Recordings`.
+
+# Helpful programs
+
+### Run long programs: `tmux`
+
+This package allows you run programs in the background. Use this for long programs that you'd like to keep running, even if you leave, exit your SSH session, etc.
+
+* New tmux session: `tmux new -s <descriptive-session-name>`
+* Detach from session: ^B then D
+* View sessions: `tmux ls`
+* Reattach to session: `tmux attach -t <descriptive-session-name>`
