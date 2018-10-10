@@ -1,10 +1,9 @@
-# Initial setup
-
 Start with a single administrator account, `admin`. 
 
-## Install packages
+# Install packages
 
-### Web downloads
+## Downloads from web
+Web downloads:
 * [Google Chrome](https://www.google.com/chrome/)
 * [Homebrew](https://brew.sh/)
 * [iTerm2](https://www.iterm2.com/)
@@ -17,10 +16,7 @@ Start with a single administrator account, `admin`.
 
 Move all `.dmg`s and other download files to trash!
 
-### Misc. packages
-
 Homebrew & conda packages:
-
 ```
 $ brew install vim git libsamplerate tmux wget
 $ conda install pymongo
@@ -43,7 +39,7 @@ We did several things to try to fix this error, but we aren't sure which was the
 * But we were still getting errors with `matplotlib`. We ended up creating a file, `/Users/kitzeslab/.matplotlib/matplotlibrc`, with the text `backend: TkAgg`. That seemed to fix the problem. Now, all files are prepended with the line `#!/usr/bin/env python` instead of `pythonw`.
 
 
-## Enable SSH for users
+# Enable SSH for users
 
 Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
 
