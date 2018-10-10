@@ -7,7 +7,7 @@
 * [Robin maintenance](https://github.com/rhine3/lab-docs/wiki/Robin-maintenance)
 
 #### Reference
-* [Shell, etc.](https://github.com/rhine3/lab-docs/wiki/Using-the-shell)
+* [Using the shell](https://github.com/rhine3/lab-docs/wiki/Using-the-shell)
 * [MongoDB](https://github.com/rhine3/lab-admin/wiki/Using-Mongo)
 * [Using Git](https://github.com/rhine3/lab-admin/wiki/Using-Git)
 * [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
