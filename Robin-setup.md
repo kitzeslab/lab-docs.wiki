@@ -1,6 +1,11 @@
-Start with a single administrator account, `admin`. 
+Table of contents:
 
-# Install packages
+* [Installing packages](#packages)
+* [User setup](#user-setup)
+* [MongoDB](#mongodb)
+* [JupyterHub](#jupyterhub)
+
+# Packages
 
 ### Downloads from web
 Web downloads:
@@ -39,13 +44,16 @@ We did several things to try to fix this error, but we aren't sure which was the
 * But we were still getting errors with `matplotlib`. We ended up creating a file, `/Users/kitzeslab/.matplotlib/matplotlibrc`, with the text `backend: TkAgg`. That seemed to fix the problem. Now, all files are prepended with the line `#!/usr/bin/env python` instead of `pythonw`.
 
 
-# Enable SSH for users
+# User setup
 
+### Install SSH for users
 Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
 
+### Create user accounts
 
-# Set up `mongodb` as a service
+# MongoDB
 
+Set up MongoDB as a service.
 
 <!--
 
@@ -108,7 +116,9 @@ Thanks to `brew services start mongodb`, mongodb is started and will restart on 
 Now MongoDB should start automatically on login. Its data are stored in `/data/db`.
 
 
-# Set up JupyterHub
+# JupyterHub
+
+Set JupyterHub to run as a service.
 
 ### Initial setup
 * After installing Anaconda (link above), verify location of Python: `$ which python` (expected output: `/anaconda3/bin/python`)
