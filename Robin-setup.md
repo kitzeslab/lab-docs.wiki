@@ -2,7 +2,7 @@ Start with a single administrator account, `admin`.
 
 # Install packages
 
-## Downloads from web
+### Downloads from web
 Web downloads:
 * [Google Chrome](https://www.google.com/chrome/)
 * [Homebrew](https://brew.sh/)
@@ -24,7 +24,7 @@ $ conda install -c conda-forge opencv
 $ conda install -c anaconda docopt shapely
 ```
 
-## Python as a framework
+### Python as a framework
 
 On Mac, using `matplotlib` requires that we use python as a framework. Not doing so results in an error: 
 ```
@@ -44,7 +44,7 @@ We did several things to try to fix this error, but we aren't sure which was the
 Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
 
 
-## Set up `mongodb` as a service
+# Set up `mongodb` as a service
 
 
 <!--
@@ -108,7 +108,7 @@ Thanks to `brew services start mongodb`, mongodb is started and will restart on 
 Now MongoDB should start automatically on login. Its data are stored in `/data/db`.
 
 
-## Set up JupyterHub
+# Set up JupyterHub
 
 ### Initial setup
 * After installing Anaconda (link above), verify location of Python: `$ which python` (expected output: `/anaconda3/bin/python`)
