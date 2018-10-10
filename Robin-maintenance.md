@@ -28,10 +28,6 @@ Some helpful maintenance commands:
 * Show where filesystems are mounted: `mount`
 * View percentage storage capacity used on mounts: `df -h`
 
-### Backups
-
-See the Backups document for more information
-
 
 # Services
 
