@@ -1,3 +1,10 @@
+Table of contents:
+
+* [Standard commands](#standard-commands)
+* [Helpful programs](#helpful-programs)
+* [MongoDB](#mongodb)
+* [Cluster computing](#cluster-computing)
+
 # Standard commands
 
 * `ssh kitzeslab@<robin's URL>`
@@ -71,7 +78,7 @@ $ mongorestore -d <new name of database> -c <new name of collection> <.bson file
 ```
 
 
-# CRC & slurm
+# Cluster computing
 
 Get onto the cluster with 
 ```
