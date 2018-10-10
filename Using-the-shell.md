@@ -24,3 +24,20 @@ This package allows you run programs in the background. Use this for long progra
 * Detach from session: ^B then D
 * View sessions: `tmux ls`
 * Reattach to session: `tmux attach -t <descriptive-session-name>`
+
+# Run programs with slurm
+
+Get onto the cluster with 
+```
+ssh h2p.crc.pitt.edu
+```
+
+For software shared between nodes:
+`module spider python` 
+
+Other helpful commands:
+* `module load`
+* `module list`
+* `module unload` 
+* `module purge`
+* `which python`
