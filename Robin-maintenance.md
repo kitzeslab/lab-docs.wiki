@@ -3,6 +3,7 @@ Table of contents
 * [Filesystem](#filesystem)
 * [Services](#services)
 * [Packages](#packages)
+* [Backups](#backups)
 
 # Filesystem
 
