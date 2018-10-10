@@ -90,16 +90,6 @@ As specified by our plist files above, we have logs for MongoDB and JupyterHub i
 ### TODO: establish logs for backups
 Will update this when it comes up
 
-### Run long programs: `tmux`
-
-This package allows you run programs in the background. This is helpful for long programs that you'd like to keep running, even if you leave.
-
-* New tmux session: `tmux new -s <descriptive-session-name>`
-* Detach from session: ^B then D
-* View sessions: `tmux ls`
-* Reattach to session: `tmux attach -t <descriptive-session-name>`
-
-
 # Backups
 
 We have two main components of our system to back up: the system itself, and our stored files and data. Our system is backed up using Time Machine, which saves regular captures of the system to `seagate1`. Our external data are backed up using two cloud services: Box, and Backblaze.
