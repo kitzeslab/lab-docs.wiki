@@ -5,7 +5,7 @@ Table of contents:
 * [MongoDB](#mongodb)
 * [JupyterHub](#jupyterhub)
 
-# Packages
+# Install packages
 
 ### Downloads from web
 Web downloads:
