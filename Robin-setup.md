@@ -51,6 +51,11 @@ Make sure Eric has enabled the desired port/hostname. Open System Preferences > 
 
 ### Create user accounts
 
+### User accounts
+
+TODO: add `conda` to users' `.bash_profile` automatically
+
+
 # MongoDB
 
 Set up MongoDB as a service.
