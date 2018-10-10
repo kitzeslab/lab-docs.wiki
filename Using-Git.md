@@ -1,8 +1,7 @@
 # Table of contents
 * [Initial setup](#initial-setup)
-* [Configuring a fork](#configuring-a-fork)
 * [Pull upstream changes](#pull-upstream-changes)
-* [Branches and pull requests](#branches-and-pull-requests)
+* [Developing with branches](#developing-with-branches)
 
 
 # Initial setup
@@ -11,124 +10,30 @@ Make a GitHub account and make sure you have Git installed on your computer
 
 Make a folder for repositories in your home folder on whatever place you're setting up Git--for instance, you'll probably want to set up some repositories on `phoebe`. 
 
-I call my repo folder `~/Repositories` with a capital R to match 
-the syntax of other user home directories in Linux, Mac, etc.
+Create a folder to keep your git repositories organized, e.g. 
+one called `~/Repositories` or `~/Code`.
+
+
+[back to top](#table-of-contents)
+# TODO
+
+Rewrite this with the following instructions:
+* How to clone 
+* How to stay up-to-date
+* How to switch branches
+* How to push your changes
+
 
 ## Learn the basics
 
 Follow [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you are a first-time user, or need a refresher on how to use Git.
 
-Our lab workflow is called the fork-pull request workflow. For a quick reference to this style of using Git, see [here](https://github.com/susam/gitpr). A more detailed reference follows below.
-
 [back to top](#table-of-contents)
-# Configure a fork
-
-
-#### Fork & clone
-The fork-pull workflow starts with a fork. Just click the "Fork" button on the main repository's GitHub page.
-
-After forking the repository, go to **your** fork's the main page and click the green "clone or download" button.
-Copy the URL. Then clone the repository locally into your preferred directory, e.g. `~/Repositories`:
-
-```
-$ cd ~/Repositories
-$ git clone https://URL-to-your-fork
-```
-
-#### Configure remotes
-Run this command to view your fork's current remotes. At first, it should produce this output:
-
-```
-$ git remote -v
-origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
-origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
-```
-
-Right after you clone your fork, you should also configure the remote (i.e., online) location 
-for the upstream repository, i.e. the main repo you forked from. Go to the upstream repo on GitHub.com and click the green "clone or download" button to copy the link. Then run this command to add the upstream:
-
-```
-$ git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git
-```
-
-Verify the changes have been made:
-
-```
-$ git remote -v
-origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
-origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
-upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
-upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
-```
-
-[back to top](#table-of-contents)
-# Pull upstream changes
-
-(Adapted from [this article](https://help.github.com/articles/syncing-a-fork/).)
-You will likely want to keep your project up-to-date with the upstream, as it may include helpful bug fixes and features. 
-
-#### Fetch upstream changes
-From within the directory of the repository you want to update,
-"fetch" the upstream changes. This command creates a branch, `upstream/master`, on your local machine, in which all of the upstream repositories new commits are stored.
-
-```
-$ git fetch upstream
-remote: Counting objects: 72, done.
-remote: Compressing objects: 100% (19/19), done.
-remote: Total 72 (delta 34), reused 60 (delta 33), pack-reused 11
-Unpacking objects: 100% (72/72), done.
-From https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY
- * [new branch]      master     -> upstream/master
-```
-
-#### Merge the changes
-You've collected these changes into `upstream/master`, but you want
-to merge them into your `master` branch. So, switch to your `master` branch,
-if you're not in it already. (If you are already in it, git will tell you so.)
-
-```
-$ git checkout master
-Switched to branch 'master'
-```
-
-Finally, merge the changes into your local branch with `git merge upstream/master`.
-One of two things can happen here, depending on whether or not you have made
-commits locally that aren't in the upstream branch.
-
-If you have local commits, git will merge the changes with your branch:
-```
-$ git merge upstream/master
-Updating a422352..5fdff0f
-Fast-forward
- README                    |    9 -------
- README.md                 |    7 ++++++
- 2 files changed, 7 insertions(+), 9 deletions(-)
- delete mode 100644 README
- create mode 100644 README.md
-```
-
-If your local branch didn't have any unique commits, Git will instead perform a "fast-forward":
-
-```
-$ git merge upstream/master
-Updating 34e91da..16c56ad
-Fast-forward
- README.md                 |    5 +++--
- 1 file changed, 3 insertions(+), 2 deletions(-)
-```
-
-This could be a LOT of changes, depending on how much has happened upstream!
-
-#### Push the changes
-Now that your local repository is updated, update your repository on GitHub.com as well:
-
-```
-$ git push -u origin
-```
+# Pull changes
 
 
 [back to top](#table-of-contents)
-# Branches and pull requests
+# Developing with branches
 
 If you're working on an ongoing bug fix or new feature implementation, use a separate, descriptively named branch. 
 This helps to:
@@ -139,20 +44,17 @@ In general, the workflow is as follows:
 * Make a branch for your feature off of the `develop` branch
 * Build the feature, committing to the feature branch as it is built
 * Then, submit a pull request (PR) to the `develop` branch
-* Once the PR is accepted, delete your feature branch
+* Once the PR is merged/accepted, delete your feature branch
 
-Here are some helpful commands.
+### Helpful commands
 
-#### Check what branch you're on
-
-This checks the available branches and lets you know which one you're on.
+Check the available branches and see which one you're on:
 
 ```
 $ git branch
 ```
 
-
-#### Create a branch and/or switch to it
+Create or switch to a branch:
 
 ```
 # Create and switch to branch
@@ -163,32 +65,23 @@ $ git checkout <branch_name>
 ```
 
 
-#### Add relevant changes 
-Then add the changes that are relevant to that branch and commit them with 
-a descriptive message.
+### Workflow
+
+The general workflow is:
+
+1. Create a feature branch off the `develop` branch:
+
+```
+git checkout -b <feature_branch_name> develop
+```
+
+2. Start making changes that are relevant to the branch 
+
+3. Commit your changes with a descriptive message.
 
 ```
 $ git add <files_you_modified>
 $ git commit -m "<descriptive_message>"
-
-# push while signifying origin was the branch
-$ git push origin <branch_name>
 ```
 
-#### Submit pull request
-Then go to your repository on GitHub, switch to the branch using the drop-down menu, and submit the pull request.
-
-#### Delete pull request after merge
-Once the pull request is merged, you can delete your feature branch:
-
-```
-$ git checkout master
-
-# delete local branch
-$ git branch -D <branch_name>
-
-# delete remote branch
-$ git push -d origin <branch_name>
-```
-
-[back to top](#table-of-contents)
+TODO: FINISH
