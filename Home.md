@@ -4,21 +4,19 @@ I was keeping all this information in a series of Gists, but that eventually got
 
 ## Table of contents
 
+
 #### Setup materials
 * [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 * [Computing setup](https://github.com/rhine3/lab-admin/wiki/Computing-setup)
 * [Robin setup](https://github.com/rhine3/lab-docs/wiki/Robin-setup)
-* [JupyterHub setup](https://github.com/rhine3/lab-docs/wiki/JupyterHub-setup)
+* [Robin maintenance](https://github.com/rhine3/lab-docs/wiki/Robin-maintenance)
 
 #### Reference
-
-* [Helpful shell commands](https://github.com/rhine3/lab-docs/wiki/Helpful-shell-commands)
+* [Using the shell](https://github.com/rhine3/lab-docs/wiki/Using-the-shell)
 * [Using Git](https://github.com/rhine3/lab-admin/wiki/Using-Git)
 * [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
-* [MongoDB](https://github.com/rhine3/lab-admin/wiki/Using-Mongo)
 * [R (external link)](https://mikoontz.github.io/data-carpentry-week/)
 
 #### Other
-
 * [Backup protocol (outdated!)](https://github.com/rhine3/lab-admin/wiki/Backups)
 * [Moth filename conversion](https://github.com/rhine3/lab-admin/blob/master/scripts/moth-name-convert.md)
