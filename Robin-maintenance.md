@@ -2,7 +2,7 @@ Table of contents
 
 * [Filesystem](#filesystem)
 * [Services](#services)
-* [Packages](#packages)
+* [Packages](#maintain-packages)
 * [Backups](#backups)
 
 # Filesystem
