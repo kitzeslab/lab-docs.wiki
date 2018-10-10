@@ -98,3 +98,10 @@ This package allows you run programs in the background. This is helpful for long
 * Detach from session: ^B then D
 * View sessions: `tmux ls`
 * Reattach to session: `tmux attach -t <descriptive-session-name>`
+
+
+# Backups
+
+We have two main components of our system to back up: the system itself, and our stored files and data. Our system is backed up using Time Machine, which saves regular captures of the system to `seagate1`. Our external data are backed up using two cloud services: Box, and Backblaze.
+
+Among these, the only part of the process that is not automated is the backup to Box. After all data from a certain field date are added to the computer, zip the date folder and store the zipped folder on the desktop. Then use FileZilla to log into the Kitzes Lab Pitt account and back up the zipped folder to Box. Use server `ftp.box.com` and port `21`.
