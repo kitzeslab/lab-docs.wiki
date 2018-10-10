@@ -16,6 +16,8 @@
 
 # Helpful programs
 
+### Watch your processor usage: `htop`
+
 ### Run long programs: `tmux`
 
 This package allows you run programs in the background. Use this for long programs that you'd like to keep running, even if you leave, exit your SSH session, etc.
@@ -25,7 +27,51 @@ This package allows you run programs in the background. Use this for long progra
 * View sessions: `tmux ls`
 * Reattach to session: `tmux attach -t <descriptive-session-name>`
 
-# Run programs with slurm
+# MongoDB
+
+Working data for our analyses, e.g., statistics, generated spectrograms, etc. are stored in MongoDB. Mongo is a nesting structure: many collections can lie within a single database. Mongo can be investigated from within the mongo shell (accessed by typing `mongo`) or from within the Bash shell.
+
+### Mongo shell
+
+```
+$ mongo
+> help # help for large-scale Mongo methods
+> db.help() # help for methods to manage DBs
+> show dbs # view all databases
+> use <db name> # use a databse
+> db.getCollectionNames() # get collection names while using a database
+> db.<collection name>.drop() # drop a collection while using a database
+> db.dropDatabase() # drop an entire database
+```
+
+
+### Mongo in bash
+
+#### Move a collection
+Dump a collection into the current directory:
+```
+$ mongodump -d <db_name> -c <collection_name>
+```
+
+Dump will be stored in `./dump/<db name>/<collection name>`.
+
+Compress the dump to move it easily: (naming convention: `<db>-<collection>-<date>`)
+
+```
+$ tar cvf <name>.tar.gz dump
+```
+
+
+#### Load/restore a collection
+
+Will automatically try to load to a database & collection with the same name as the one it came from. (Or you can specify a new collection name using `-d` and `-c`). If the collection already exists, the `mongorestore` will fail.
+
+```
+$ mongorestore -d <new name of database> -c <new name of collection> <.bson file to restore from>
+```
+
+
+# CRC & slurm
 
 Get onto the cluster with 
 ```
