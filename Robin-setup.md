@@ -236,3 +236,7 @@ Manage R using R's command line package manager
 $ R
 > install.packages("spatstat", "nimble")
 ```
+
+### Make `/Volumes/lacie` accessible on JupyterLab
+
+For some reason, JupyterLab wasn't allowing users to navigate to `/Volumes/lacie`. Instead we made a symlink to it on `/`: `$ sudo ln -s /Volumes/lacie /lacie`
