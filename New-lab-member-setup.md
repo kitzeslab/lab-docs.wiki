@@ -8,12 +8,21 @@ Here is a list of software you may or may not need to install. Some of these are
   * Pulse Secure 
      - Pitt students & staff:
         * Log in to [my.pitt.edu](https://www.my.pitt.edu/)
-        * Click on "Software Download Service" in the right menu'
+        * Click on "Software Download Service" in the right menu
         * Search for Pulse Secure
      - Temporary employees:  
         * Grab from [this link](http://technology.pitt.edu/software/pulse-client-installers)
   * Skype for Business (same directions as above)
+  * Microsoft Office 
+     - Pitt students and staff:
+        * Log in to [my.pitt.edu](https://www.my.pitt.edu/)
+        * Click on "Office 365" in the right menu
+        * Sign in with your Pitt username
+        * Click "Install Office" > "Office 365 Apps" on the top right
+        * Open the downloaded `.pkg` and follow the installation process
+        * Once the installation is complete, open one of the apps and sign in to your Pitt accuont.
   * Chrome (optional)
+
 
 If you want to do programming on your own computer, here are some suggested downloads for Mac, but they are optional. (You'll be able to SSH into our lab computer to program from it.)
 
