@@ -1,7 +1,7 @@
 
 ## Software to install
 
-Here is a list of software you may or may not need to install. Some of these are optional, i.e. they aren't required for working in the lab.
+Here is a list of software you may or may not need to install. Some of these are optional, i.e., they aren't required for working in the lab.
 
   * [Zotero + browser connector](https://www.zotero.org/download/)
   * Akamai, the Pitt software manager:
