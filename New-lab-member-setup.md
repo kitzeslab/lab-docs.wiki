@@ -4,7 +4,7 @@
 Here is a list of software you may or may not need to install. Some of these are optional, i.e., they aren't required for working in the lab.
 
   * [Zotero + browser connector](https://www.zotero.org/download/)
-  * Akamai, the Pitt software manager:
+  * Akamai, the Pitt software manager
   * Pulse Secure 
      - Pitt students & staff:
         * Log in to [my.pitt.edu](https://www.my.pitt.edu/)
@@ -12,8 +12,8 @@ Here is a list of software you may or may not need to install. Some of these are
         * Search for Pulse Secure
      - Temporary employees:  
         * Grab from [this link](http://technology.pitt.edu/software/pulse-client-installers)
-  * Skype for Business (same directions as above)
-  * Microsoft Office 
+  * Skype for Business (optional): same directions as above
+  * Microsoft Office (optional)
      - Pitt students and staff:
         * Log in to [my.pitt.edu](https://www.my.pitt.edu/)
         * Click on "Office 365" in the right menu
