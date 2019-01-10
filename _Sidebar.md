@@ -14,5 +14,6 @@
 
 #### Other
 
+* [Box data upload](https://github.com/rhine3/lab-docs/wiki/Box-data-upload)
 * [Backup protocol (outdated!)](https://github.com/rhine3/lab-admin/wiki/Backups)
 * [Moth filename conversion](https://github.com/rhine3/lab-admin/blob/master/scripts/moth-name-convert.md)
