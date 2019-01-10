@@ -5,17 +5,18 @@ Use Box's FTP server & FileZilla to upload data to the cloud.
 ### Create a Box external password
 
 * Sign in at https://pitt.app.box.com
-* Click on your icon in the upper right and navigate to Account Settings
+* Click on your icon in the top-right corner and navigate to Account Settings
 * Under "Authentication" add an external password to use in place of Single Sign On > click "Save Changes"
 
 ### Set up FileZilla
 
 * Download FileZilla Client from https://filezilla-project.org/
-* Complete the fields in "QuickConnect" as follows:
+* Open FileZilla and find the "QuickConnect" bar near the top of the window
+* Complete the "QuickConnect" fields as follows:
    - Host: `ftp.box.com`
    - Username: `yourusername@pitt.edu`
    - Password: `your-external-password`
-   - Port: We use `21`, 
+   - Port: We use `21`. See the [Box page on FTP](https://community.box.com/t5/Upload-and-Download-Files-and/Using-Box-with-FTP-or-FTPS/ta-p/26050) for more information.
 * Click the "QuickConnect" button and wait for the connection to establish
 
 ### Use FileZilla & troubleshoot
