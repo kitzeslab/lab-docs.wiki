@@ -16,12 +16,12 @@ Use Box's FTP server & FileZilla to upload data to the cloud.
    - Host: `ftp.box.com`
    - Username: `yourusername@pitt.edu`
    - Password: `your-external-password`
-   - Port: We use `21`. See the [Box page on FTP](https://community.box.com/t5/Upload-and-Download-Files-and/Using-Box-with-FTP-or-FTPS/ta-p/26050) for more information.
+   - Port: We use `21`. See [Box's page about FTP](https://community.box.com/t5/Upload-and-Download-Files-and/Using-Box-with-FTP-or-FTPS/ta-p/26050) for more information.
 * Click the "QuickConnect" button and wait for the connection to establish
 
 ### Use FileZilla & troubleshoot
 
 * Your local filesystem appears in the left window; the Box filesystem appears on the right
-* To transfer files, navigate on the filesystems to the desired source & destination folders. Simply drag & drop the files/folders from the local filesystem to the folder in which you want them to be contained on the remote.
+* To transfer files from local to remote, navigate on both the local and remote filesystems to the desired source & destination folders. Drag the files/folders from the local filesystem, and drop them to the desired containing folder on your Box filesystem. 
 * After your transfer is complete, check the "Failed Transfers" tab. If any transfers failed, right click and select "Reset & requeue all" 
 * More troubleshooting tips are available on the [Box website](https://community.box.com/t5/Upload-and-Download-Files-and/Using-Box-with-FTP-or-FTPS/ta-p/26050)
