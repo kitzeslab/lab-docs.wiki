@@ -60,11 +60,15 @@ Read the Field Safety Manual in the Google Drive folder.
 * Set up Gmail forwarding & sending to/from your Pitt account
 * If you're using the CRC, familiarize yourself with `slurm`
 
-## Things Justin or Tessa may have to set up:
+## Things Justin or Tessa may have to set up or explain
 
 You might not need all of these things, but here's a list of some things we might want to consider. 
 
 Get you something interesting to read
+
+Learn how to keep track of your project hours
+
+Work hours, weekly meetings, lab meetings
 
 Make you an account for:
 * Phoebe
