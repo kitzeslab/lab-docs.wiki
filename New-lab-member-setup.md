@@ -48,7 +48,9 @@ After you've done the above, try the following to set up your computing resource
 
 * Set up computing resources using our [manual](https://gist.github.com/rhine3/5bd93ed0d3bb2cab6290e46e6dcb0627)
 * Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
+* Learn about using Python for data science using [Justin's manual](http://datasci.kitzes.com/lessons/python/) 
 * Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
+
 
 **Folks who will be out in the field:**
 Read the Field Safety Manual in the Google Drive folder.
