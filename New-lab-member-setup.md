@@ -72,7 +72,7 @@ Learn how to keep track of your project hours
 Work hours, weekly meetings, lab meetings
 
 Make you an account for:
-* Phoebe
+* Phoebe/Robin
 * CRC 
 * Slack
 * Durrant Lab VPN
