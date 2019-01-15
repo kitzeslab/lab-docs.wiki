@@ -84,4 +84,4 @@ Give you or your account access to:
 * Kitzes Lab Google Drive 
 * Kitzes Lab Zotero
 * Box data folder (not the backup folder)
-* OpenBird on Git
+* OpenSoundscape on Git
