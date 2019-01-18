@@ -65,11 +65,16 @@ Read the Field Safety Manual in the Google Drive folder.
 
 You might not need all of these things, but here's a list of some things we might want to consider. 
 
-Get you something interesting to read
+Acquire or purchase
+* Office supplies
+* Hardware: computer, external hard drive
+* Software: Backblaze subscription
 
-Learn how to keep track of your project hours
-
-Work hours, weekly meetings, lab meetings
+Teach you about:
+* Lab meetings/shared lab project list
+* Keeping track of your project hours
+* Pitt hours tracking
+* Weekly reading (and get you something to read)
 
 Make you an account for:
 * Phoebe/Robin
