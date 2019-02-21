@@ -93,3 +93,14 @@ Lastly, set yourself up a storage directory on the cluster.
 4. Make a personal storage directory with your Pitt username within `/zfs1/jkitzes`
 
         mkdir /zfs1/jkitzes/abc123
+
+
+## Configuring Ethernet
+
+To configure internet on your computer, request an IP address by completing [this form](https://www.biology.pitt.edu/facilities/networking). 
+
+Some tips on filling out this form: 
+* The Ethernet Port Address is the 12-digit number on the wall port nearest your computer (it starts with "OCH").
+* If your computer has a built-in Ethernet port, find the port's MAC address. Note that this is different from your computer's WiFi MAC address.
+* If your computer does not have a built-in Ethernet port, you need an Ethernet adapter. Plug in your adapter and find its MAC address.
+        * On an Apple computer, find the MAC address by opening the "Network Utility" program > clicking on "Info" > selecting the adapter in the drop-down menu. The "Hardware Address" listed here is the MAC address of your Ethernet port. 
