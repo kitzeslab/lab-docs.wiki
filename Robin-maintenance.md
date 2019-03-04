@@ -9,17 +9,20 @@ Table of contents
 
 ### Organization
 
-All audio data, code, projects, etc. are stored on `lacie`, whereas `seagate1` stores backups of the system. *Note: backups of `lacie` are stored elsewhere. For more information, see the Backups section.*
-
-The structure of `lacie` should be maintained as follows:
-* `projects1`
-    - folders for individual lab members
-* `data`: acoustic data
+The structure of our external hard drives should be maintained as follows:
+* `lacie`
+    - `projects1`: folders for individual lab members
+    - other non-acoustic data folders
+    - outside code
+* `seagate1`: time machine backup of computer except for external HDs
+* `seagate2`: windows NTFS-formatted hard drive
+* `seagate3`: acoustic data
     - `tests`: data generated for tests of equipment, etc.
     - `field-data`: date-labeled folders for our own data
     - other data, e.g., from collaborators, open datasets, etc.
-* and any other folders, like non-acoustic data, code, etc.
 
+
+*Note: backups of external hard drives are stored elsewhere. For more information, see the Backups section.*
 
 ### Storage
 
@@ -52,6 +55,9 @@ If `launchctl start` doesn't start the service, restart the computer.
 
 # Maintain packages
 
+### pip
+
+`pip` needs to be pointed toward the Anaconda pip at `/anaconda3/bin/pip`. 
 
 ### Anaconda
 
@@ -92,6 +98,6 @@ Will update this when it comes up
 
 # Backups
 
-We have two main components of our system to back up: the system itself, and our stored files and data. Our system is backed up using Time Machine, which saves regular captures of the system to `seagate1`. Our external data are backed up using two cloud services: Box, and Backblaze.
+We have two main components of our system to back up: the system itself, and our stored files and data. Our system is backed up using Time Machine, which saves regular captures of the system to `seagate1`. Our external data are backed up using Backblaze cloud service.
 
-Among these, the only part of the process that is not automated is the backup to Box. After all data from a certain field date are added to the computer, zip the date folder and store the zipped folder on the desktop. Then use FileZilla to log into the Kitzes Lab Pitt account and back up the zipped folder to Box. Use server `ftp.box.com` and port `21`.
+When we used Box, it was not an automated process. To replicate this process: After all data from a certain field date are added to the computer, zip the date folder and store the zipped folder on the desktop. Then use FileZilla to log into the Kitzes Lab Pitt account and back up the zipped folder to Box. Use server `ftp.box.com` and port `21`.
