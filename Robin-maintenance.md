@@ -101,3 +101,29 @@ Will update this when it comes up
 We have two main components of our system to back up: the system itself, and our stored files and data. Our system is backed up using Time Machine, which saves regular captures of the system to `seagate1`. Our external data are backed up using Backblaze cloud service.
 
 When we used Box, it was not an automated process. To replicate this process: After all data from a certain field date are added to the computer, zip the date folder and store the zipped folder on the desktop. Then use FileZilla to log into the Kitzes Lab Pitt account and back up the zipped folder to Box. Use server `ftp.box.com` and port `21`.
+
+# Misc.
+
+Occasionally too many logins will be active and Mac will not allow more logins. (The maximum is 10 logins.) This happens, for instance, when SSH sessions are disconnected without logging out--so one user can be "logged in" multiple times.
+
+To kill these inactive logins via the terminal:
+* Use `tty` to see what session you're currently using. (You don't want to kill your own session.)
+* Investigate what users are idle using the `w` command.
+    - If the TTY is "console" then the user physically accessed the computer.
+    - If the TTY is is `s001` or similar, then the user accessed the session through bash. These are the sessions to kill; remove any that have been inactive for a long time.
+
+     $ w
+     13:19  up 54 days, 18:55, 10 users, load averages: 2.05 2.10 2.13
+     USER     TTY      FROM              LOGIN@  IDLE WHAT
+     admin    s002     -                10Jan19 54days -
+
+* Find the inactive sessions' PIDs by looking up their TTY: 
+
+      $ ps -ft s002
+      UID   PID  PPID   C STIME   TTY           TIME CMD
+      0  6014  6013   0 11Jan19 ttys002    0:00.02 login -pflq admin /bin/bash
+
+
+* Kill the session(s) using `sudo kill <PID> <PID> ...`. Use `-9` flag to force if you have to. For instance,
+
+      $ sudo kill -9 6014 
