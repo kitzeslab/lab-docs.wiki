@@ -13,6 +13,7 @@ Make a folder for repositories in your home folder on whatever place you're sett
 Create a folder to keep your git repositories organized, e.g. 
 one called `~/Repositories` or `~/Code`.
 
+Set up an SSH key if you want: on github.com, go to your Settings > SSH and GPG keys; copy your public key from `~/.ssh/id_rsa.pub` (create key with `ssh-keygen`)
 
 [back to top](#table-of-contents)
 # TODO
