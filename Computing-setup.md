@@ -94,6 +94,8 @@ Lastly, set yourself up a storage directory on the cluster.
 
         mkdir /zfs1/jkitzes/abc123
 
+You can check our lab's storage quota using `beegfs-ctl --getquota --gid jkitzes`.
+
 
 ## Configuring Ethernet
 
