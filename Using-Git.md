@@ -19,8 +19,6 @@ Set up an SSH key if you want:
 * Find the SSH url of your repository by clicking on the "clone" button in the repo and "Use SSH" in the upper right corner of the dialogue box
 * Change the url of your origin to the SSH url using `git remote set-url origin <new_url>`
 
-
-[back to top](#table-of-contents)
 # TODO
 
 Rewrite this with the following instructions:
@@ -73,7 +71,6 @@ $ git checkout <branch_name>
 
 ### Workflow
 
-The general workflow is:
 
 1. Create a feature branch off the `develop` branch:
 
@@ -90,4 +87,22 @@ $ git add <files_you_modified>
 $ git commit -m "<descriptive_message>"
 ```
 
-TODO: FINISH
+4. Push your changes to a (new) branch on the remote:
+
+```
+$ git push -u origin <your_branch_name>
+```
+
+5. Go to github.com, create a pull request to the `develop` branch (not `master`!)
+
+6. Make any more necessary changes to the pull request 
+
+7. Once the feature is complete, merge the PR and delete the branch on github.com
+
+8. Switch out of your local feature branch into `develop`, delete the local feature branch, and pull your merged changes:
+
+```
+$ git checkout develop
+$ git branch -d <your_branch_name>
+$ git pull 
+```
