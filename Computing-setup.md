@@ -1,14 +1,17 @@
 ## SSH into `robin`: 
-Our lab computer, `robin`, can be used for data storage and small analyses. If you don't already have an account, see an admin (Justin or Tessa) to create one. We will also have to ask for you to be added to the Durrant Lab VPN role.
+Our lab computer, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
+
+We will also have to ask for you to be added to the JMR-USER VPN role.
+
 
 To SSH, 
-1. Get onto the Durrant Lab VPN using Pulse Secure. (You'll have to select the Durrant Lab role.) :
+1. Get onto the JMR-USER VPN using Pulse Secure. (You'll have to select the JMR-USER role.) :
 
    * Download Pulse Secure
    * Make a new connection named "Pitt VPN" with server `sremote.pitt.edu`.
    * Connect to the connection. Read the instructions on which secondary password to use for Duo authentication
    * Enter your Pitt username and password.
-   * Select the Durrant Lab role after completing the Duo login
+   * Select the JMR-USER Lab role after completing the Duo login
    
 2. SSH into `robin` with the lab username:
 
@@ -56,7 +59,7 @@ Now you can login by simply typing `ssh phoebe`.
 ## SSH into the CRC cluster:
 The [Center for Research Computing](https://crc.pitt.edu/) has several clusters. We use the `h2p` cluster located at `h2p.crc.pitt.edu`. You need to be added to the cluster before you can access it.
 
-1. Connect to the VPN for this also--just use the Durrant Lab role.
+1. Connect to the VPN for this also--just use the JMR-USER role.
 
 2. SSH with your Pitt username at `h2p.crc.pitt.edu`, e.g.:
 
