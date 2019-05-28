@@ -67,6 +67,7 @@ You might not need all of these things, but here's a list of some things we migh
 
 Acquire or purchase
 * Office supplies
+* A programmable Pitt ID (with 5-digit number on the back)
 * Hardware: computer, external hard drive
 * Software: Backblaze subscription
 
@@ -77,15 +78,15 @@ Teach you about:
 * Weekly reading (and get you something to read)
 
 Make you an account for:
-* Phoebe/Robin
-* CRC 
+* Robin (by using Pitt UN/PW to log in on the physical machine)
+* Phoebe
+* CRC
 * Slack
-* Durrant Lab VPN
 * Pitt (if sponsored account is needed)
 
 Give you or your account access to:
-* Durrant Lab VPN
-* The lab (by card)
+* The VPN (by emailing Eric Polinko)
+* Clapp 103 (by sending card 2P number and 5-digit code to Dave Malicki)
 * Kitzes Lab Google Drive 
 * Kitzes Lab Zotero
 * Box data folder (not the backup folder)
