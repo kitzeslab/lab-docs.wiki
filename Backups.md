@@ -1,19 +1,22 @@
 
-# Box
-Backs up `seagate1` and databases
+# Rook
+Our acoustic data are stored in the `/volume1/data` folder on Rook. Box backs up this folder to the lab's Box account folder, `data-backup`. 
 
+When new data comes in, we:
+* Create a folder on an external hard drive, named after the first date that recorders from this deployment were brought back
+* Use a personal computer to transfer all data from microSD cards to the date folder on the external HD
+    * Only keep data taken after the first deployment date, and before the first return date
+    * This avoids people/handling noise, and makes sure all our recordings start and end on the same date
+* Connect external hard drive to Rook
+* Drag & drop the date folder on Rook so it sits within `/volume1/data/field-data/`
 
-### Databases
-coming soon--both data (from OSS) and metadata (from field)
+# Robin
 
-### `seagate1`
-After all data from a certain field date are added to the computer, zip the date folder and store the zipped folder on the desktop. Then use FileZilla to log into the Kitzes Lab Pitt account and back up the zipped folder to Box. Use server `ftp.box.com` and port `21`.
-
-# Time machine
-Backs up computer
-
-# Backblaze
-Backs up computer & `seagate1`
+* Project files are stored on `lacie`, attached to Robin
+* `seagate2` and `seagate3` are used for generic data storage and transfer.
+* **Time machine** backups of Robin's hard drive are stored on `seagate1`. 
+* **Backblaze** backs up Robin and all external hard drives except for `seagate1`. 
+    * Warning: if an external drive has been detached for over 30 days, Backblaze will stop backing it up and delete the remote copy of its backups!
 
 
 <!--
