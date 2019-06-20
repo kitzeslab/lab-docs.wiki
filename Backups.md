@@ -5,10 +5,11 @@ Our acoustic data are stored in the `/volume1/data` folder on Rook. Box backs up
 When new data comes in, we:
 * Create a folder on an external hard drive, named after the first date that recorders from this deployment were brought back
 * Use a personal computer to transfer all data from microSD cards to the date folder on the external HD
-    * Only keep data taken after the first deployment date, and before the first return date
-    * This avoids people/handling noise, and makes sure all our recordings start and end on the same date
+* Create a `.csv` describing what data from these recordings should be used
+    * Only use data taken after the last deployment date, and before the first return date. 
+    * Removing boundary days avoids people/handling noise, and makes sure all our recordings start and end on the same date
 * Connect external hard drive to Rook
-* Drag & drop the date folder on Rook so it sits within `/volume1/data/field-data/`
+* Drag & drop the date folder on Rook so it sits within `/volume1/data/field-data/<location_code_name>`, replacing `<location_code_name>` with the 4-letter code, e.g. `pnre`, `ssfo`.
 
 # Robin
 
