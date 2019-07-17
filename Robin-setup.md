@@ -53,7 +53,10 @@ Make sure Eric has enabled the desired port/hostname. Open System Preferences > 
 
 ### User accounts
 
-TODO: add `conda` to users' `.bash_profile` automatically
+TODO: add `conda` to users' `.bashrc` automatically:
+```
+export PATH="/anaconda3/bin:$PATH"
+```
 
 
 # MongoDB
