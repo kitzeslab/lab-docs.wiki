@@ -10,7 +10,7 @@ Here is a list of software you may or may not need to install. Some of these are
         * Log in to [my.pitt.edu](https://www.my.pitt.edu/)
         * Click on "Software Download Service" in the right menu
         * Search for Pulse Secure
-     - Temporary employees:  
+     - Temporary employees:
         * Grab from [this link](http://technology.pitt.edu/software/pulse-client-installers)
   * Skype for Business (optional): same directions as above
   * Microsoft Office (optional)
@@ -41,7 +41,10 @@ If you haven't made these already, please do!
   - A Zotero account
   - A Git account
 
-## Tutorials to follow
+## Readings & tutorials
+
+**Everyone**
+* Read this introduction to autonomous sound recorders: [link](https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/eap.1954)
 
 **Folks using computing resources:**
 After you've done the above, try the following to set up your computing resources, and to learn about or brush up on helpful computing tools.
