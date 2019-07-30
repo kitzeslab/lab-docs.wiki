@@ -65,6 +65,13 @@ If `launchctl start` doesn't start the service, restart the computer.
 * To update: navigate to the `anaconda` directory and run `conda update conda`.
 * To update packages (be careful! Using this could break how programs work!): `conda update --all`
 
+Occasionally export our conda environments to the `environments/` directory in this repository.
+Name environment as `conda-<environment_name>_<date_of_export>`. For instance:
+
+```
+$ cd ~/lab-docs
+$ conda env export --name root > environment/conda-root_20190730.txt
+```
 
 ### R for JupyterHub
 
