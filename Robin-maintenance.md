@@ -27,7 +27,8 @@ The structure of our external hard drives should be maintained as follows:
 ### Storage
 
 Some helpful maintenance commands:
-* List block devices: `diskutil list`
+* List devices to be mounted: `diskutil list`
+* Mount a device, e.g. `/dev/disk1s1`: `diskutil mount /dev/disk1s1`
 * Show where filesystems are mounted: `mount`
 * View percentage storage capacity used on mounts: `df -h`
 
