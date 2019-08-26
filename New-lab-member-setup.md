@@ -94,3 +94,4 @@ Give you or your account access to:
 * Kitzes Lab Zotero
 * Box data folder (not the backup folder)
 * OpenSoundscape on Git
+* Kitzes Lab passwords
