@@ -20,8 +20,8 @@ Here is a list of software you may or may not need to install. Some of these are
         * Sign in with your Pitt username
         * Click "Install Office" > "Office 365 Apps" on the top right
         * Open the downloaded `.pkg` and follow the installation process
-        * Once the installation is complete, open one of the apps and sign in to your Pitt accuont.
-  * Chrome (optional)
+        * Once the installation is complete, open one of the apps and sign in to your Pitt account.
+  * Chrome and LastPass browser extension
 
 
 If you want to do programming on your own computer, here are some suggested downloads for Mac, but they are optional. (You'll be able to SSH into our lab computer to program from it.)
