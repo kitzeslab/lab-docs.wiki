@@ -63,6 +63,7 @@ Read the Field Safety Manual in the Google Drive folder.
 * Set up Gmail forwarding & sending to/from your Pitt account
 * Set up an alias for your Pitt email
 * If you're using the CRC, familiarize yourself with `slurm`
+* If any facilties issues happen, contact Dave Malicki
 
 ## Things Justin or Tessa may have to set up or explain
 
