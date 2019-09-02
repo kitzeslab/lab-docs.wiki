@@ -21,6 +21,13 @@ Move all `.dmg`s and other download files to trash!
 * Run the downloaded installer with `sudo bash` and specify the install location as `/anaconda3`.
 * Change ownership of the file to `admin`: `sudo chown -R admin /anaconda3`
 
+#TODO: automatically add Jupyter to path for new user profiles automatically.
+```
+# added by Anaconda3 5.2.0 installer
+export PATH="/anaconda3/bin:$PATH"
+. /anaconda3/etc/profile.d/conda.sh
+```
+
 ### Personal package management
 
 No conda packages should be installed on the `base` environment. Create conda environments for your projects by doing the following:
@@ -37,30 +44,6 @@ To remove unwanted kernels, remove from both `conda` and `jupyter`:
         (base) $ jupyter kernelspec remove myenvironmentname
 
 You may have to log in and out of JuypterHub for `jupyter kernelspec` changes to take place.
-
-TODO: add `conda` to users' `.bashrc` or `.bash_profile` automatically:
-
-
-```
-$ cat .bash_profile
-# added by Anaconda3 2019.07 installer
-# >>> conda init >>>
-# !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$(CONDA_REPORT_ERRORS=false '/anaconda3/bin/conda' shell.bash hook 2> /dev/null)"
-if [ $? -eq 0 ]; then
-    \eval "$__conda_setup"
-else
-    if [ -f "/anaconda3/etc/profile.d/conda.sh" ]; then
-        . "/anaconda3/etc/profile.d/conda.sh"
-        CONDA_CHANGEPS1=false conda activate base
-    else
-        \export PATH="/anaconda3/bin:$PATH"
-    fi
-fi
-unset __conda_setup
-# <<< conda init <<<
-```
-
 
 
 ### JupyterHub setup
