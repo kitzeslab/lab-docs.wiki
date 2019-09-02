@@ -31,7 +31,7 @@ No conda packages should be installed on the `base` environment. Create conda en
         (myenvironmentname) $ jupyter kernelspec install --user --name myenvironmentname # To use env on JupyterHub
         (myenvironmentname) $ conda deactivate #when you're done
 
-To remove unwanted kernels, remove from both `conda` and `ipython`:
+To remove unwanted kernels, remove from both `conda` and `jupyter`:
 
         (base) $ conda remove --name myenvironmentname
         (base) $ jupyter kernelspec remove myenvironmentname
