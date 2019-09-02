@@ -67,7 +67,7 @@ unset __conda_setup
 
 * Install JuypterHub and R in base conda (the only package that should be installed in base conda!)
 
-        (base) $ conda install jupyterhub irkernel
+        (base) $ conda install jupyterhub r-essentials r-igraph
 
 * Create config file for Jupyter, `/etc/jupyterhub/jupyterhub_config.py`:
 
