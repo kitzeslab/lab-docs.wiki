@@ -1,10 +1,9 @@
 Table of contents:
 
-* [Install packages](#install-packages)
-* [User setup](#user-setup)
-* [Conda](#conda)
+* [Downloads](#downloades)
+* [Anaconda & JupyterHub](#anaconda)
+* [User Setup](#user-setup)
 * [MongoDB](#mongodb)
-* [JupyterHub](#jupyterhub)
 
 # Downloads 
 * [Google Chrome](https://www.google.com/chrome/), [iTerm2](https://www.iterm2.com/), [XQuartz](https://www.xquartz.org/), [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html), [Raven Pro](http://ravensoundsoftware.com/raven-pricing); [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software)
@@ -101,7 +100,15 @@ For some reason, JupyterLab wasn't allowing users to navigate to `/Volumes/lacie
 Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
 
 ### Create user accounts
+Add conda/python to new users' `.bashrc` (see below); ensure `.bashrc` is sourced in `.bash_profile`
+```
+# added by Anaconda3 5.2.0 installer
+export PATH="/anaconda3/bin:$PATH"
+. /anaconda3/etc/profile.d/conda.sh
+```
 
+### Create JupyterHub server
+Have user log into VPN and then enter their username and password into JupyterHub server. The server will take a long time to initialize, but after waiting and refreshing, should work. Refer to other instructions about managing one's packages.
 
 
 
