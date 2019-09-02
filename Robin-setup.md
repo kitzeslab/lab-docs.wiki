@@ -2,6 +2,7 @@ Table of contents:
 
 * [Install packages](#install-packages)
 * [User setup](#user-setup)
+* [Conda](#conda)
 * [MongoDB](#mongodb)
 * [JupyterHub](#jupyterhub)
 
@@ -11,9 +12,11 @@ Table of contents:
 Web downloads:
 * [Google Chrome](https://www.google.com/chrome/)
 * [Homebrew](https://brew.sh/)
+    * Use this to install: `brew install vim git libsamplerate tmux wget`
 * [iTerm2](https://www.iterm2.com/)
 * [Anaconda](https://www.anaconda.com/download/#macos), Python 3.7 version
-* [Box](https://www.box.com/resources/downloads/drive) - set up with JAKLAB account
+    * Install in root `/`
+    * See 
 * [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login);
    Activate subscription to Kaleidoscope Pro by going to License > Activate subscription
 * [XQuartz](https://www.xquartz.org/)
@@ -21,39 +24,19 @@ Web downloads:
 
 Move all `.dmg`s and other download files to trash!
 
-Homebrew & conda packages:
-```
-$ brew install vim git libsamplerate tmux wget
-$ conda install pymongo
-$ conda install -c conda-forge opencv
-$ conda install -c anaconda docopt shapely
-```
+# Python packages
 
-### Python as a framework
+No conda packages should be installed on the `base` environment. Create conda environments for your projects by doing the following:
 
-On Mac, using `matplotlib` requires that we use python as a framework. Not doing so results in an error: 
-```
-**RuntimeError**: Python is not installed as a framework. The Mac OS X backend will not be able to function correctly if Python is not installed as a framework. See the Python documentation for more information on installing Python as a framework on Mac OS X. Please either reinstall Python as a framework, or try one of the other backends.
-```
+        (base) $ conda create --name myenvironmentname
+        (base) $ conda activate myenvironmentname
+        (myenvironmentname) $ conda install packagesineed
+        (myenvironmentname) $ conda deactivate #when you're done
+        
 
-
-We did several things to try to fix this error, but we aren't sure which was the true ticket. I wasn't here for most of this process, so I can only recount bits and pieces of it.
-
-* We installed `python.app`: `$ conda install -c conda-forge python.app`, but decided we could work around it.
-* The `matplotlib` documentation suggested that we use `pythonw` instead of `python`. With Python in `/usr/bin/pythonw`, we started Python files with the following line: `#!/usr/bin/env pythonw`. The instruction at this point was that if we were using `conda`, we were to use `pythonw`, otherwise use regular Python. 
-* But we were still getting errors with `matplotlib`. We ended up creating a file, `/Users/kitzeslab/.matplotlib/matplotlibrc`, with the text `backend: TkAgg`. That seemed to fix the problem. Now, all files are prepended with the line `#!/usr/bin/env python` instead of `pythonw`.
-
-
-# User setup
-
-### Install SSH for users
-Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
-
-### Create user accounts
-
-### User accounts
 
 TODO: add `conda` to users' `.bashrc` or `.bash_profile` automatically:
+
 
 ```
 $ cat .bash_profile
@@ -76,72 +59,44 @@ unset __conda_setup
 ```
 
 
-# MongoDB
-
-Set up MongoDB as a service.
-
-<!--
-
-Set up Homebrew service manager - don't do this. Brew services manager assumes you want single-user services.
-
-```
-$ brew tap homebrew/services
-$ brew services start mongodb
-$ brew services list
-
-Thanks to `brew services start mongodb`, mongodb is started and will restart on startup.
-```
--->
-
-* See commented-out notes above about not using `brew services`...
-* Install `mongodb`: `$ brew install mongodb`
-* Save the following in `/Library/LaunchDaemons/local.mongodb.plist`:
-
-```
-   <?xml version="1.0" encoding="UTF-8"?>
-   <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-   <plist version="1.0">
-   <dict>
-     <key>Label</key>
-     <string>homebrew.mxcl.mongodb</string>
-     <key>ProgramArguments</key>
-     <array>
-       <string>/usr/local/opt/mongodb/bin/mongod</string>
-       <string>--config</string>
-       <string>/usr/local/etc/mongod.conf</string>
-     </array>
-     <key>RunAtLoad</key>
-     <true/>
-     <key>KeepAlive</key>
-     <false/>
-     <key>WorkingDirectory</key>
-     <string>/usr/local</string>
-     <key>StandardErrorPath</key>
-     <string>/usr/local/var/log/mongodb/output.log</string>
-     <key>StandardOutPath</key>
-     <string>/usr/local/var/log/mongodb/output.log</string>
-     <key>HardResourceLimits</key>
-     <dict>
-       <key>NumberOfFiles</key>
-       <integer>4096</integer>
-     </dict>
-     <key>SoftResourceLimits</key>
-     <dict>
-       <key>NumberOfFiles</key>
-       <integer>4096</integer>
-     </dict>
-   </dict>
-   </plist>
-```
-
-* Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.mongodb.plist`
-* Load into launchd: `launchctl load /Library/LaunchDaemons/local.mongodb.plist`
-* Start it: `launchctl start local.mongodb`
-
-Now MongoDB should start automatically on login. Its data are stored in `/data/db`.
-
 
 # JupyterHub
+
+Jupyter is installed on the base Anaconda installation. 
+* Create environment specifically for Jupyter:
+
+        (base) $ conda create --name jupyter-env
+        (base) $ conda activate jupyter-env
+        (jupyter-env) $ conda install jupyterlab jupyterhub
+        (jupyter-env) $ conda install nb_conda_kernels
+
+* In any env, create config file for Jupyter, `/etc/jupyterhub/jupyterhub_config.py`:
+
+        $ jupyterhub --generate-config 
+        $ sudo mkdir /etc/jupyterhub
+        $ sudo mv jupyterhub_config.py /etc/jupyterhub/
+        $ sudo vim /etc/jupyterhub/jupyterhub_config.py
+
+  Add the following lines to the config file (all of the defaults are commented out in the generated config file; they can be kept around for reference):
+
+        c.JupyterHub.cookie_secret_file = '/etc/jupyterhub/jupyterhub_cookie_secret'
+        c.JupyterHub.port = 80
+        c.Spawner.cmd = ['/anaconda3/bin/jupyter-labhub']
+        c.Spawner.default_url = '/lab'
+        c.Authenticator.admin_users = {'admin'}
+
+* Make directory for cookie-secret: `$ sudo mkdir /etc/jupyterhub/jupyterhub_cookie_secret`
+* At this point you can run Jupyterhub with `$ sudo jupyterhub -f /etc/jupyterhub/jupyterhub_config.py`
+
+
+### Set up as service
+
+* Create `/Library/LaunchDaemons/local.jupyterhub.plist` using [this file](https://github.com/kitzeslab/lab-docs/blob/master/config-files/jupyterhub-plist.md)
+* Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.jupyterhub.plist`
+* Load into launchd: `launchctl load /Library/LaunchDaemons/local.jupyterhub.plist`
+* Start it: `launchctl start local.jupyterhub`
+
+---
 
 Set JupyterHub to run as a service.
 
@@ -175,16 +130,6 @@ Make a directory for the cookie secret:
 $ sudo mkdir /etc/jupyterhub/jupyterhub_cookie_secret
 ```
 
-Add the following lines to the config file (all of the defaults are commented out 
-in the generated config file; they can be kept around for reference):
-
-```
-c.JupyterHub.cookie_secret_file = '/etc/jupyterhub/jupyterhub_cookie_secret'
-c.JupyterHub.port = 80
-c.Spawner.cmd = ['/anaconda3/bin/jupyter-labhub']
-c.Spawner.default_url = '/lab'
-c.Authenticator.admin_users = {'admin'}
-```
 
 Now we can run using:
 
@@ -260,3 +205,81 @@ $ R
 ### Make `/Volumes/lacie` accessible on JupyterLab
 
 For some reason, JupyterLab wasn't allowing users to navigate to `/Volumes/lacie`. Instead we made a symlink to it on `/`: `$ sudo ln -s /Volumes/lacie /lacie`
+
+
+
+
+# User setup
+
+### Install SSH for users
+Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
+
+### Create user accounts
+
+
+
+
+
+# MongoDB
+
+Set up MongoDB as a service.
+
+<!--
+
+Set up Homebrew service manager - don't do this. Brew services manager assumes you want single-user services.
+
+```
+$ brew tap homebrew/services
+$ brew services start mongodb
+$ brew services list
+
+Thanks to `brew services start mongodb`, mongodb is started and will restart on startup.
+```
+-->
+
+* See commented-out notes above about not using `brew services`...
+* Install `mongodb`: `$ brew install mongodb`
+* Save the following in `/Library/LaunchDaemons/local.mongodb.plist`:
+
+```
+   <?xml version="1.0" encoding="UTF-8"?>
+   <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+   <plist version="1.0">
+   <dict>
+     <key>Label</key>
+     <string>homebrew.mxcl.mongodb</string>
+     <key>ProgramArguments</key>
+     <array>
+       <string>/usr/local/opt/mongodb/bin/mongod</string>
+       <string>--config</string>
+       <string>/usr/local/etc/mongod.conf</string>
+     </array>
+     <key>RunAtLoad</key>
+     <true/>
+     <key>KeepAlive</key>
+     <false/>
+     <key>WorkingDirectory</key>
+     <string>/usr/local</string>
+     <key>StandardErrorPath</key>
+     <string>/usr/local/var/log/mongodb/output.log</string>
+     <key>StandardOutPath</key>
+     <string>/usr/local/var/log/mongodb/output.log</string>
+     <key>HardResourceLimits</key>
+     <dict>
+       <key>NumberOfFiles</key>
+       <integer>4096</integer>
+     </dict>
+     <key>SoftResourceLimits</key>
+     <dict>
+       <key>NumberOfFiles</key>
+       <integer>4096</integer>
+     </dict>
+   </dict>
+   </plist>
+```
+
+* Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.mongodb.plist`
+* Load into launchd: `launchctl load /Library/LaunchDaemons/local.mongodb.plist`
+* Start it: `launchctl start local.mongodb`
+
+Now MongoDB should start automatically on login. Its data are stored in `/data/db`.
