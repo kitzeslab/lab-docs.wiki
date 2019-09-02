@@ -12,7 +12,7 @@ Web downloads:
 * [Google Chrome](https://www.google.com/chrome/)
 * [Homebrew](https://brew.sh/)
 * [iTerm2](https://www.iterm2.com/)
-* [Anaconda](https://www.anaconda.com/download/#macos), Python 3.6 version
+* [Anaconda](https://www.anaconda.com/download/#macos), Python 3.7 version
 * [Box](https://www.box.com/resources/downloads/drive) - set up with JAKLAB account
 * [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login);
    Activate subscription to Kaleidoscope Pro by going to License > Activate subscription
@@ -53,7 +53,7 @@ Make sure Eric has enabled the desired port/hostname. Open System Preferences > 
 
 ### User accounts
 
-TODO: add `conda` to users' `.bashrc` automatically:
+TODO: add `conda` to users' `.bashrc` or `.bash_profile` automatically:
 ```
 export PATH="/anaconda3/bin:$PATH"
 ```
