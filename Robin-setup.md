@@ -6,34 +6,25 @@ Table of contents:
 * [MongoDB](#mongodb)
 * [JupyterHub](#jupyterhub)
 
-# Install packages
-
-### Downloads from web
-Web downloads:
-* [Google Chrome](https://www.google.com/chrome/)
+# Downloads 
+* [Google Chrome](https://www.google.com/chrome/), [iTerm2](https://www.iterm2.com/), [XQuartz](https://www.xquartz.org/), [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html), [Raven Pro](http://ravensoundsoftware.com/raven-pricing); [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software)
 * [Homebrew](https://brew.sh/)
     * Use this to install: `brew install vim git libsamplerate tmux wget`
-* [iTerm2](https://www.iterm2.com/)
 * [Anaconda](https://www.anaconda.com/download/#macos), Python 3.7 version
-    * Install in root `/`
-    * See 
-* [Kaleidoscope](https://www.wildlifeacoustics.com/download/kaleidoscope-software) (requires login);
-   Activate subscription to Kaleidoscope Pro by going to License > Activate subscription
-* [XQuartz](https://www.xquartz.org/)
-* [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+    * Install in root `/`; see setup instructions below
 
 Move all `.dmg`s and other download files to trash!
 
-# Python packages
+# Python setup
 
 No conda packages should be installed on the `base` environment. Create conda environments for your projects by doing the following:
 
         (base) $ conda create --name myenvironmentname
         (base) $ conda activate myenvironmentname
         (myenvironmentname) $ conda install packagesineed
+        (myenvironmentname) $ ipython kernel install --user --name myenvironmentname # To use env on JupyterHub
         (myenvironmentname) $ conda deactivate #when you're done
         
-
 
 TODO: add `conda` to users' `.bashrc` or `.bash_profile` automatically:
 
@@ -60,17 +51,13 @@ unset __conda_setup
 
 
 
-# JupyterHub
+# JupyterHub setup
 
-Jupyter is installed on the base Anaconda installation. 
-* Create environment specifically for Jupyter:
+* Install JuypterHub and kernel management package `nb_conda_kernels` in base conda. 
 
-        (base) $ conda create --name jupyter-env
-        (base) $ conda activate jupyter-env
-        (jupyter-env) $ conda install jupyterlab jupyterhub
-        (jupyter-env) $ conda install nb_conda_kernels
+        (base) $ conda install jupyterlab jupyterhub nb_conda_kernels
 
-* In any env, create config file for Jupyter, `/etc/jupyterhub/jupyterhub_config.py`:
+* Create config file for Jupyter, `/etc/jupyterhub/jupyterhub_config.py`:
 
         $ jupyterhub --generate-config 
         $ sudo mkdir /etc/jupyterhub
@@ -93,105 +80,9 @@ Jupyter is installed on the base Anaconda installation.
 
 * Create `/Library/LaunchDaemons/local.jupyterhub.plist` using [this file](https://github.com/kitzeslab/lab-docs/blob/master/config-files/jupyterhub-plist.md)
 * Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.jupyterhub.plist`
-* Load into launchd: `launchctl load /Library/LaunchDaemons/local.jupyterhub.plist`
-* Start it: `launchctl start local.jupyterhub`
-
----
-
-Set JupyterHub to run as a service.
-
-### Initial setup
-* After installing Anaconda (link above), verify location of Python: `$ which python` (expected output: `/anaconda3/bin/python`)
-* Update conda: `$ conda update -n base conda`
-* Install dependencies: `$ brew install node` 
-* More dependencies (NOT ENTIRELY SURE IF THIS IS NECESSARY): `$ sudo npm install -g configurable-http-proxy`
-* Verify `node` is installed with `$ node -v` and NPM is installed with `$ npm -v`
-* Install desired packages (note that `r-essentials` includes the R kernel for JupyterHub): 
-  ```conda install -c conda-forge jupyterhub r-essentials r-igraph```
-
-
-At this point, you should be able to use JupyterHub:
-```
-$ sudo env "PATH=$PATH" jupyterhub
-```
-
-### Configuration
-
-Create a config file and move it to the recommended directory, `/etc/jupyterhub/`:
-
-```
-$ jupyterhub --generate-config 
-$ sudo mkdir /etc/jupyterhub
-$ sudo mv jupyterhub_config.py /etc/jupyterhub/
-```
-
-Make a directory for the cookie secret:
-```
-$ sudo mkdir /etc/jupyterhub/jupyterhub_cookie_secret
-```
-
-
-Now we can run using:
-
-```
-sudo env="PATH=$PATH" jupyterhub -f /etc/jupyterhub/jupyterhub_config.py
-```
-
-
-
-(To get out of JupyterLab mode, the user only has to replace `/lab` with `/tree` in the URL while accessing the server.)
-
-### As a service
-
-Save the following in `/Library/LaunchDaemons/local.jupyterhub.plist`:
-```
-<plist version="1.0">
-<dict>
-	<key>KeepAlive</key>
-	<true/>
-
-	<key>Label</key>
-	<string>local.jupyterhub</string>
-
-	<key>ProgramArguments</key>
-	<array>
-		<string>/anaconda3/bin/jupyterhub</string>
-		<string>--config=/etc/jupyterhub/jupyterhub_config.py</string>
-	</array>
-
-	<key>OnDemand</key>
-	<true/> 
-
-	<key>ServiceDescription</key>
-	<string>JupyterHub Service</string>
-
-	<key>WorkingDirectory</key>
-	<string>/etc/jupyterhub</string>
-
-	<key>StandardOutPath</key>
-	<string>/var/log/jupyterhub.stdout</string>
-
-	<key>StandardErrorPath</key>
-	<string>/var/log/jupyterhub.stderr</string>
-
-	<key>EnvironmentVariables</key>
-	<dict>
-		<key>PATH</key>
-		<string>/Library/TeX/Distributions/.DefaultTeX/Contents/Programs/texbin:/anaconda3/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/X11/bin</string>
-	</dict>
-
-	<key>RunAtLoad</key>
-	<true/>
-</dict>
-</plist>
-```
-
-* Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.jupyterhub.plist`
-* Load into launchd: `launchctl load /Library/LaunchDaemons/local.jupyterhub.plist`
-* Start it: `launchctl start local.jupyterhub`
-
-Now JupyterHub should start automatically on login.
-
+* Load into launchd: `sudo launchctl load /Library/LaunchDaemons/local.jupyterhub.plist`
+* Start it: `sudo launchctl start local.jupyterhub`
+* This should start JupyterHub, and it should restart on every reboot.
 
 ### R for JupyterHub
 
