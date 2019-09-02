@@ -49,7 +49,8 @@ You may have to log in and out of JuypterHub for `jupyter kernelspec` changes to
 
 * Install JuypterHub and R in base conda (the only package that should be installed in base conda!)
 
-        (base) $ conda install jupyterhub r-essentials r-igraph
+        (base) $ conda install jupyterhub
+        (base) $ conda install -c r r-irkernel
 
 * Create config file for Jupyter, `/etc/jupyterhub/jupyterhub_config.py`:
 
