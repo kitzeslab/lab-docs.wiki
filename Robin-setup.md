@@ -11,20 +11,32 @@ Table of contents:
 * [Homebrew](https://brew.sh/)
     * Use this to install: `brew install vim git libsamplerate tmux wget`
 * [Anaconda](https://www.anaconda.com/download/#macos), Python 3.7 version
-    * Install in root `/`; see setup instructions below
+    * Use the command line installer to install in root; see setup instructions below
 
 Move all `.dmg`s and other download files to trash!
 
-# Python setup
+# Anaconda
+
+* Download Anaconda by `wget`ing the command line installer.
+* Run the downloaded installer with `sudo bash` and specify the install location as `/anaconda3`.
+* Change ownership of the file to `admin`: `sudo chown -R admin /anaconda3`
+
+### Personal package management
 
 No conda packages should be installed on the `base` environment. Create conda environments for your projects by doing the following:
 
         (base) $ conda create --name myenvironmentname
         (base) $ conda activate myenvironmentname
         (myenvironmentname) $ conda install packagesineed
-        (myenvironmentname) $ ipython kernel install --user --name myenvironmentname # To use env on JupyterHub
+        (myenvironmentname) $ jupyter kernelspec install --user --name myenvironmentname # To use env on JupyterHub
         (myenvironmentname) $ conda deactivate #when you're done
-        
+
+To remove unwanted kernels, remove from both `conda` and `ipython`:
+
+        (base) $ conda remove --name myenvironmentname
+        (base) $ jupyter kernelspec remove myenvironmentname
+
+You may have to log in and out of JuypterHub for `jupyter kernelspec` changes to take place.
 
 TODO: add `conda` to users' `.bashrc` or `.bash_profile` automatically:
 
@@ -51,11 +63,11 @@ unset __conda_setup
 
 
 
-# JupyterHub setup
+### JupyterHub setup
 
-* Install JuypterHub and kernel management package `nb_conda_kernels` in base conda. 
+* Install JuypterHub and R in base conda (the only package that should be installed in base conda!)
 
-        (base) $ conda install jupyterlab jupyterhub nb_conda_kernels
+        (base) $ conda install jupyterhub irkernel
 
 * Create config file for Jupyter, `/etc/jupyterhub/jupyterhub_config.py`:
 
