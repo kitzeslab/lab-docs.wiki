@@ -21,7 +21,7 @@ Move all `.dmg`s and other download files to trash!
 * Run the downloaded installer with `sudo bash` and specify the install location as `/anaconda3`.
 * Change ownership of the file to `admin`: `sudo chown -R admin /anaconda3`
 
-#TODO: automatically add conda/python to path for new user profiles automatically.
+#TODO: automatically add conda/python to new users' `.bashrc`.
 ```
 # added by Anaconda3 5.2.0 installer
 export PATH="/anaconda3/bin:$PATH"
