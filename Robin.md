@@ -177,7 +177,7 @@ With the above actions, you should be able to run Python scripts in an environme
 To remove unwanted kernels, remove from both `conda` and `jupyter`:
  
         (myenvironmentname) $ conda deactivate # Must deactivate an env before deleting it
-        $ conda remove --name myenvironmentname
+        $ conda env remove --name myenvironmentname
         $ jupyter kernelspec remove myenvironmentname
 
 You may have to log in and out of JuypterHub for `jupyter kernelspec` changes to take place. After the changes have taken effect, when you make a new notebook, you will see an option to make a notebook in your environment. You can also change an existing notebook to execute in your new environment by clicking on the "Python 3" option in the top right of the notebook screen, and using the drop-down to select your environment.
