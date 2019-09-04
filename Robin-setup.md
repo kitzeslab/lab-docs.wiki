@@ -233,51 +233,12 @@ Thanks to `brew services start mongodb`, mongodb is started and will restart on 
 
 * See commented-out notes above about not using `brew services`...
 * Install `mongodb`: `$ brew install mongodb`
-* Save the following in `/Library/LaunchDaemons/local.mongodb.plist`:
-
-```
-   <?xml version="1.0" encoding="UTF-8"?>
-   <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-   <plist version="1.0">
-   <dict>
-     <key>Label</key>
-     <string>homebrew.mxcl.mongodb</string>
-     <key>ProgramArguments</key>
-     <array>
-       <string>/usr/local/opt/mongodb/bin/mongod</string>
-       <string>--config</string>
-       <string>/usr/local/etc/mongod.conf</string>
-     </array>
-     <key>RunAtLoad</key>
-     <true/>
-     <key>KeepAlive</key>
-     <false/>
-     <key>WorkingDirectory</key>
-     <string>/usr/local</string>
-     <key>StandardErrorPath</key>
-     <string>/usr/local/var/log/mongodb/output.log</string>
-     <key>StandardOutPath</key>
-     <string>/usr/local/var/log/mongodb/output.log</string>
-     <key>HardResourceLimits</key>
-     <dict>
-       <key>NumberOfFiles</key>
-       <integer>4096</integer>
-     </dict>
-     <key>SoftResourceLimits</key>
-     <dict>
-       <key>NumberOfFiles</key>
-       <integer>4096</integer>
-     </dict>
-   </dict>
-   </plist>
-```
-
+* Save [this document](https://github.com/kitzeslab/lab-docs/blob/master/config-files/local.mongodb.plist) in `/Library/LaunchDaemons/local.mongodb.plist`
 * Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.mongodb.plist`
 * Load into launchd: `launchctl load /Library/LaunchDaemons/local.mongodb.plist`
 * Start it: `launchctl start local.mongodb`
 
 Now MongoDB should start automatically on login. Its data are stored in `/data/db`.
-
 
 
 # Login problems
