@@ -116,6 +116,8 @@ As specified by our plist files above, we have logs for MongoDB and JupyterHub i
 ### Install SSH for users
 Make sure Eric has enabled the desired port/hostname. Open System Preferences > Sharing > enable Remote Login.
 
+For more information about setting up SSH for users, see [Computing setup](https://github.com/kitzeslab/lab-docs/wiki/Computing-setup)
+
 ### Create user accounts
 Add conda/python to new users' `.bashrc` (see below); ensure `.bashrc` is sourced in `.bash_profile`
 ```
