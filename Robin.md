@@ -4,6 +4,7 @@ Table of contents:
 * [Anaconda & JupyterHub](#anaconda)
 * [JHub/Mongo maintenance](#service-maintenance)
 * [User Setup](#user-setup)
+    * [Personal package management](#personal-package-management)
 * [Hard drives](#hard-drives)
 * [MongoDB](#mongodb)
 * [Login problems](#login-problems)
