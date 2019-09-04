@@ -2,7 +2,7 @@ Table of contents:
 
 * [Downloads](#downloads)
 * [Anaconda & JupyterHub](#anaconda)
-* [Service maintenance (JupyterHub & Mongo)](#service-maintenance)
+* [JHub/Mongo maintenance](#service-maintenance)
 * [User Setup](#user-setup)
 * [Hard drives](#hard-drives)
 * [MongoDB](#mongodb)
