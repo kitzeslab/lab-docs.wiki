@@ -185,7 +185,7 @@ You may have to log in and out of JuypterHub for `jupyter kernelspec` changes to
 
 If you are working from the Jupyter shell (not within a notebook) and can't activate any environments, do the following:
 
-        $ source /anaconda3/etc/profile.d/conda.sh 
+        $ source ~/.bashrc
 
 
 # Hard drives
