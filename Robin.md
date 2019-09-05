@@ -173,13 +173,14 @@ Once your environment is made, export it to an `environment.yml` file within the
 
 With the above actions, you should be able to run Python scripts in an environment using a shell, e.g. when SSH'd into Robin. To run Python code in your environment in Jupyter, you have to add the environment to your list of available "kernelspecs:"
 
-        (myenvironmentname) $ jupyter kernelspec install --user --name myenvironmentname # To use env on JupyterHub
+        (myenvironmentname) $ conda deactivate # To get to root env where ipykernel is installed
+        $ python -m ipykernel install --user --name myenvironmentname --display-name "Python (myenvironmentname)"
 
 To remove unwanted kernels, remove from both `conda` and `jupyter`:
  
         (myenvironmentname) $ conda deactivate # Must deactivate an env before deleting it
         $ conda env remove --name myenvironmentname
-        $ jupyter kernelspec remove myenvironmentname
+        $ python -m ipykernel remove myenvironmentname
 
 You may have to log in and out of JuypterHub for `jupyter kernelspec` changes to take place. After the changes have taken effect, when you make a new notebook, you will see an option to make a notebook in your environment. You can also change an existing notebook to execute in your new environment by clicking on the "Python 3" option in the top right of the notebook screen, and using the drop-down to select your environment.
 
