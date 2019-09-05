@@ -171,7 +171,7 @@ Once your environment is made, export it to an `environment.yml` file within the
 
 #### Environments in Jupyter
 
-With the above actions, you should be able to run Python scripts in an environment using a shell. To run Python code in your environment in Jupyter, you have to add the environment to your list of available "kernelspecs:"
+With the above actions, you should be able to run Python scripts in an environment using a shell, e.g. when SSH'd into Robin. To run Python code in your environment in Jupyter, you have to add the environment to your list of available "kernelspecs:"
 
         (myenvironmentname) $ jupyter kernelspec install --user --name myenvironmentname # To use env on JupyterHub
 
@@ -183,7 +183,7 @@ To remove unwanted kernels, remove from both `conda` and `jupyter`:
 
 You may have to log in and out of JuypterHub for `jupyter kernelspec` changes to take place. After the changes have taken effect, when you make a new notebook, you will see an option to make a notebook in your environment. You can also change an existing notebook to execute in your new environment by clicking on the "Python 3" option in the top right of the notebook screen, and using the drop-down to select your environment.
 
-If you are working from the Jupyter shell (not within a notebook) and can't activate any environments, do the following:
+If you are working from the Jupyter shell, do the following to gain access to `conda activate`, etc.:
 
         $ source ~/.bashrc
 
