@@ -171,22 +171,29 @@ Once your environment is made, export it to an `environment.yml` file within the
 
 #### Environments in Jupyter
 
-With the above actions, you should be able to run Python scripts in an environment using a shell, e.g. when SSH'd into Robin. To run Python code in your environment in Jupyter, you have to add the environment to your list of available "kernelspecs:"
+With the above actions, you should be able to run Python scripts in an environment using a shell, e.g. when SSH'd into Robin. To run Python code in your environment in Jupyter, you have to add the environment to your list of available "kernelspecs."
 
-        (myenvironmentname) $ conda deactivate # To get to root env where ipykernel is installed
-        $ python -m ipykernel install --user --name myenvironmentname --display-name "Python (myenvironmentname)"
+
+First, if you are working from the Jupyter shell, do the following to gain access to `conda activate`, etc.:
+
+        $ source ~/.bashrc
+
+Activate the environment and create/install a kernel for it:
+
+        $ conda activate myenvironmentname
+        (myenvironmentname) $ conda install ipykernel
+        (myenvironmentname) $ ipython kernel install --user --name myenvironmentname --display-name "Python (birds)"
+        (myenvironmentname) $ conda deactivate
+
+This will make a kernel that is accessible when logged in to your account on JupyterHub. You may have to log in and out of JuypterHub for `jupyter kernelspec` changes to take place. After the changes have taken effect, when you use the Launcher screen to make a new notebook, you will see an option to make a notebook in your environment. You can also change an existing notebook to execute in your new environment by clicking on the "Python 3" option in the top right of the notebook screen, and using the drop-down to select your environment.
 
 To remove unwanted kernels, remove from both `conda` and `jupyter`:
  
         (myenvironmentname) $ conda deactivate # Must deactivate an env before deleting it
         $ conda env remove --name myenvironmentname
-        $ python -m ipykernel remove myenvironmentname
+        $ jupyter kernelspec uninstall myenvironmentname
 
-You may have to log in and out of JuypterHub for `jupyter kernelspec` changes to take place. After the changes have taken effect, when you make a new notebook, you will see an option to make a notebook in your environment. You can also change an existing notebook to execute in your new environment by clicking on the "Python 3" option in the top right of the notebook screen, and using the drop-down to select your environment.
-
-If you are working from the Jupyter shell, do the following to gain access to `conda activate`, etc.:
-
-        $ source ~/.bashrc
+Again, you may have to log in and out of JuypterHub for `jupyter kernelspec` changes to take place. 
 
 
 # Hard drives
