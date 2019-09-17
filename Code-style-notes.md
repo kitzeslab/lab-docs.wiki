@@ -48,22 +48,22 @@ def function():
    # Keep functions short--if the code takes more than one screen, consider breaking it up
 ```
 
-R conventions: R allows dots in var/function names. Don't do that lol. Just use camelCase
+R conventions: R allows dots in var/function names... Don't do that. Just use camelCase
 
 ### Thoughts on testing
 If you find a bug, immediately write a test for it!
 
 Avoids the "don't touch it" syndrome--you can change old code and run your tests to be sure it still works.
 
-Python library for testing: `unittest`
+Python library for testing: `pytest`
 
 ### Style for scripts
-Several dirs within `repository/`
+Several dirs within `repository/`:
 + `calcs/` - or `src/`. Your code 
 + `man/` - your manuscript
 
 
-Within calcs/src, numbered subdirs give order of operations, contain Jupyter notebooks, results, & files, etc.
+Within calcs/src, numbered subdirectories give order of operations, contain Jupyter notebooks, results, & files, etc.
 
 RE: Jupyter notebooks - use *literate programming*. Take advantage of text functionality and write notebook as a document. Could somebody follow along without you being there?
 
