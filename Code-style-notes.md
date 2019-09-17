@@ -1,8 +1,9 @@
 # Code style
-Need to communicate: to computer, to other programmers.
-At any moment, could I hand this to someone else?
 
-We will follow Python conventions in R as well
+Code is for communication: to the computer and to other programmers. 
+Should always be able to answer "yes" to the question: at any moment, could I hand this to someone else?
+
+We will follow Python conventions in R as well.
 
 Two categories of code:
 * **Libraries**: e.g. OpenBird
