@@ -109,3 +109,10 @@ Some tips on filling out this form:
 * If your computer has a built-in Ethernet port, find the port's MAC address. Note that this is different from your computer's WiFi MAC address.
 * If your computer does not have a built-in Ethernet port, you need an Ethernet adapter. Plug in your adapter and find its MAC address.
         * On an Apple computer, find the MAC address by opening the "Network Utility" program > clicking on "Info" > selecting the adapter in the drop-down menu. The "Hardware Address" listed here is the MAC address of your Ethernet port. 
+
+
+## Mount external device to computer
+
+* Log into Pulse Secure
+* Navigate to Finder > Go > Connect to Server 
+* Use `ifconfig` on the desired device to find the IP address
