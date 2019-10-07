@@ -73,3 +73,21 @@ Make a very small example dataset where you know the output
 
 Make a variable at the top for the path to the data file; switch that between test & actual output when needed
 
+## Pytest
+
+* The philosophy of testing
+    * Test the functionality of the code without caring how it is implemented
+* A test: a function that asserts something
+    * Arguments to a test are called fixtures
+        * Fixtures can be kind of weird—can already have stuff in them (See below)
+    * Can run other code and then assert something at the end 
+    * Tests that are short enough can just be “commented” in the name
+        * Why a test is here, instead of what the test does
+        * “This corrects issue <>”
+* Fixture: @pytest.fixture() generates input for tests
+    * Replaces a fixture name with code
+    * Finalizers: get rid of the thing you made, e.g. working with databases
+    * monkeypatch and request can be used but are not defined as fixtures
+* Decorators
+    * Take a function that exists and add something to it
+    * e.g. timing a function
