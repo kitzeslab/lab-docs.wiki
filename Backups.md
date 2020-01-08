@@ -8,7 +8,7 @@ When new data comes in, we:
     * Use this tool: https://github.com/kitzeslab/sd-transfer - located on Robin at `/Volumes/lacie/scripts/sd-transfer/`
     * Enter the following into the command line: 
 ```
-cd /Volumes/lacie/scripts/sd-transfer/
+cd /Volumes/lacie/scripts/sd-transfer/dist
 ./SD-tool -p MSD -l </Volumes/path/to/local/folder>
 ```
 * Create a `.csv` describing what data from these recordings should be used
