@@ -5,7 +5,7 @@ Our acoustic data are stored in the `/volume1/data` folder on Rook. Box backs up
 When new data comes in, we:
 * Create a folder on an external hard drive named after the first date that recorders from this deployment were brought back (referred to here as `</Volumes/path/to/local/folder>`)
 * Use Robin to transfer all data from microSD cards to the date folder on the external HD
-    * Use this tool: https://github.com/kitzeslab/sd-transfer - located on Robin at `/Volumes/lacie/scripts/sd-transfer/`
+    * Use this tool: https://github.com/kitzeslab/sd-transfer - located on Robin at `/Volumes/lacie/scripts/sd-transfer/SD-tool/`
     * Enter the following into the command line: 
 ```
 cd /Volumes/lacie/scripts/sd-transfer/dist
