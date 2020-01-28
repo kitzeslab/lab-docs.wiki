@@ -96,3 +96,7 @@ Give you or your account access to:
 * Box data folder (not the backup folder)
 * OpenSoundscape on Git
 * Kitzes Lab passwords
+
+## Leaving
+
+* Merge all forked GitHub repositories
