@@ -12,7 +12,7 @@ cd /Volumes/lacie/scripts/sd-transfer/dist
 ./SD-tool -p MSD -l </Volumes/path/to/local/folder>
 ```
 * Create a `.csv` describing what data from these recordings should be used
-    * Only use data taken after the last deployment date, and before the first return date. 
+    * For deployments where all recorders should have the same amount of data: only use data taken after the last overall deployment date, and before the first overall return date (across all recorders). For other deployments: only use data taken after the recorder's deployment date and before its pickup date.
     * Identifying boundary days allows us to avoid people/handling noise, and makes sure all our recordings start and end on the same date
 * Connect external hard drive to Rook
 * Drag & drop the date folder on Rook so it sits within `/volume1/data/field-data/<location_code_name>`, replacing `<location_code_name>` with the 4-letter code, e.g. `pnre`, `ssfo`.
