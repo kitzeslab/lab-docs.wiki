@@ -5,14 +5,19 @@ Our acoustic data are stored in the `/volume1/data` folder on Rook. Box backs up
 When new data comes in, we:
 * Create a folder on an external hard drive named after the first date that recorders from this deployment were brought back (referred to here as `</Volumes/path/to/local/folder>`)
 * Remove microSD cards from recorders and check recorder & card IDs against deployment sheet
+* Insert microSD cards into Robin one-by-one, slowly, making sure that each inserted card is mounted, and that the mounted card has the same name as is written on the microSD card.
 * Use Robin to transfer all data from microSD cards to the date folder on the external HD
     * Use this tool: https://github.com/kitzeslab/sd-transfer - located on Robin at `/Volumes/lacie/scripts/sd-transfer/SD-tool/`
-    * Enter the following into the command line: 
-```
-cd /Volumes/lacie/scripts/sd-transfer/dist
-./SD-tool -p MSD -l </Volumes/path/to/local/folder>
-```
-* After all cards have been uploaded, reformat cards to FAT format using Mac's Disk Utility program
+    * Enter the following into the command line to switch directories to the SD transfer tool:
+
+            cd /Volumes/lacie/scripts/sd-transfer/dist
+
+    * Enter the following into the command line to use the SD transfer tool.
+
+            ./SD-tool -p MSD -l </Volumes/path/to/local/folder>
+
+* After all cards have been uploaded, check that the proper number of files have been uploaded for each card
+* Use Mac's Disk Utility program to reformat cards to the `MS-DOS (FAT)` format
 * Create a `.csv` describing what data from these recordings should be used
     * For deployments where all recorders should have the same amount of data: only use data taken after the last overall deployment date, and before the first overall return date (across all recorders). For other deployments: only use data taken after the recorder's deployment date and before its pickup date.
     * Identifying boundary days allows us to avoid people/handling noise, and makes sure all our recordings start and end on the same date
