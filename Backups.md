@@ -10,9 +10,9 @@ When new data comes in, we:
     * Use this tool: https://github.com/kitzeslab/sd-transfer - located on Robin at `/Volumes/lacie/scripts/sd-transfer/SD-tool/`
     * Enter the following into the command line to switch directories to the SD transfer tool:
 
-            cd /Volumes/lacie/scripts/sd-transfer/dist
+            cd /Volumes/lacie/scripts/sd-transfer/dist/SD-tool
 
-    * Enter the following into the command line to use the SD transfer tool.
+    * Enter the following into the command line to use the SD transfer tool, and wait for cards to finish uploading.
 
             ./SD-tool -p MSD -l </Volumes/path/to/local/folder>
 
