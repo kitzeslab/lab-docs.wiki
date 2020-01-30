@@ -12,7 +12,7 @@ When new data comes in, we:
 cd /Volumes/lacie/scripts/sd-transfer/dist
 ./SD-tool -p MSD -l </Volumes/path/to/local/folder>
 ```
-* After all cards have been upload, reformat cards to FAT format using Mac's Disk Utility program
+* After all cards have been uploaded, reformat cards to FAT format using Mac's Disk Utility program
 * Create a `.csv` describing what data from these recordings should be used
     * For deployments where all recorders should have the same amount of data: only use data taken after the last overall deployment date, and before the first overall return date (across all recorders). For other deployments: only use data taken after the recorder's deployment date and before its pickup date.
     * Identifying boundary days allows us to avoid people/handling noise, and makes sure all our recordings start and end on the same date
