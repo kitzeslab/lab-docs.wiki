@@ -13,10 +13,13 @@ When new data comes in, we:
 
             cd /Volumes/lacie/scripts/sd-transfer/dist/SD-tool
 
-    * Go to the Finder window, then navigate to the upload folder you created. Select the date folder by clicking on it once, without opening it. Then press `command + option + c` to copy this path. 
-    * Copy and paste the following into the command line, replacing `<upload_folder_path>` with the path copied from the Finder window in the previous step. Then press Enter. This will run the SD transfer tool. Wait for cards to finish uploading.
+    * Copy and paste the following into the command line, but do not press "Enter" yet.
 
-            ./SD-tool -p MSD -l <upload_folder_path>
+            ./SD-tool -p MSD -l 
+
+    * Go to the Finder window, then navigate to the upload folder you created. Select the date folder by clicking on it once, without opening it. Then press `command + option + c` to copy this path. 
+
+    * Go back to iTerm. Paste the path that you copied from the Finder window in the previous step. Then press Enter. This will run the SD transfer tool. Wait for cards to finish uploading.
 
 * After all cards have been uploaded, check that the proper number of files have been uploaded for each card
 * Create a .txt file describing the data.
