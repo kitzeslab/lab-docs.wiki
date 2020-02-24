@@ -64,6 +64,7 @@ Read the Field Safety Manual in the Google Drive folder.
 * Set up an alias for your Pitt email
 * If you're using the CRC, familiarize yourself with `slurm`
 * If any facilties issues happen (e.g., a window breaks, or you are locked out with nobody else in the lab), contact Dave Malicki. His office is across from the main office.
+* Get GitHub education benefits to create private repositories
 
 ## Things Justin or Tessa may have to set up or explain
 
@@ -96,6 +97,7 @@ Give you or your account access to:
 * Box data folder (not the backup folder)
 * OpenSoundscape on Git
 * Kitzes Lab passwords
+* Kitzes Lab and JAKLAB GitHub organizations
 
 ## Leaving
 
