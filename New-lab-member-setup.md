@@ -87,7 +87,7 @@ Make you an account for:
 * Phoebe
 * CRC
 * Slack
-* Pitt (if sponsored account is needed)
+* Pitt (if sponsored account is needed) -->  request through the help desk (and write “Please assign to Dietrich IT).
 
 Give you or your account access to:
 * The VPN (by emailing Eric Polinko)
