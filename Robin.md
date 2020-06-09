@@ -205,11 +205,8 @@ The structure of our external hard drives should be maintained as follows:
     - other non-acoustic data folders
     - outside code
 * `seagate1`: time machine backup of computer except for external HDs
-* `seagate2`: windows NTFS-formatted hard drive
-* `seagate3`: acoustic data
-    - `tests`: data generated for tests of equipment, etc.
-    - `field-data`: date-labeled folders for our own data
-    - other data, e.g., from collaborators, open datasets, etc.
+* `seagate2`: windows NTFS-formatted hard drive for work with windows-using collaborators
+* `seagate3`, `seagate4`, etc: other acoustic data
 
 
 *Note: backups of external hard drives are stored elsewhere. For more information, see the Backups section.*
