@@ -3,7 +3,6 @@ Our lab computer, `robin`, can be used for data storage and small analyses. If y
 
 We will also have to ask for you to be added to the JMR-USER VPN role.
 
-
 To SSH, 
 1. Get onto the JMR-USER VPN using Pulse Secure. (You'll have to select the JMR-USER role.) :
 
@@ -76,31 +75,29 @@ The [Center for Research Computing](https://crc.pitt.edu/) has several clusters.
                 Compression yes
                 User abc123        
 
-## Configuring cluster account
-Actually accessing the computing nodes requires that you set up another key in your home folder at `h2p.crc.pitt.edu`. 
-
-1. Log in to your `h2p` account, e.g.
+5. Log in to your `h2p` account, e.g.
 
         ssh h2p
 
-2. Create a new keypair (& return 3x)
+6. Create a new keypair (& press "enter" 3x to go through the steps of creating it)
 
         ssh-keygen
 
-3. Append the new public key to the list of authorized keys
+7. Append the new public key to the list of authorized keys
 
         cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 
 Lastly, set yourself up a storage directory on the cluster.
 
-4. Make a personal storage directory with your Pitt username within `/zfs1/jkitzes`
+4. Make a personal storage directory with your Pitt username within `/bgfs/jkitzes`
 
-        mkdir /zfs1/jkitzes/abc123
+        mkdir /bgfs/jkitzes/abc123
 
-You can check our lab's storage quota using `beegfs-ctl --getquota --gid jkitzes`.
+You can check our lab's storage quota using `crc-squota.py`.
 
+<!-- ## Configuring Ethernet
 
-## Configuring Ethernet
+Note: these instructions are now outdated. I'm keeping them here for posterity.
 
 To configure internet on your computer, request an IP address by completing [this form](https://www.biology.pitt.edu/facilities/networking). 
 
@@ -108,10 +105,10 @@ Some tips on filling out this form:
 * The Ethernet Port Address is the 12-digit number on the wall port nearest your computer (it starts with "OCH").
 * If your computer has a built-in Ethernet port, find the port's MAC address. Note that this is different from your computer's WiFi MAC address.
 * If your computer does not have a built-in Ethernet port, you need an Ethernet adapter. Plug in your adapter and find its MAC address.
-        * On an Apple computer, find the MAC address by opening the "Network Utility" program > clicking on "Info" > selecting the adapter in the drop-down menu. The "Hardware Address" listed here is the MAC address of your Ethernet port. 
+        * On an Apple computer, find the MAC address by opening the "Network Utility" program > clicking on "Info" > selecting the adapter in the drop-down menu. The "Hardware Address" listed here is the MAC address of your Ethernet port. -->
 
 
-## Mount external device to computer
+## Mount external hard drive (e.g. `rook`) to computer
 
 * Log into Pulse Secure
 * Navigate to Finder > Go > Connect to Server 
