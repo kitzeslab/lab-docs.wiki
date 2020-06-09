@@ -55,7 +55,7 @@ If you also don't want to type in a password every time you log in, you can set 
 
 Now you can login by simply typing `ssh phoebe`.
 
-## SSH into the CRC cluster:
+## Set up easy SSHing into the CRC cluster:
 The [Center for Research Computing](https://crc.pitt.edu/) has several clusters. We use the `h2p` cluster located at `h2p.crc.pitt.edu`. You need to be added to the cluster before you can access it.
 
 1. Connect to the VPN for this also--just use the JMR-USER role.
@@ -87,9 +87,8 @@ The [Center for Research Computing](https://crc.pitt.edu/) has several clusters.
 
         cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 
-Lastly, set yourself up a storage directory on the cluster.
-
-4. Make a personal storage directory with your Pitt username within `/bgfs/jkitzes`
+## Cluster usage notes
+Set yourself up a storage directory on the cluster. Make a personal storage directory with your Pitt username within `/bgfs/jkitzes`:
 
         mkdir /bgfs/jkitzes/abc123
 
