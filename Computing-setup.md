@@ -30,6 +30,7 @@ You can log into the graphical interface of our Windows computer, Phoebe, remote
    * PC name: the IP address of Robin
    * Friendly name: anything (e.g. Phoebe)
 6. Click "add" then double click on the computer icon to connect. Ignore any warnings that might pop up.
+7. Log out of your account when you are finished to close the window
 
 ## Configuring an SSH alias
 If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log in with the command `ssh robin`.
