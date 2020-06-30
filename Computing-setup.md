@@ -1,5 +1,5 @@
 ## SSH into `robin`: 
-Our lab computer, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
+Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
 
 We will also have to ask for you to be added to the JMR-USER VPN role.
 
@@ -18,6 +18,19 @@ To SSH,
 
 3. Enter your password for your account on `robin` when prompted.
 
+## Access `phoebe` GUI
+
+You can log into the graphical interface of our Windows computer, Phoebe, remotely. On a Mac machine, e.g. your laptop:
+
+1. Open the Mac App Store and search for Microsoft Remote Desktop
+2. Install Microsoft Remote Desktop 10
+3. Connect to your JMR-USER Pulse Secure role
+4. Open Microsoft Remote Desktop
+5. Open Connections > Add PC and use the following settings:
+   * PC name: the IP address of Robin
+   * Friendly name: anything (e.g. Phoebe)
+6. Click "add" then double click on the computer icon to connect. Ignore any warnings that might pop up.
+
 ## Configuring an SSH alias
 If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log in with the command `ssh robin`.
 
@@ -25,7 +38,7 @@ If the idea of typing in a long address every time you SSH doesn't excite you, i
 
         nano ~/.ssh/config
 
-2. Insert these lines with your own Phoebe username after `User`, and the correct domain name for HostName. Note that each indented line must be tabbed, not spaced
+2. Insert these lines with your own Pitt username after `User`, and the correct domain name for HostName. Note that each indented line must be tabbed, not spaced
 
         Host robin
                 HostName %h.<rest of domain name>
@@ -49,11 +62,11 @@ If you also don't want to type in a password every time you log in, you can set 
 3. Install `ssh-copy-id`, then use it to copy the public key to your home directory on the remote machine
 
         brew install ssh-copy-id
-        ssh-copy-id -i ~/.ssh/id_rsa.pub phoebe
+        ssh-copy-id -i ~/.ssh/id_rsa.pub robin
         
 4. Type your account password when prompted
 
-Now you can login by simply typing `ssh phoebe`.
+Now you can login by simply typing `ssh robin`.
 
 ## Set up easy SSHing into the CRC cluster:
 The [Center for Research Computing](https://crc.pitt.edu/) has several clusters. We use the `h2p` cluster located at `h2p.crc.pitt.edu`. You need to be added to the cluster before you can access it.
