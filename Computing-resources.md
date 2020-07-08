@@ -1,3 +1,14 @@
+Table of contents:
+
+* [SSH into `robin`](#ssh-into-robin)
+* [Access `robin` GUI](#access-robin-gui)
+* [Access `phoebe` GUI](#access-phoebe-gui)
+* [Configure an SSH alias](#configure-an-SSH-alias)
+* [Configure an SSH keypair](#configure-an-SSH-keypair)
+* [Configure an SSH keypair for the cluster](#configure-an-SSH-keypair-for-the-cluster)
+* [Cluster usage notes](#cluster-usage-notes)
+* [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
+
 ## SSH into `robin`: 
 Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
 
@@ -18,6 +29,22 @@ To SSH,
 
 3. Enter your password for your account on `robin` when prompted.
 
+## Access `robin` GUI
+
+You can log into the graphical interface of our Mac computer, Robin, remotely. On a Mac machine, e.g. your laptop:
+
+* Log into Pulse Secure
+* Open Finder
+* Open "Connect to Server" dialogue (press CMD+K or navigate menus: Go > Connect to Server)
+* Enter in `vnc://robin.<rest of domain name>` and press "Connect"
+* In the dialog box that appears, enter the name and password of whatever account you want to use
+* This will open up a program called "Screen Sharing" where you can use your mouse and keyboard to interact with Robin as if you are sitting in front of it.
+
+Some things to keep in mind:
+* This will allow you to control the screen on the Robin desktop in 103 Clapp. If the monitor is turned on it will look like a ghost is using the computer--and anyone in 103 Clapp could see what you are doing!
+* If one user account is using the screen on the desktop and another account tries to log in, the screen sharing program will pull up a box indicating as much. In that case, select the “log in as yourself” option, and a new screen will be created that doesn’t show up on the desktop.
+* For security, it is good practice to log out when you are finished with the Robin GUI. To log out, literally log out on the shared screen itself, e.g. click on the Apple menu on the screen share > Log out. It's not enough to just close the screen sharing program. For some tasks it may not be possible or desirable to log out (e.g. running a program in the background). In that case, just lock your screen using the "Switch user" option in the Apple manu.
+
 ## Access `phoebe` GUI
 
 You can log into the graphical interface of our Windows computer, Phoebe, remotely. On a Mac machine, e.g. your laptop:
@@ -32,7 +59,7 @@ You can log into the graphical interface of our Windows computer, Phoebe, remote
 6. Click "add" then double click on the computer icon to connect. Ignore any warnings that might pop up.
 7. Log out of your account when you are finished to close the window
 
-## Configuring an SSH alias
+## Configure an SSH alias
 If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log in with the command `ssh robin`.
 
 1. Open (or create) an SSH config file, `~/.ssh/config` on your local machine (i.e. the one you're sitting at). Use whatever text editor you're familiar with, or `nano` if you're not sure what to use.
@@ -69,7 +96,7 @@ If you also don't want to type in a password every time you log in, you can set 
 
 Now you can login by simply typing `ssh robin`.
 
-## Set up easy SSHing into the CRC cluster:
+## Configure an SSH keypair for the cluster
 The [Center for Research Computing](https://crc.pitt.edu/) has several clusters. We use the `h2p` cluster located at `h2p.crc.pitt.edu`. You need to be added to the cluster before you can access it.
 
 1. Connect to the VPN for this also--just use the JMR-USER role.
@@ -108,6 +135,14 @@ Set yourself up a storage directory on the cluster. Make a personal storage dire
 
 You can check our lab's storage quota using `crc-squota.py`.
 
+## Mount network hard drive to personal computer
+
+You can mount a hard drive on the VPN (i.e., `rook`) such that you can access it as if it is a hard drive connected to your personal computer.
+
+* Log into Pulse Secure
+* Navigate to Finder > Go > Connect to Server 
+* Use `ifconfig` on the desired device to find the IP address
+
 <!-- ## Configuring Ethernet
 
 Note: these instructions are now outdated. I'm keeping them here for posterity.
@@ -119,10 +154,3 @@ Some tips on filling out this form:
 * If your computer has a built-in Ethernet port, find the port's MAC address. Note that this is different from your computer's WiFi MAC address.
 * If your computer does not have a built-in Ethernet port, you need an Ethernet adapter. Plug in your adapter and find its MAC address.
         * On an Apple computer, find the MAC address by opening the "Network Utility" program > clicking on "Info" > selecting the adapter in the drop-down menu. The "Hardware Address" listed here is the MAC address of your Ethernet port. -->
-
-
-## Mount external hard drive (e.g. `rook`) to computer
-
-* Log into Pulse Secure
-* Navigate to Finder > Go > Connect to Server 
-* Use `ifconfig` on the desired device to find the IP address
