@@ -42,8 +42,8 @@ You can log into the graphical interface of our Mac computer, Robin, remotely. O
 
 Some things to keep in mind:
 * This will allow you to control the screen on the Robin desktop in 103 Clapp. If the monitor is turned on it will look like a ghost is using the computer--and anyone in 103 Clapp could see what you are doing!
-* If one user account is using the screen on the desktop and another account tries to log in, the screen sharing program will pull up a box indicating as much. In that case, select the “log in as yourself” option, and a new screen will be created that doesn’t show up on the desktop.
-* For security, it is good practice to log out when you are finished with the Robin GUI. To log out, literally log out on the shared screen itself, e.g. click on the Apple menu on the screen share > Log out. It's not enough to just close the screen sharing program. For some tasks it may not be possible or desirable to log out (e.g. running a program in the background). In that case, just lock your screen using the "Switch user" option in the Apple manu.
+* If one user account is using the screen on the desktop and another account tries to log in, the screen sharing program will notify you. In that case, select the “log in as yourself” option in the notification box, and a new screen will be created that doesn’t show up on the desktop.
+* For security, it is good practice to log out when you are finished with the Robin GUI. To log out, literally log out on the shared screen itself, e.g. click on the Apple menu on the screen share > Log out. It's not enough to just close the screen sharing program. For some tasks it may not be possible or desirable to log out (e.g. running a program in the background). In that case, just lock your screen using the "Lock screen" option in the Apple menu.
 
 ## Access `phoebe` GUI
 
