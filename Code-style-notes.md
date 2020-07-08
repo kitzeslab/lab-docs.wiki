@@ -6,7 +6,7 @@ Should always be able to answer "yes" to the question: at any moment, could I ha
 We will follow Python conventions in R as well.
 
 Two categories of code:
-* **Libraries**: e.g. OpenBird
+* **Libraries**: e.g. OpenSoundscape
   * The legos; an engineering problem
   * A bunch of function definitions
   * Libraries are tested 
