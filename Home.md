@@ -7,7 +7,7 @@ This repository contains helpful documentation and scripts for maintaining the c
 #### Setup materials
 * [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 * [Computing setup](https://github.com/rhine3/lab-admin/wiki/Computing-setup)
-* [Robin](https://github.com/rhine3/lab-docs/wiki/Robin)
+* [Robin maintenance](https://github.com/rhine3/lab-docs/wiki/Robin-maintenance)
 
 #### Reference
 * [Using the shell](https://github.com/rhine3/lab-docs/wiki/Using-the-shell)
