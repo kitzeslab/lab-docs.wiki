@@ -1,7 +1,6 @@
+#### General resources
 
-
-#### Setup materials
-* [General setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
+* [New lab member setup](https://github.com/rhine3/lab-admin/wiki/New-lab-member-setup)
 * [Computing resources](https://github.com/rhine3/lab-admin/wiki/Computing-resources)
 * [Robin maintenance](https://github.com/rhine3/lab-docs/wiki/Robin-maintenance)
 
