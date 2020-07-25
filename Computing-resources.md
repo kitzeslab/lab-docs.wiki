@@ -204,11 +204,13 @@ python my_script.py
 crc-job-stats.py
 ```
 
-When customizing this script, pay particular attention to the settings at the top of the script. The [node configuration help on the CRC website](https://crc.pitt.edu/h2p#nodeconfig) will help you decide on settings like `cluster` and `partition`.
+When customizing this file, pay particular attention to the SBATCH settings at the top of the file. The [node configuration help on the CRC website](https://crc.pitt.edu/h2p#nodeconfig) will help you decide on settings like `cluster` and `partition`. Try to set the "time" setting with a little bit of wiggle room, so that your script is sure to complete in the allotted time. If the job isn't complete before the timer is up, it will be cancelled, and your progress may be lost!
 
-After you have customized this script, submit the job to the cluster using `sbatch ./my_script.slurm`. Once submitted, you can use some useful commands to check on the status of your script, especially `squeue`, which will show you the progress of your jobs, and `sinfo`, which will tell you how busy each cluster/partition is. More information on these commands can be found [here](https://crc.pitt.edu/h2p#basiccommands). 
+After you have customized this script, submit the job to the cluster using `sbatch ./my_script.slurm`. 
 
-Another way to check the status of your job is to inspect the output, e.g. `cat my_script.out`.
+Some useful commands allow you to check on the status of the cluster and your submitted scripts. In particular, `crc-squeue.py` will show you whether your submitted jobs have started running, and if so, how long they have been running. You can use `sinfo` to see how busy each cluster/partition is, as it will take longer for resources to be freed on busier partitions (e.g. those with "mix"). More information on these commands can be found [here](https://crc.pitt.edu/h2p#basiccommands). 
+
+Another way to check the status of your job is to inspect the output, e.g. `cat my_script.out`. The output file will not be created until the job is running on the cluster. In some cases, we have found that the output file is not created or populated until the script runs--this can be confusing if your job times out before the output file is created.
 
 ## Mount network hard drive to personal computer
 
