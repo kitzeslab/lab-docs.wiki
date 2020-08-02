@@ -5,7 +5,6 @@ Table of contents:
 * [Access `phoebe` GUI](#access-phoebe-gui)
 * [Configure an SSH alias](#configure-an-SSH-alias)
 * [Configure an SSH keypair](#configure-an-SSH-keypair)
-* [Configure an SSH keypair for the cluster](#configure-an-SSH-keypair-for-the-cluster)
 * [Cluster usage notes](#cluster-usage-notes)
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
 
@@ -60,73 +59,43 @@ You can log into the graphical interface of our Windows computer, Phoebe, remote
 7. Log out of your account when you are finished to close the window
 
 ## Configure an SSH alias
-If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log in with the command `ssh robin`.
+If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log into Robin with the command `ssh robin` or the [Center for Research Computing](https://crc.pitt.edu/)'s `h2p` cluster located at `h2p.crc.pitt.edu`. You need to be added to these machines before you can access them.
 
 1. Open (or create) an SSH config file, `~/.ssh/config` on your local machine (i.e. the one you're sitting at). Use whatever text editor you're familiar with, or `nano` if you're not sure what to use.
 
         nano ~/.ssh/config
 
-2. Insert these lines with your own Pitt username after `User`, and the correct domain name for HostName. Note that each indented line must be tabbed, not spaced
+2. Insert these lines with your own Pitt username after `User`, and the correct domain name for HostName. Note that each indented line must be tabbed, not spaced.
 
-        Host robin
-                HostName %h.<rest of domain name>
+        Host robin #or h2p for cluster
+                HostName %h.<rest of domain name> #rest of domain name is crc.pitt.edu for cluster
                 ForwardX11 yes
                 ForwardX11Trusted yes
                 Compression yes
-                User <username>
-
+                User <username> #your pitt username
 
 3. Now write your file and exit back to the terminal.
 
-### Configure an SSH keypair
-If you also don't want to type in a password every time you log in, you can set up an automatic login from your personal laptop using a keypair. (Only do this if you're certain your personal computer is secure!)
+## Configure an SSH keypair
+If you also don't want to type in a password every time you log in, you can set up an automatic login from your personal laptop using a keypair. (Only do this if you're certain your personal computer is secure!) These steps work for both `robin` and the cluster. These steps assume you have already configured an SSH alias (above).
 
-1. If you don't already have one, generate a keypair by running this command, then pressing `return` 3x:
+1. If you don't already have an ssh keypair, generate a keypair by running this command on your personal computer, then pressing `return` 3x:
 
         ssh-keygen
 
-2. Mac users: install [Homebrew](https://brew.sh/) if you haven't already 
+2. Install `ssh-copy-id` on your personal computer. Mac users: you may need to install [Homebrew](https://brew.sh/) first.
 
-3. Install `ssh-copy-id`, then use it to copy the public key to your home directory on the remote machine
+3. Connect to the VPN with the JMR-USER role. 
+
+4. Use `ssh-copy-id` on your personal computer to copy the public key to your home directory on `robin` or `h2p`:
 
         brew install ssh-copy-id
-        ssh-copy-id -i ~/.ssh/id_rsa.pub robin
+        ssh-copy-id -i ~/.ssh/id_rsa.pub robin #replace with h2p for cluster
         
-4. Type your account password when prompted
+5. Type your `robin` or `h2p` account password when prompted
 
-Now you can login by simply typing `ssh robin`.
+If you have followed both the alias and SSH keypair steps above, you can login without typing a password by simply typing `ssh robin` or `ssh h2p`.
 
-## Configure an SSH keypair for the cluster
-The [Center for Research Computing](https://crc.pitt.edu/) has several clusters. We use the `h2p` cluster located at `h2p.crc.pitt.edu`. You need to be added to the cluster before you can access it.
-
-1. Connect to the VPN for this also--just use the JMR-USER role.
-
-2. SSH with your Pitt username at `h2p.crc.pitt.edu`, e.g.:
-
-        ssh abc123@h2p.crc.pitt.edu
-
-3. Enter your Pitt password when prompted.
-
-4. Set up an SSH alias, if desired. Follow the instructions in the previous section but add these additional lines to your config file (with your own username):
-
-        Host h2p
-                HostName %h.crc.pitt.edu
-                ForwardX11 yes
-                ForwardX11Trusted yes
-                Compression yes
-                User abc123        
-
-5. Log in to your `h2p` account, e.g.
-
-        ssh h2p
-
-6. Create a new keypair (& press "enter" 3x to go through the steps of creating it)
-
-        ssh-keygen
-
-7. Append the new public key to the list of authorized keys
-
-        cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 
 ## Cluster usage notes
 
