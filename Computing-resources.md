@@ -104,7 +104,10 @@ Set yourself up a storage directory on the cluster. Make a personal storage dire
 
         mkdir /bgfs/jkitzes/abc123
 
-You can check our lab's storage quota using `crc-squota.py`.
+### Helpful commands
+
+* Check our lab's storage quota: `crc-squota.py`
+* View apparent size of a folder (not compressed size): `du -sh --apparent-size <folder_name>`
 
 ### Submitting jobs on the cluster
 
@@ -176,6 +179,8 @@ crc-job-stats.py
 When customizing this file, pay particular attention to the SBATCH settings at the top of the file. The [node configuration help on the CRC website](https://crc.pitt.edu/h2p#nodeconfig) will help you decide on settings like `cluster` and `partition`. Try to set the "time" setting with a little bit of wiggle room, so that your script is sure to complete in the allotted time. If the job isn't complete before the timer is up, it will be cancelled, and your progress may be lost!
 
 After you have customized this script, submit the job to the cluster using `sbatch ./my_script.slurm`. 
+
+#### 4. Checking on script after submission
 
 Some useful commands allow you to check on the status of the cluster and your submitted scripts. In particular, `crc-squeue.py` will show you whether your submitted jobs have started running, and if so, how long they have been running. You can use `sinfo` to see how busy each cluster/partition is, as it will take longer for resources to be freed on busier partitions (e.g. those with "mix"). More information on these commands can be found [here](https://crc.pitt.edu/h2p#basiccommands). 
 
