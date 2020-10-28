@@ -60,7 +60,7 @@ export PATH="/anaconda3/bin:$PATH"
 * At this point you can run Jupyterhub with `$ sudo jupyterhub -f /etc/jupyterhub/jupyterhub_config.py`
 
 
-### Set up as service
+#### Set up as service
 
 * Create `/Library/LaunchDaemons/local.jupyterhub.plist` using [this file](https://github.com/kitzeslab/lab-docs/blob/master/config-files/jupyterhub-plist.md)
 * Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.jupyterhub.plist`
@@ -68,7 +68,7 @@ export PATH="/anaconda3/bin:$PATH"
 * Start it: `sudo launchctl start local.jupyterhub`
 * This should start JupyterHub, and it should restart on every reboot.
 
-### R for JupyterHub
+#### R for JupyterHub
 
 R should already be installed on the machine at this point--it was installed with JupyterHub. (See above)
 Manage R using R's command line package manager
@@ -77,7 +77,7 @@ $ R
 > install.packages("spatstat", "nimble")
 ```
 
-### Make `/Volumes/lacie` accessible on JupyterLab
+#### Make `/Volumes/lacie` accessible on JupyterLab
 
 For some reason, JupyterLab wasn't allowing users to navigate to `/Volumes/lacie`. Instead we made a symlink to it on `/`: `$ sudo ln -s /Volumes/lacie /lacie`
 
@@ -102,7 +102,7 @@ sudo launchctl list | grep local #sudo is required due to root having a separate
 If `launchctl start` doesn't start the service, restart the computer.
 
 
-### Check logs
+#### Check logs
 
 As specified by our plist files above, we have logs for MongoDB and JupyterHub in the following locations:
 * MongoDB: `/usr/local/var/log/mongodb/output.log`
