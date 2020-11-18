@@ -108,6 +108,12 @@ Set yourself up a storage directory on the cluster. Make a personal storage dire
 
 * Check our lab's storage quota: `crc-squota.py`
 * View apparent size of a folder (not compressed size): `du -sh --apparent-size <folder_name>`
+* View cluster info about which groups of nodes are available: sinfo
+  * `mix`: some space available on these nodes
+  * `alloc`: all space allocated on these nodes
+* View how many nodes and cores are idle on each cluster & partition `crc-idle.py`
+* Use JupyterHub: while logged into Pulse, type into your browser `hub.crc.pitt.edu`
+  * For installing OPSO: `/ihome/sam/bmooreii/workspace/crc-wrappers/jupyter-kernel/`
 
 ### Submitting jobs on the cluster
 
