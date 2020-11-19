@@ -183,7 +183,9 @@ python my_script.py
 crc-job-stats.py
 ```
 
-When customizing this file, pay particular attention to the SBATCH settings at the top of the file. The [node configuration help on the CRC website](https://crc.pitt.edu/h2p#nodeconfig) will help you decide on settings like `cluster` and `partition`. Try to set the "time" setting with a little bit of wiggle room, so that your script is sure to complete in the allotted time. If the job isn't complete before the timer is up, it will be cancelled, and your progress may be lost!
+When customizing this file, pay particular attention to the SBATCH settings at the top of the file. The [node configuration help on the CRC website](https://crc.pitt.edu/h2p#nodeconfig) will help you decide on settings like `cluster` and `partition`. 
+
+Try to set the "time" setting with a little bit of wiggle room, so that your script is sure to complete in the allotted time. If the job isn't complete before the timer is up, it will be cancelled, and your progress may be lost! To prevent losing much progress, it can help to set up your script to save incrementally (e.g., if the script does many analyses, it could write one analysis to a file before moving on to the next analysis). The amount of time a job takes on the cluster can be variable: for instance, a job that exceeds a time cutoff one day can run two hours under the cutoff the next day. It's unclear why there is this variability.
 
 After you have customized this script, submit the job to the cluster using `sbatch ./my_script.slurm`. 
 
