@@ -7,6 +7,7 @@ Table of contents:
 * [Configure an SSH keypair](#configure-an-SSH-keypair)
 * [Cluster usage notes](#cluster-usage-notes)
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
+* [Use Bridges 2 HPC](#using-bridges2)
 
 ## SSH into `robin`: 
 Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
@@ -214,3 +215,152 @@ Some tips on filling out this form:
 * If your computer has a built-in Ethernet port, find the port's MAC address. Note that this is different from your computer's WiFi MAC address.
 * If your computer does not have a built-in Ethernet port, you need an Ethernet adapter. Plug in your adapter and find its MAC address.
         * On an Apple computer, find the MAC address by opening the "Network Utility" program > clicking on "Info" > selecting the adapter in the drop-down menu. The "Hardware Address" listed here is the MAC address of your Ethernet port. -->
+
+## Using Bridges2
+
+### Help
+
+[docs](https://www.psc.edu/resources/bridges-2/user-guide/)
+
+help@psc.edu 
+
+### Loging in
+
+First, make sure you have ssh set up by loging into xsede website and setting up dual authentication. 
+
+login to `bridges2.psc.edu` via ssh directly (default port 22) instead of through xsede
+
+#### general system info:
+
+`sinfo`
+
+`sacctmgr show cluster `
+
+check a node: `scontrol show node r007`
+
+Check our allocations: `projects`
+
+### Getting started
+
+find available software
+`module spider`
+
+`module avail python`
+
+load python
+`module load anaconda3/2020.07`
+
+#### set up virtualenvwrapper and poetry
+
+load additional packages
+
+`pip3 install --user virtualenvwrapper`
+
+`pip3 install --user poetry`
+
+now run `which virtualenvwrapper_lazy.sh` to check that it is in `/.local/bin/`
+
+then open your ~/.bashrc and add these lines:
+
+```
+export PATH=$PATH:~/.local/bin #or wherever virtualenvwrapper_lazy.sh is
+
+source virtualenvwrapper_lazy.sh 
+
+export WORKON_HOME=~/.cache/pypoetry/virtualenvs
+```
+
+to deactivate the environment:
+
+`deactivate` 
+
+just this time: run `source ~/.bashrc` since it isn't sourced yet
+
+use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) as normal. For instance, create an environment:
+
+`mkvirtualenv testenv`
+
+## install opso
+
+navigate to home directory, since that's where we want to keep opso. Use poetry to build dependencies in a new environment.
+
+
+``` 
+cd ~ #go to home
+
+git clone https://github.com/kitzeslab/opensoundscape.git #get opso
+
+cd opensoundscape #enter directory
+
+#if necessary, check out a branch, eg 'git checkout develop'
+
+poetry build # set up poetry environment
+
+poetry install #create an environment with all dependencies and opensoundscape
+```
+
+
+#### Nodes: 
+
+we will typically use two types (these notes are from bridges1, use Bridges2 docs for info):
+
+RSM with 128 G ram - analagous to SMP
+
+AI-GPU  (V100's) - for GPU
+ - RSM-GPU (the P100 cards) might be good for us, 16 cores per GPU
+ 
+
+#### File spaces
+
+Two places to typically store files
+
+Home space: 
+$HOME - for small stuff like scripts
+
+$PROJECTS - storage (10Tb)
+
+Node-local ($LOCAL): disk that can be used from within a node on a job (temporary! cleared when job ends)
+
+#### Trasfers
+Can use globus to transfer files (follow website instructions to add endpoint, or ask Sam to do it)
+
+# Running a job
+
+make a slurm script, probably in your home directory. it might look like this:
+
+```
+#!/usr/bin/env bash
+
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --cpus-per-task=1
+#SBATCH --partition=RM
+#SBATCH --time=00:05:00
+#SBATCH --output=log.out
+
+
+module load anaconda3/2019.10
+
+workon opensoundscape-QPriMHYU-py3.7
+
+#do stuff
+opensoundscape -h
+```
+
+don't run `module purge`. If you do, you'll need to get sbatch command back with `module load slurm`
+
+submit a slurm job
+
+`sbatch script.slurm`
+
+view current jobs
+
+`squeue -u [USER]`
+
+cancel job (get job number from squeue)
+
+`scancel [job#]`
+
+#### On Demand
+
+A replacement for JupyterHub / R Studio - they are setting this up currently (Jan 2021)
