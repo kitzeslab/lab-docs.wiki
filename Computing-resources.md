@@ -361,6 +361,46 @@ cancel job (get job number from squeue)
 
 `scancel [job#]`
 
+### Parallelizing with Ray
+first, you'll need an environment with ray
+```
+module load anaconda3/2020.07
+mkvirtualenv ray
+workon ray #if not already activated
+pip install opensoundscape ray
+
+```
+in your bash script, use
+```
+module load anaconda3/2020.07
+workon ray
+```
+
+and in python, 
+
+```python
+import ray
+import os
+from glob import glob
+
+@ray.remote
+def analyze(f):
+  return f
+
+ray.init()
+
+# list of inputs 
+inputs = glob("./*.wav")
+
+# spin off a bunch of ray tasks and keep their nametags
+ray_nametags = [analyze.remote(f) for f in inputs]
+
+# get the results back from the ray tasks as they finnish
+for idx,r in enumerate(ray_nametags):
+  result = ray.get(r)
+  print(idx)
+```
+
 #### On Demand
 
 A replacement for JupyterHub / R Studio - they are setting this up currently (Jan 2021)
