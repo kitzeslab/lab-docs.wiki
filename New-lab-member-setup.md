@@ -49,7 +49,7 @@ If you haven't made these already, please do!
 **Folks using computing resources:**
 After you've done the above, try the following to set up your computing resources, and to learn about or brush up on helpful computing tools.
 
-* Set up computing resources using our [manual](https://github.com/rhine3/lab-docs/wiki/Computing-setup)
+* Set up computing resources using our manual (on this Wiki)
 * Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
 * Learn about using Python for data science using [Justin's manual](http://datasci.kitzes.com/lessons/python/) 
 * Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
