@@ -345,13 +345,12 @@ make a slurm script, probably in your home directory. it might look like this:
 #SBATCH --time=00:05:00
 #SBATCH --output=log.out
 
-
+source ~/.bashrc #so that we can use workon
 module load anaconda3/2019.10
-
 workon opensoundscape-QPriMHYU-py3.7
 
 #do stuff
-opensoundscape -h
+python script.py
 ```
 
 don't run `module purge`. If you do, you'll need to get sbatch command back with `module load slurm`
