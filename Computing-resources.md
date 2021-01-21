@@ -249,7 +249,7 @@ find available software
 
 `module avail python`
 
-load python
+load python using Anaconda:
 `module load anaconda3/2020.07`
 
 #### set up virtualenvwrapper and poetry
@@ -260,7 +260,7 @@ load additional packages
 
 `pip3 install --user poetry`
 
-now run `which virtualenvwrapper_lazy.sh` to check that it is in `/.local/bin/`
+now run `which virtualenvwrapper_lazy.sh` to check that it is in `~/.local/bin/`
 
 then open your ~/.bashrc and add these lines:
 
@@ -272,15 +272,16 @@ source virtualenvwrapper_lazy.sh
 export WORKON_HOME=~/.cache/pypoetry/virtualenvs
 ```
 
-to deactivate the environment:
-
-`deactivate` 
-
 just this time: run `source ~/.bashrc` since it isn't sourced yet
 
 use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) as normal. For instance, create an environment:
 
 `mkvirtualenv testenv`
+
+to deactivate the environment:
+
+`deactivate` 
+
 
 ## install opso
 
@@ -296,9 +297,13 @@ cd opensoundscape #enter directory
 
 #if necessary, check out a branch, eg 'git checkout develop'
 
+module load python/3.8.6 #have to use python >= 3.7
+
 poetry build # set up poetry environment
 
 poetry install #create an environment with all dependencies and opensoundscape
+
+workon <tab to get env name> #activate environment
 ```
 
 
@@ -323,7 +328,7 @@ $PROJECTS - storage (10Tb)
 
 Node-local ($LOCAL): disk that can be used from within a node on a job (temporary! cleared when job ends)
 
-#### Trasfers
+#### Transfers
 Can use globus to transfer files (follow website instructions to add endpoint, or ask Sam to do it)
 
 # Running a job
