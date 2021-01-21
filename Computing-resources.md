@@ -297,7 +297,7 @@ cd opensoundscape #enter directory
 
 #if necessary, check out a branch, eg 'git checkout develop'
 
-module load python/3.8.6 #have to use python >= 3.7
+module load anaconda3/2020.07 #to get python >= 3.7
 
 poetry build # set up poetry environment
 
