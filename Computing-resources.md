@@ -224,11 +224,13 @@ Some tips on filling out this form:
 
 help@psc.edu 
 
-### Loging in
+### Logging in
 
-First, make sure you have ssh set up by loging into xsede website and setting up dual authentication. 
+First, make sure you have ssh set up by logging into XSEDE website and setting up dual authentication. 
 
-login to `bridges2.psc.edu` via ssh directly (default port 22) instead of through xsede
+Set up a password for the PSC at https://apr.psc.edu/
+
+Login to `bridges2.psc.edu` via ssh directly (default port 22) instead of through XSEDE.
 
 #### general system info:
 
