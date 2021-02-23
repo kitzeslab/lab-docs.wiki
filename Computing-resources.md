@@ -306,16 +306,18 @@ poetry install #create an environment with all dependencies and opensoundscape
 workon <tab to get env name> #activate environment
 ```
 
+#### Interactive jobs:
+Easily start an interactive job with 1 cpu: `interact`
+
+Use `interact --help` for more options
 
 #### Nodes: 
 
-we will typically use two types (these notes are from bridges1, use Bridges2 docs for info):
-
-RSM with 128 G ram - analagous to SMP
-
-AI-GPU  (V100's) - for GPU
- - RSM-GPU (the P100 cards) might be good for us, 16 cores per GPU
- 
+we will typically use these types:
+RM-shared (regular memory cpus, 128 per node, request up to 128)
+GPU-shared (node with 8 gpus, 5 cpus per gpu, request up to 4)
+RM (request full 128-cpu nodes)
+GPU (request full 8-gpu nodes)
 
 #### File spaces
 
