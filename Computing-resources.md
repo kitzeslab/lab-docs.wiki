@@ -346,11 +346,17 @@ make a slurm script, probably in your home directory. it might look like this:
 #SBATCH --output=log.out
 
 source ~/.bashrc #so that we can use workon
-module load anaconda3/2019.10
-workon opensoundscape-QPriMHYU-py3.7
+module load anaconda3/2019.10 #2020.11 seems to be working fine as well
+module load ffmpeg/4.3.1 #necessary for loading mp3 files in opso
+module load cuda #if you use gpu with pytorch you'll need cuda
+
+workon opensoundscape-QPriMHYU-py3.7 #activate your virtualenv
 
 #do stuff
 python script.py
+
+#print some useful job stats
+python /jet/home/sammlapp/scripts/jobstats.py
 ```
 
 don't run `module purge`. If you do, you'll need to get sbatch command back with `module load slurm`
