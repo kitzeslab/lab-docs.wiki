@@ -62,6 +62,7 @@ Additional account setup you might want to do:
 * Set up Gmail forwarding & sending to/from your Pitt account
 * Set up an alias for your Pitt email
 * Get GitHub education benefits to create private repositories
+* Join the Bio-EE and Bio-All mailing lists
 
 ## Software for you to install
 Here is a list of software you may or may not need to install and how to install it. Some of these are optional, i.e., they aren't required for working in the lab.
