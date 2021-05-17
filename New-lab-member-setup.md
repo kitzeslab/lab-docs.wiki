@@ -5,37 +5,38 @@
 * Shared lab projects/project list
 * Keeping track of your project hours
 * Pitt's hours system
+* [Suggested reading](#readings-and-tutorials)
 * Weekly reading (and get you something to read)
-* If any facilities issues happen (e.g., a window breaks, or you are locked out with nobody else in the lab), contact Dave Malicki. His office is across from the main office.
+* Help:
+  * Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Eric Polinko.
+  * Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
 
 
-## Readings & tutorials
+## Resources for the lab to get you
 
-**Everyone**
-* Read this introduction to autonomous sound recorders: [link](https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/eap.1954)
-* Read this article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
-
-**Folks using computing resources:**
-* Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
-* Learn about using Python for data science using [Justin's manual](http://datasci.kitzes.com/lessons/python/) 
-* Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
-* If you're using the CRC, familiarize yourself with `slurm`
-
-**Folks who will be out in the field:**
-Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological Sciences Field Safety Manual](https://www.ple.pitt.edu/sites/default/files/Documents/pitt_biological_sciences_field_safety_manual.pdf).
-
-**Suggested resources to learn more about birds/ecology**:
-* Song of the Dodo
-* The Sixth Extinction
-
-## Supplies we might need to get you
+Physical resources:
 * A programmable Pitt ID (with 5-digit number on the back)
+  * --> Access Clapp 103 (by sending card 2P number and 5-digit code to Dave Malicki)
 * Office supplies
 * Hardware: computer, external hard drive, monitors
 * Software: Backblaze subscription
-* Purchase any needed books
+* Purchase any needed books or tutorials
 
-## Accounts to set up
+Computing resources:
+* Robin and Phoebe (create by using Pitt UN/PW to log in on the physical machine
+* Sponsored Pitt account, if needed (request through the help desk and write “Please assign to Dietrich IT").
+* Lab VPN (by emailing Eric Polinko)
+* CRC ([Justin request here](https://crc.pitt.edu/add-a-user))
+* Kitzes Lab accounts/groups on:
+  * Slack
+  * Google Drive 
+  * Zotero
+  * Box (data folder, not the backup folder)
+  * LastPass passwords
+  * Kitzes Lab and JAKLAB GitHub organizations + OpenSoundscape
+
+## Accounts for you to set up
+
 Accounts you should create on your own:
 * Google account for your preferred email address. If you want to add a Google account to a pre-existing non-Gmail address:
     * Go to Google.com > Sign in > Create account
@@ -46,27 +47,12 @@ Accounts you should create on your own:
 * LastPass account (use Pitt's offer to get free premium access)
 
 Additional account setup you might want to do:
-* Set up computing resources using our manual (on this Wiki)
+* Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
 * Set up Gmail forwarding & sending to/from your Pitt account
 * Set up an alias for your Pitt email
 * Get GitHub education benefits to create private repositories
 
-Things we will have to give you access to:
-* Slack and relevant channels
-* Robin and Phoebe (create by using Pitt UN/PW to log in on the physical machine
-* Sponsored Pitt account, if needed (request through the help desk and write “Please assign to Dietrich IT").
-* Lab VPN (by emailing Eric Polinko)
-* CRC ([Justin request here](https://crc.pitt.edu/add-a-user))
-* Clapp 103 (by sending card 2P number and 5-digit code to Dave Malicki)
-* Kitzes Lab accounts/groups on:
-  * Google Drive 
-  * Zotero
-  * Box (data folder, not the backup folder)
-  * LastPass passwords
-  * Kitzes Lab and JAKLAB GitHub organizations
-* OpenSoundscape on Git
-
-## Software to install
+## Software for you to install
 Here is a list of software you may or may not need to install and how to install it. Some of these are optional, i.e., they aren't required for working in the lab.
 
 * [Zotero + browser connector](https://www.zotero.org/download/)
@@ -95,6 +81,27 @@ If you want to do programming on your own computer, here are some suggested opti
 * (Mac) Python & module manager: [Anaconda/conda](https://conda.io/docs/user-guide/install/macos.html)
 * (Mac) Manage packages outside Python ecosystem: [HomeBrew](https://brew.sh/)
 * iTerm2
+
+
+## Readings and tutorials
+
+**Everyone:**
+* Read this introduction to autonomous sound recorders: [link](https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/eap.1954)
+* Read this article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
+* Getting Things Done by David Allen
+
+**Folks using computing resources:**
+* Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
+* Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
+* Learn about using Python for data science using [Justin's manual](http://datasci.kitzes.com/lessons/python/) 
+* Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
+
+**Folks who will be out in the field:**
+Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological Sciences Field Safety Manual](https://www.ple.pitt.edu/sites/default/files/Documents/pitt_biological_sciences_field_safety_manual.pdf).
+
+**Suggested resources to learn more about ecology:**
+* Song of the Dodo
+* The Sixth Extinction
 
 
 ## Leaving
