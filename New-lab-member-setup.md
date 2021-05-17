@@ -1,5 +1,13 @@
 # Onboarding
 
+Table of contents:
+* [Things to discuss](#things-to-discuss)
+* [Resources for the lab to get you](#resources-for-the-lab-to-get-you)
+* [Accounts for you to set up](#accounts-for-you-to-set-up)
+* [Software for you to install](#software-for-you-to-install)
+* [Readings and tutorials](#readings-and-tutorials)
+* [Leaving](#leaving)
+
 ## Things to discuss
 * Overall lab information:
   * Mission/goals
