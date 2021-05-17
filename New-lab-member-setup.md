@@ -45,6 +45,7 @@ If you haven't made these already, please do!
 
 **Everyone**
 * Read this introduction to autonomous sound recorders: [link](https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/eap.1954)
+* Read this article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
 
 **Folks using computing resources:**
 After you've done the above, try the following to set up your computing resources, and to learn about or brush up on helpful computing tools.
@@ -63,7 +64,7 @@ Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological
 * Set up Gmail forwarding & sending to/from your Pitt account
 * Set up an alias for your Pitt email
 * If you're using the CRC, familiarize yourself with `slurm`
-* If any facilties issues happen (e.g., a window breaks, or you are locked out with nobody else in the lab), contact Dave Malicki. His office is across from the main office.
+* If any facilities issues happen (e.g., a window breaks, or you are locked out with nobody else in the lab), contact Dave Malicki. His office is across from the main office.
 * Get GitHub education benefits to create private repositories
 
 ## Things Justin or Tessa may have to set up or explain
@@ -73,7 +74,7 @@ You might not need all of these things, but here's a list of some things we migh
 Acquire or purchase
 * Office supplies
 * A programmable Pitt ID (with 5-digit number on the back)
-* Hardware: computer, external hard drive
+* Hardware: computer, external hard drive, monitors
 * Software: Backblaze subscription
 
 Teach you about:
@@ -92,13 +93,15 @@ Make you an account for:
 Give you or your account access to:
 * The VPN (by emailing Eric Polinko)
 * Clapp 103 (by sending card 2P number and 5-digit code to Dave Malicki)
-* Kitzes Lab Google Drive 
-* Kitzes Lab Zotero
-* Box data folder (not the backup folder)
+* Kitzes Lab accounts/groups on:
+  * Google Drive 
+  * Zotero
+  * Box (data folder, not the backup folder)
+  * LastPass passwords
+  * Kitzes Lab and JAKLAB GitHub organizations
 * OpenSoundscape on Git
-* Kitzes Lab passwords
-* Kitzes Lab and JAKLAB GitHub organizations
 
 ## Leaving
 
 * Merge all forked GitHub repositories
+* Save hours tracking sheets in Google Drive
