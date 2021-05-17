@@ -6,6 +6,27 @@
 * Keeping track of your project hours
 * Pitt's hours system
 * Weekly reading (and get you something to read)
+* If any facilities issues happen (e.g., a window breaks, or you are locked out with nobody else in the lab), contact Dave Malicki. His office is across from the main office.
+
+
+## Readings & tutorials
+
+**Everyone**
+* Read this introduction to autonomous sound recorders: [link](https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/eap.1954)
+* Read this article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
+
+**Folks using computing resources:**
+* Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
+* Learn about using Python for data science using [Justin's manual](http://datasci.kitzes.com/lessons/python/) 
+* Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
+* If you're using the CRC, familiarize yourself with `slurm`
+
+**Folks who will be out in the field:**
+Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological Sciences Field Safety Manual](https://www.ple.pitt.edu/sites/default/files/Documents/pitt_biological_sciences_field_safety_manual.pdf).
+
+**Suggested resources to learn more about birds/ecology**:
+* Song of the Dodo
+* The Sixth Extinction
 
 ## Supplies we might need to get you
 * A programmable Pitt ID (with 5-digit number on the back)
@@ -28,8 +49,6 @@ Additional account setup you might want to do:
 * Set up computing resources using our manual (on this Wiki)
 * Set up Gmail forwarding & sending to/from your Pitt account
 * Set up an alias for your Pitt email
-* If you're using the CRC, familiarize yourself with `slurm`
-* If any facilities issues happen (e.g., a window breaks, or you are locked out with nobody else in the lab), contact Dave Malicki. His office is across from the main office.
 * Get GitHub education benefits to create private repositories
 
 Things we will have to give you access to:
@@ -77,23 +96,6 @@ If you want to do programming on your own computer, here are some suggested opti
 * (Mac) Manage packages outside Python ecosystem: [HomeBrew](https://brew.sh/)
 * iTerm2
 
-## Readings & tutorials
-
-**Everyone**
-* Read this introduction to autonomous sound recorders: [link](https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/eap.1954)
-* Read this article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
-
-**Folks using computing resources:**
-* Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
-* Learn about using Python for data science using [Justin's manual](http://datasci.kitzes.com/lessons/python/) 
-* Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
-
-**Folks who will be out in the field:**
-Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological Sciences Field Safety Manual](https://www.ple.pitt.edu/sites/default/files/Documents/pitt_biological_sciences_field_safety_manual.pdf).
-
-**Suggested resources to learn more about birds/ecology**:
-* Song of the Dodo
-* The Sixth Extinction
 
 ## Leaving
 
