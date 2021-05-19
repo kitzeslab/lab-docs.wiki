@@ -39,13 +39,14 @@ Computing resources:
 * Pittsburgh Supercomputing Center (see computing resources setup)
 * Lab VPN (by emailing Eric Polinko)
 * CRC ([Justin request here](https://crc.pitt.edu/add-a-user))
-* Kitzes Lab accounts/groups on:
+* Kitzes Lab accounts/groups/subscriptions on:
   * Slack
   * Google Drive 
   * Zotero
   * Box (data folder, not the backup folder)
   * LastPass passwords
   * Kitzes Lab and JAKLAB GitHub organizations + OpenSoundscape
+  * Raven Pro
 
 ## Accounts for you to set up
 
@@ -88,6 +89,10 @@ Here is a list of software you may or may not need to install and how to install
     * Open the downloaded `.pkg` and follow the installation process
     * Once the installation is complete, open one of the apps and sign in to your Pitt account.
 * Chrome and LastPass browser extension (optional)
+* Raven
+  - [Download program](https://ravensoundsoftware.com/raven-downloads/) (Pro or Lite)
+  - Pro: get our lab's license code
+  - Lite: request a lite license [here](http://ravensoundsoftware.com/raven-pricing/#raven-lite-license)
 
 If you want to do programming on your own computer, here are some suggested optional downloads for Mac. You'll also be able to SSH into our lab computer to program from it.
 
