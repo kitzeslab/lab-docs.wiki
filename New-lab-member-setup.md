@@ -13,7 +13,7 @@ Table of contents:
   * Mission/goals
   * Grants/projects/outputs
 * Lab meetings and other check-ins
-* Shared lab projects/project list
+* [Shared lab projects](https://docs.google.com/spreadsheets/d/1SYlYVj1xq0Pni6KHH_zMFf9iEkBRIMWDP_T9FcQZeGs/edit#gid=1876149147)/[project list](https://docs.google.com/document/d/1Ullye_8w8QlFZpWvFF_Q8Q50rA_NPqsXD8iI9yuEmzo/edit)
 * Keeping track of your project hours
 * Pitt's hours system
 * [Suggested reading](#readings-and-tutorials)
