@@ -19,7 +19,7 @@ Table of contents:
 * [Suggested reading](#readings-and-tutorials)
 * Weekly reading (and get you something to read)
 * Help:
-  * Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Eric Polinko.
+  * Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Eric Polinko (email your question to CSSD Help Desk <helpdesk `at` pitt `dot` edu> and ask for it to be assigned to Eric; or email him directly if urgent)
   * Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
 
 
