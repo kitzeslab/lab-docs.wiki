@@ -397,21 +397,27 @@ import ray
 import os
 from glob import glob
 
+# define a function that you want to run in parallel using ray
+# add the @ray.remote "decorator" immediately before the function like this 
 @ray.remote
 def analyze(f):
   return f
 
+# initialize ray - it should figure out how many cores are available on its own
 ray.init()
 
-# list of inputs 
+# list of inputs for the parallelized function
 inputs = glob("./*.wav")
 
-# spin off a bunch of ray tasks and keep their nametags
+# spin off a bunch of ray tasks and keep their nametags in a list
+# later, we'll use the nametags to retrieve the results of each task
+# the .remote() call returns the nametag immediately, and queues up the task for its "workers" ie cpus
 ray_nametags = [analyze.remote(f) for f in inputs]
 
-# get the results back from the ray tasks as they finnish
-for idx,r in enumerate(ray_nametags):
-  result = ray.get(r)
+# get the results back from the ray tasks as they finish
+# the ray.get(id) function will return a value once the task with that id completes
+for idx,nametag in enumerate(ray_nametags):
+  result = ray.get(nametag)
   print(idx)
 ```
 
