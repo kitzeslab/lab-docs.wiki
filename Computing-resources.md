@@ -326,7 +326,7 @@ Two places to typically store files
 Home space: 
 $HOME - for small stuff like scripts
 
-$PROJECTS - storage (10Tb)
+$PROJECT - storage (10Tb)
 
 Node-local ($LOCAL): disk that can be used from within a node on a job (temporary! cleared when job ends)
 
