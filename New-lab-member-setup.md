@@ -104,7 +104,7 @@ If you want to do programming on your own computer, here are some suggested opti
 ## Readings and tutorials
 
 **Everyone:**
-* Read this article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
+* Read Tessa's article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
 * Read this introduction to autonomous sound recorders: [link](https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/eap.1954)
 * Getting Things Done by David Allen
 
@@ -112,6 +112,7 @@ If you want to do programming on your own computer, here are some suggested opti
 * Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
 * Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
 * Learn about using Python for data science using [Justin's manual](http://datasci.kitzes.com/lessons/python/) 
+* More general Python tutorial at [Udemy](https://www.udemy.com/course/complete-python-bootcamp/)
 * Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
 * Find a tutorial/course, e.g. at http://codecademy.com
 * Read the OpenSoundscape documentation at http://opensoundscape.com
@@ -132,6 +133,9 @@ Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological
 * Photos and information about North American bird species: [All About Birds](https://allaboutbirds.org)
 * Birds of the World (get account info from lab)
 * LarkWire (get account info from lab)
+
+**Other introductions to methods:**
+* [Occupancy modeling](https://www.nps.gov/olym/learn/nature/upload/OccupancyModelFactSheet.pdf)
 
 ## Leaving
 
