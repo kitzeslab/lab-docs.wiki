@@ -204,6 +204,10 @@ You can mount a hard drive on the VPN (i.e., `rook`) such that you can access it
 * Navigate to Finder > Go > Connect to Server 
 * Use `ifconfig` on the desired device to find the IP address
 
+## Interactive session
+
+Start an interactive bash session with one core, for 2 hours (more info [here](https://crc.pitt.edu/resources/htc-cluster/interactive-jobs)): `srun -n1 -t02:00:00 --pty bash`
+
 <!-- ## Configuring Ethernet
 
 Note: these instructions are now outdated. I'm keeping them here for posterity.
