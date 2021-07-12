@@ -334,6 +334,14 @@ $PROJECT - storage (10Tb)
 
 Node-local ($LOCAL): disk that can be used from within a node on a job (temporary! cleared when job ends)
 
+#### Sharing files
+
+Put shared data in `/ocean/projects/bio200037p/shared/`
+
+Currently bridges2 only allows people in the same group to read each others' files in this shared folder.
+
+To add read permissions to a file in the shared folder, `chmod +r [file]` (can't add write permissions)
+
 #### Transfers
 Can use globus to transfer files (follow website instructions to add endpoint, or ask Sam to do it)
 
