@@ -465,6 +465,8 @@ to deactivate the environment:
 ### OPSO poetry installation
 navigate to home directory, since that's where we want to keep opso. Use poetry to build dependencies in a new environment.
 
+Note: you must load the right Python version using `module load <anaconda_name>` before you create the poetry environment (see more info below)
+
 
 ``` 
 cd ~ #go to home
@@ -477,9 +479,14 @@ cd opensoundscape #enter directory
 
 module load anaconda3/2020.11 #to get python >= 3.7
 
-poetry build # set up poetry environment
-
 poetry install #create an environment with all dependencies and opensoundscape
 
 workon <tab to get env name> #activate environment
 ```
+
+Make sure to use the command above to load the correct Python version before using Poetry install.
+* Once you create a poetry environment, its python version is fixed
+* If you need to change python version:
+* delete the environment, e.g. `poetry env remove opensoundscape-pSZCvE5P-py3.8`
+* activate an environment with the correct python version, e.g. `module load anaconda3/2020.11`
+* run `poetry install`
