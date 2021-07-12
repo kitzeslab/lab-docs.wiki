@@ -382,7 +382,7 @@ python train.py
 python ~/scripts/jobstats.py
 ```
 
-## Parallellize with Ray
+## Parallelize with Ray
 
 First, you'll need an environment with ray
 ```
