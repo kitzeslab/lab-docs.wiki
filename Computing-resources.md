@@ -7,9 +7,7 @@ Table of contents:
 * [Configure an SSH keypair](#configure-an-SSH-keypair)
 * [Cluster usage notes](#cluster-usage-notes)
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
-* [Use Bridges 2 HPC](#using-bridges2)
-* [Parallelize with Ray](#parallelize-with-ray)
-* [Install OpenSoundscape](#install-opensoundscape)
+* [Use Bridges 2 HPC](#using-bridges2), including using Ray
 
 ## SSH into `robin`: 
 Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
@@ -382,7 +380,7 @@ python train.py
 python ~/scripts/jobstats.py
 ```
 
-## Parallelize with Ray
+### Parallelize with Ray
 
 First, you'll need an environment with ray
 ```
@@ -430,7 +428,7 @@ for idx,nametag in enumerate(ray_nametags):
 ```
 
 
-## Install OpenSoundscape
+### Install OpenSoundscape on Bridges2
 
 Abbreviated instructions; see opensoundscape.org for full instructions
 
@@ -477,7 +475,7 @@ cd opensoundscape #enter directory
 
 #if necessary, check out a branch, eg 'git checkout develop'
 
-module load anaconda3/2020.07 #to get python >= 3.7
+module load anaconda3/2020.11 #to get python >= 3.7
 
 poetry build # set up poetry environment
 
