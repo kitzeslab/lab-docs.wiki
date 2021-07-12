@@ -8,6 +8,8 @@ Table of contents:
 * [Cluster usage notes](#cluster-usage-notes)
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
 * [Use Bridges 2 HPC](#using-bridges2)
+* [Parallelize with Ray](#parallelize-with-ray)
+* [Install OpenSoundscape](#install-opensoundscape)
 
 ## SSH into `robin`: 
 Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
@@ -224,9 +226,9 @@ Some tips on filling out this form:
 
 ### Help
 
-[docs](https://www.psc.edu/resources/bridges-2/user-guide/)
+[Bridges2 User Guide/Docs: https://www.psc.edu/resources/bridges-2/user-guide/](https://www.psc.edu/resources/bridges-2/user-guide-2/)
 
-help@psc.edu 
+Submit a help ticket: help@psc.edu 
 
 ### Logging in
 
@@ -236,7 +238,7 @@ Set up a password for the PSC at https://apr.psc.edu/
 
 Login to `bridges2.psc.edu` via ssh directly (default port 22) instead of through XSEDE.
 
-#### general system info:
+### General system info
 
 `sinfo`
 
@@ -246,7 +248,7 @@ check a node: `scontrol show node r007`
 
 Check our allocations: `projects`
 
-### Getting started
+### Finding/loading software
 
 find available software
 `module spider`
@@ -256,66 +258,9 @@ find available software
 load python using Anaconda:
 `module load anaconda3/2020.07`
 
-#### set up virtualenvwrapper and poetry
+### Resources to use
 
-load additional packages
-
-`pip3 install --user virtualenvwrapper`
-
-`pip3 install --user poetry`
-
-now run `which virtualenvwrapper_lazy.sh` to check that it is in `~/.local/bin/`
-
-then open your ~/.bashrc and add these lines:
-
-```
-export PATH=$PATH:~/.local/bin #or wherever virtualenvwrapper_lazy.sh is
-
-source virtualenvwrapper_lazy.sh 
-
-export WORKON_HOME=~/.cache/pypoetry/virtualenvs
-```
-
-just this time: run `source ~/.bashrc` since it isn't sourced yet
-
-use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) as normal. For instance, create an environment:
-
-`mkvirtualenv testenv`
-
-to deactivate the environment:
-
-`deactivate` 
-
-
-## install opso
-
-navigate to home directory, since that's where we want to keep opso. Use poetry to build dependencies in a new environment.
-
-
-``` 
-cd ~ #go to home
-
-git clone https://github.com/kitzeslab/opensoundscape.git #get opso
-
-cd opensoundscape #enter directory
-
-#if necessary, check out a branch, eg 'git checkout develop'
-
-module load anaconda3/2020.07 #to get python >= 3.7
-
-poetry build # set up poetry environment
-
-poetry install #create an environment with all dependencies and opensoundscape
-
-workon <tab to get env name> #activate environment
-```
-
-#### Interactive jobs:
-Easily start an interactive job with 1 cpu: `interact`
-
-Use `interact --help` for more options
-
-#### Nodes: 
+#### Nodes
 
 we will typically use these types:
 RM-shared (regular memory cpus, 128 per node, request up to 128)
@@ -342,12 +287,29 @@ Currently bridges2 only allows people in the same group to read each others' fil
 
 To add read permissions to a file in the shared folder, `chmod +r [file]` (can't add write permissions)
 
-#### Transfers
+### Transfers
+
 Can use globus to transfer files (follow website instructions to add endpoint, or ask Sam to do it)
 
-# Running a job
+Put shared data in the shared locations described above
 
-make a slurm script, probably in your home directory. it might look like this:
+### Running scripts on Bridges2
+
+Don't run jobs on login nodes (the first thing you get to when you log in). Use either an interactive job, slurm, or OnDemand to run code.
+
+#### On Demand
+
+Access on ondemand.bridges2.psc.edu; can be used to start JupyterHub / R Studio servers
+
+#### Interactive jobs on bridges2
+
+Easily start an interactive job with 1 cpu: `interact`
+
+Use `interact --help` for more options
+
+#### Running a job on bridges2
+
+Make a slurm script, probably in your home directory. it might look like this:
 
 ```
 #!/usr/bin/env bash
@@ -375,7 +337,7 @@ python /jet/home/sammlapp/scripts/jobstats.py
 
 don't run `module purge`. If you do, you'll need to get sbatch command back with `module load slurm`
 
-submit a slurm job
+Submit the slurm job
 
 `sbatch script.slurm`
 
@@ -387,8 +349,42 @@ cancel job (get job number from squeue)
 
 `scancel [job#]`
 
-### Parallelizing with Ray
-first, you'll need an environment with ray
+### Using GPUs
+
+https://www.psc.edu/resources/bridges-2/user-guide-2/
+
+Use `gpu-shared` partition to request part of a node. 
+* Max number of GPUs you can request on GPU-shared is 4 (each node has 8 GPUs)
+* Each gpu has 5 CPUs; request the correct number
+
+Add ‘module load cuda’ to your slurm script
+
+Example slurm script: 
+
+```
+#!/usr/bin/env bash
+#SBATCH --job-name=train_feat
+#SBATCH --output=train.out
+#SBATCH --time=1:00:00
+#SBATCH --nodes=1
+#SBATCH --partition=GPU-shared
+#SBATCH --ntasks-per-node=5 #Number of CPUs to use; 5xGPUs
+#SBATCH --gpus=1 #8 per node, max=4 on GPU-shared
+
+source ~/.bashrc
+module load anaconda3/2020.07
+module load ffmpeg/4.3.1
+#module load cuda
+workon opensoundscape-pSZCvE5P-py3.8
+
+python train.py
+
+python ~/scripts/jobstats.py
+```
+
+## Parallellize with Ray
+
+First, you'll need an environment with ray
 ```
 module load anaconda3/2020.07
 mkvirtualenv ray
@@ -433,6 +429,59 @@ for idx,nametag in enumerate(ray_nametags):
   print(idx)
 ```
 
-#### On Demand
 
-A replacement for JupyterHub / R Studio - they are setting this up currently (Jan 2021)
+## Install OpenSoundscape
+
+Abbreviated instructions; see opensoundscape.org for full instructions
+
+### Set up virtualenvwrapper and poetry
+
+load additional packages
+
+`pip3 install --user virtualenvwrapper`
+
+`pip3 install --user poetry`
+
+now run `which virtualenvwrapper_lazy.sh` to check that it is in `~/.local/bin/`
+
+then open your ~/.bashrc and add these lines:
+
+```
+export PATH=$PATH:~/.local/bin #or wherever virtualenvwrapper_lazy.sh is
+
+source virtualenvwrapper_lazy.sh 
+
+export WORKON_HOME=~/.cache/pypoetry/virtualenvs
+```
+
+just this time: run `source ~/.bashrc` since it isn't sourced yet
+
+use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) as normal. For instance, create an environment:
+
+`mkvirtualenv testenv`
+
+to deactivate the environment:
+
+`deactivate` 
+
+### OPSO poetry installation
+navigate to home directory, since that's where we want to keep opso. Use poetry to build dependencies in a new environment.
+
+
+``` 
+cd ~ #go to home
+
+git clone https://github.com/kitzeslab/opensoundscape.git #get opso
+
+cd opensoundscape #enter directory
+
+#if necessary, check out a branch, eg 'git checkout develop'
+
+module load anaconda3/2020.07 #to get python >= 3.7
+
+poetry build # set up poetry environment
+
+poetry install #create an environment with all dependencies and opensoundscape
+
+workon <tab to get env name> #activate environment
+```
