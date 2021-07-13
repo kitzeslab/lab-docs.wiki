@@ -201,8 +201,16 @@ Another way to check the status of your job is to inspect the output, e.g. `cat 
 You can mount a hard drive on the VPN (i.e., `rook`) such that you can access it as if it is a hard drive connected to your personal computer.
 
 * Log into Pulse Secure
-* Navigate to Finder > Go > Connect to Server 
-* Use `ifconfig` on the desired device to find the IP address
+* Navigate to Finder > Go > Connect to Server (or cmd+K)
+* Use `ifconfig` on the desired device to find the IP address or server name
+* Enter smb://server.name or smb://ip_adress... into the prompt to connect
+* If necessary, enter your username and password for the remote disk/system
+
+To allow remote access to a folder from a Mac, such as a folder on Robin, follow [these instructions](https://support.apple.com/guide/mac-help/set-up-file-sharing-on-mac-mh17131/mac). Note that the path to a shared folder via smb is based on its "shared name" rather than the folder's path on the remote host. For example, `smb://robin.bio.pitt.edu/myfolder` rather than `smb://robin.bio.pitt.edu/Volumes/lacie/projects1/me/myfolder`
+
+
+
+
 
 ## Interactive session
 
