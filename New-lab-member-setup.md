@@ -75,9 +75,8 @@ Here is a list of software you may or may not need to install and how to install
 * Slack
 * Pulse Secure (optional - only needed if using VPN)
   - Pitt students & staff:
-    * Log in to my.pitt.edu
-    * Click on "Software Download Service" in the right menu
-    * Search for Pulse Secure
+    * Go to https://software.pitt.edu/ OR log in to my.pitt.edu and find "Software Download Service"
+    * Search for Pulse VPN Desktop Client
   - Temporary employees:
     * Grab from [this link](http://technology.pitt.edu/software/pulse-client-installers)
 * Microsoft Office (optional)
