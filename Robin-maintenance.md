@@ -205,8 +205,10 @@ The structure of our external hard drives should be maintained as follows:
     - other non-acoustic data folders
     - outside code
 * `seagate1`: time machine backup of computer except for external HDs
-* `seagate2`: windows NTFS-formatted hard drive for work with windows-using collaborators
-* `seagate3`, `seagate4`, etc: other acoustic data
+* `seagate3`: temporary storage of data for active project use
+* `grack-###`: permanent dataset storage
+
+See the document "Dataset Management Protocol" in Google Drive for detailed instructions on dataset and hard drive management. 
 
 
 *Note: backups of external hard drives are stored elsewhere. For more information, see the Backups section.*
