@@ -46,7 +46,7 @@ Computing resources:
   * Box (data folder, not the backup folder)
   * LastPass passwords
   * Kitzes Lab and JAKLAB GitHub organizations + OpenSoundscape
-  * Raven Pro
+  * Raven Lite & Pro (pinned on #internal on Slack)
 
 ## Accounts for you to set up
 
@@ -89,9 +89,8 @@ Here is a list of software you may or may not need to install and how to install
     * Once the installation is complete, open one of the apps and sign in to your Pitt account.
 * Chrome and LastPass browser extension (optional)
 * Raven
-  - [Download program](https://ravensoundsoftware.com/raven-downloads/) (Pro or Lite)
-  - Pro: get our lab's license code
-  - Lite: request a lite license [here](http://ravensoundsoftware.com/raven-pricing/#raven-lite-license)
+  - Download program (see #internal on Slack for links)
+  - Activate subscription with lab subscription code and email (see #internal on Slack)
 
 If you want to do programming on your own computer, here are some suggested optional downloads for Mac. You'll also be able to SSH into our lab computer to program from it.
 
