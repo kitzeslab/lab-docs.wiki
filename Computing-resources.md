@@ -8,6 +8,7 @@ Table of contents:
 * [Cluster usage notes](#cluster-usage-notes)
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
 * [Use Bridges 2 HPC](#using-bridges2), including using Ray
+* [Using Snowy](#using-snowy)
 
 ## SSH into `robin`: 
 Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
@@ -498,3 +499,55 @@ Make sure to use the command above to load the correct Python version before usi
 * delete the environment, e.g. `poetry env remove opensoundscape-pSZCvE5P-py3.8`
 * activate an environment with the correct python version, e.g. `module load anaconda3/2020.11`
 * run `poetry install`
+
+# Using Snowy
+Snowy is a local GPU machine that we use as a server and workhorse for GPU and CPU heavy tasks. 
+
+You can access Snowy via SSH. Ask Sam if you need snowy's IP address or login credentials. 
+
+## File Structures
+We use the ~/projects folder as a home directory for projects. Create a subfolder with your username, and then further subfolders for each project. For instance, ~/projects/sml161/SONG50_i_now_speak_raven
+
+## Setting up a python environment
+Python environments are managed with conda. Always install pip in a new environment. Name environments starting with your Pitt username or initials, ie sml161_py37env. 
+
+```
+conda deactivate
+conda create -n username_environmentName python=3.7 pip
+
+#if desired, install opensoundscape:
+pip install opensoundscape==0.5.0
+
+#if desired, install jupyter-lab
+conda install jupyter-lab
+```
+Note that you need to install pip in the new environment, otherwise, "pip install"-ed packages will be installed in the base environment! 
+
+### Run jupyter-lab and access from another machine's desktop
+* SSH into snowy
+* If jupyter-lab is not installed, install it `conda install -c conda-forge jupyterlab`
+* Start jupyter lab by running on port 8080 or any open port. Take note of the URL that is printed
+```
+jupyter-lab --no-browser --port=8080
+```
+
+* In a new browser window, use SSH to connect a local port (for instance, 8080) to the port Jupyter is running on (from the command above, by default also 8080). Use snowy's username and IP address, and provide the password if prompted. 
+```
+ssh -L 8080:localhost:8080 username@remote_ip_address
+```
+
+* Now, open a web browser (Chrome) and visit the URL where Jupyter is running (it's printed in the terminal when you start Jupyter), e.g. http://localhost:8080/?token=....
+
+When you are finished, use Ctrl+C to cancel the jupyter lab process from the command line. 
+
+To make a conda environment available in JupyterLab, use
+
+`ipython kernel install --user --name=environment_name`
+
+replacing `environment_name` with the name of your conda environment. 
+
+### remove a python environment
+
+```
+conda env remove -n env_name
+```
