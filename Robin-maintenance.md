@@ -258,6 +258,20 @@ Now MongoDB should start automatically on login. Its data are stored in `/data/d
 Occasionally too many logins will be active and Mac will not allow more logins. (The maximum is 10 logins.) This happens, for instance, when SSH sessions are disconnected without logging out--so one user can be "logged in" multiple times.
 
 To kill these inactive logins via the terminal:
+
+## To kill desktop user login sessions:
+View which users have active logins on the desktop:
+
+`ps -Ajc | grep loginwindow  `
+
+Select a user to kill, replace [USERNAME] with that user (e.g. `admin`), to delete that specific session
+
+ (or kill ALL desktop sessions deleting the `| grep admin` part of the command)
+
+`ps -Ajc | grep loginwindow | grep [USERNAME] | awk '{print $2}' | sudo xargs kill -9 `
+
+
+## To kill remote ssh sessions
 * Use `tty` to see what session you're currently using. (You don't want to kill your own session.)
 * Investigate what users are idle using the `w` command.
     - If the TTY is "console" then the user physically accessed the computer.
