@@ -518,6 +518,9 @@ conda create -n username_environmentName python=3.7 pip
 #if desired, install opensoundscape:
 pip install opensoundscape==0.5.0
 
+#to use Snowy's GPUs you need to install PyTorch in a very specific way (as of Nov 2021)
+conda install pytorch torchvision cudatoolkit=11.1 -c pytorch -c conda-forge
+
 #if desired, install jupyter-lab
 conda install jupyter-lab
 ```
