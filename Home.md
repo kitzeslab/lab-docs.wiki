@@ -19,4 +19,9 @@ This repository contains helpful documentation and scripts for maintaining the c
 * [Box data upload](https://github.com/rhine3/lab-docs/wiki/Box-data-upload)
 * [Backup protocol](https://github.com/rhine3/lab-admin/wiki/Backups)
 * [Moth filename conversion](https://github.com/rhine3/lab-admin/blob/master/scripts/moth-name-convert.py)
+
+#### OpenSoundscape
+* [Documentation: master branch](http://opensoundscape.org/en/latest/)
+* [Documentation: develop branch](http://opensoundscape.org/en/develop/)
+* [documentation notes](https://github.com/kitzeslab/lab-docs/wiki/OpenSoundscape-Documentation)
 * [OpenSoundscape release protocol](https://github.com/kitzeslab/lab-docs/wiki/OpenSoundscape-Release-Protocol)
