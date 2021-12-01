@@ -526,6 +526,8 @@ conda install jupyter-lab
 ```
 Note that you need to install pip in the new environment, otherwise, "pip install"-ed packages will be installed in the base environment! 
 
+Note 2: if your environment is using the wrong ffmpeg (you might get no backend errors, for instance), it may be that in the above command, conda installed a local ffmpeg but you want to use the system one. It worked for me to simply delete the one in the conda environment, though this is very hacky (`rm -r /home/kitzeslab/miniconda3/envs/opso060/bin/ffmpeg`).
+
 ### Run jupyter-lab and access from another machine's desktop
 * SSH into snowy
 * If jupyter-lab is not installed, install it `conda install -c conda-forge jupyterlab`
