@@ -7,6 +7,11 @@ Steps for every release
 
 - [ ] Remake auto-generated API documentation (follow steps taken by readthedocs: opensoundscape.org -> build page) 
 
+### Check the documentation:
+- [ ] Visit opensoundscape.org and check that the develop version of docs looks good, both for Tutorials and API. 
+- [ ] Go to the build page, view the raw error log, and search for 'exception' (the docs can build/pass even when errors occur)
+- [ ] If you see "No module named x" errors, add the missing packages to `autodoc_mock_imports` list in `/docs/conf.py`
+
 ### Update version numbers:
 
 - [ ] In develop, update all references to tag/version number (e.g. 0.4.3) throughout the entire repository and push changes to GitHub. (In Atom: Cmd+Shift+F searches all files in the project.) Note that you can’t necessarily do a find/replace all; some references in poetry.lock may refer to version numbers of other packages
