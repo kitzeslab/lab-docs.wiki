@@ -3,23 +3,23 @@
 Steps for every release
 
 ### Rerun notebooks:
-[] In develop, run the notebooks and fix any errors (may need to pull from docs branch)
+- [ ] In develop, run the notebooks and fix any errors (may need to pull from docs branch)
 
-[] Remake auto-generated API documentation (follow steps taken by readthedocs: opensoundscape.org -> build page) 
+- [ ] Remake auto-generated API documentation (follow steps taken by readthedocs: opensoundscape.org -> build page) 
 
 ### Update version numbers:
 
-[] In develop, update all references to tag/version number (e.g. 0.4.3) throughout the entire repository and push changes to GitHub. (In Atom: Cmd+Shift+F searches all files in the project.) Note that you can’t necessarily do a find/replace all; some references in poetry.lock may refer to version numbers of other packages
+- [ ] In develop, update all references to tag/version number (e.g. 0.4.3) throughout the entire repository and push changes to GitHub. (In Atom: Cmd+Shift+F searches all files in the project.) Note that you can’t necessarily do a find/replace all; some references in poetry.lock may refer to version numbers of other packages
 
 Make sure the environment builds in develop using the steps below. If errors are found at any point in the steps below before the final dist/* files are created, fix them in develop then restart steps from here.
 
 ### Make sure that the environment builds for all supported Python version (currently Python 3.7 and Python 3.8)
 
-[] Remove any previous dists in the dist/* directory
+- [ ] Remove any previous dists in the dist/* directory
 
-[] Run poetry build which will create two files in the dist/ directory, which should be named with the correct tag/version number
+- [ ] Run poetry build which will create two files in the dist/ directory, which should be named with the correct tag/version number
 
-[] Perform the below steps for each supported python version (currently Python 3.7 and Python 3.8):
+- [ ] Perform the below steps for each supported python version (currently Python 3.7 and Python 3.8):
 
 - Create a new Python 3.7 (or other version) environment and install pip there (e.g. conda create -n opso_0.4.4_test_env pip python=3.7)
 
@@ -37,15 +37,15 @@ Make sure the environment builds in develop using the steps below. If errors are
 
 ### Justin Part 1: merge changes in develop into master
 
-[] Create a pull request from develop into master
+- [ ] Create a pull request from develop into master
 
-[] Wait for docs and CI to pass on the pull request
+- [ ] Wait for docs and CI to pass on the pull request
 
-[] Request review by Justin (master is protected so that PRs cannot be merged without approval)
+- [ ] Request review by Justin (master is protected so that PRs cannot be merged without approval)
 
-[] Justin: approve pull request and merge from develop into master
+- [ ] Justin: approve pull request and merge from develop into master
 
-[] Wait for the docs and CI to pass on master
+- [ ] Wait for the docs and CI to pass on master
 
 ### Create the final dist/* files:
 On machine, switch to master and pull in changes
@@ -56,11 +56,11 @@ If all goes well, the final version of the dist/* files will be generated and ca
 
 ### Justin Part 2: Tag & publish changes (follow the “First time PyPI steps” below if you haven’t done this before):
 
-[] Justin: once you are sure that the package is ready to be released, make GitHub release
+- [ ] Justin: once you are sure that the package is ready to be released, make GitHub release
 
-[] Make sure that only the two files for this version are in the dist/ directory
+- [ ] Make sure that only the two files for this version are in the dist/ directory
 
-[] Use twine to publish on PyPI twine upload --repository opensoundscape dist/*
+- [ ] Use twine to publish on PyPI twine upload --repository opensoundscape dist/*
 
 ### Clean-up
 Merge master  into develop so the development branch is not listed as being “one commit behind master.” As long as nobody has committed to master directly, the two branches should be identical, except for the fact that master just underwent the merge commit with develop.
