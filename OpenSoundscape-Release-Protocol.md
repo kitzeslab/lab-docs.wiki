@@ -19,7 +19,7 @@ Make sure the environment builds in develop using the steps below. If errors are
 
 - [ ] Run poetry build which will create two files in the dist/ directory, which should be named with the correct tag/version number
 
-- [ ] Perform the below steps for each supported python version (currently Python 3.7 and Python 3.8):
+- [ ] (optional: these steps are performed by the CI) Perform the below steps for each supported python version (currently Python 3.7 and Python 3.8):
 
 - Create a new Python 3.7 (or other version) environment and install pip there (e.g. conda create -n opso_0.4.4_test_env pip python=3.7)
 
