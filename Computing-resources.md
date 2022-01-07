@@ -229,13 +229,16 @@ Some tips on filling out this form:
 * If your computer does not have a built-in Ethernet port, you need an Ethernet adapter. Plug in your adapter and find its MAC address.
         * On an Apple computer, find the MAC address by opening the "Network Utility" program > clicking on "Info" > selecting the adapter in the drop-down menu. The "Hardware Address" listed here is the MAC address of your Ethernet port. -->
 
-## Using Bridges2
+## Using Bridges-2
 
 ### Help
 
-[Bridges2 User Guide/Docs: https://www.psc.edu/resources/bridges-2/user-guide/](https://www.psc.edu/resources/bridges-2/user-guide-2/)
+[Bridges-2 User Guide/Docs: https://www.psc.edu/resources/bridges-2/user-guide/](https://www.psc.edu/resources/bridges-2/user-guide-2/)
 
 Submit a help ticket: help@psc.edu 
+
+To use Bridges-2 you will need to create an XSEDE account at https://portal.xsede.org/.
+Then ask justin to add your account to the group.
 
 ### Logging in
 
