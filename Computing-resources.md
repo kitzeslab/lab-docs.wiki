@@ -7,7 +7,7 @@ Table of contents:
 * [Configure an SSH keypair](#configure-an-SSH-keypair)
 * [Cluster usage notes](#cluster-usage-notes)
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
-* [Use Bridges 2 HPC](#using-bridges2), including using Ray
+* [Use Bridges 2 HPC](#using-bridges-2), including using Ray
 * [Using Snowy](#using-snowy)
 
 ## SSH into `robin`: 
