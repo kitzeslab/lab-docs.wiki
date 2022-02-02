@@ -41,6 +41,10 @@ export PATH="/anaconda3/bin:$PATH"
         (base) $ conda install jupyterhub
         (base) $ conda install -c r r-irkernel
 
+I also had to separately install `importlib_resources` because for some reason, conda did not recognize it as a dependency.
+
+        (base) $ conda install importlib_resources
+
 * Create config file for Jupyter, `/etc/jupyterhub/jupyterhub_config.py`:
 
         $ jupyterhub --generate-config 
