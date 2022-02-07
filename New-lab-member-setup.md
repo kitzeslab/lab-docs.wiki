@@ -61,7 +61,6 @@ Accounts you should create on your own:
 
 Additional account setup you might want to do:
 * Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
-* Set up Gmail forwarding & sending to/from your Pitt account
 * Set up an alias for your Pitt email
 * Get GitHub education benefits to create private repositories
 * Join the Bio-EE and Bio-All mailing lists
