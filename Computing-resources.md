@@ -561,3 +561,9 @@ replacing `environment_name` with the name of your conda environment.
 ```
 conda env remove -n env_name
 ```
+
+### Troubleshooting
+GPU/cuda errors such as this one are often resolved by rebooting the machine (ask other users before rebooting):
+```
+Failed to initialize NVML: Driver/library version mismatch
+```
