@@ -1,13 +1,23 @@
+for now, this is just a compilation of reminders, code snippets, and bug fixes. It might become more of a guideline document eventually. 
 
-## Editing Modules
+## Editing Modules and Dependencies
+
+### Adding a dependency or modify dependencies
+- modify the `pyproject.toml` file or use the `poetry add ...` command 
+- run `poetry update` then `poetry install` (this will automatically update the `poetry.lock` file, which you should not modify directly
+- resolve any issues reported by poetry
+- run pytest to check for anything broken
+
+### Changing supported Python versions
+- modify the `pyproject.toml` file
+- change all references to supported Python versions in documentation
 
 ### If you add a module or change the name of a module
 - edit `/opensoundscape/__init__.py` to reflect all top-level modules
 - additionally, edit the `__init__.py` file in any submodule whose modules have changed
 
-## Preparing and building OpenSoundScape documentation
-for now, this is just a couple reminders of bug fixes. might become more of a guideline document eventually. 
 
+## Preparing and building OpenSoundScape Documentation
 
 
 ### Building the docs locally
