@@ -2,6 +2,10 @@
 
 Steps for every release
 
+### Update authors/citation
+- [ ] Update the author list and copywrite (docs/conf.py)
+- [ ] update suggested citation (README.md)
+
 ### Rerun notebooks:
 - [ ] In develop, run the notebooks and fix any errors (may need to pull from docs branch)
 
