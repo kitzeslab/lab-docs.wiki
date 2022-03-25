@@ -44,32 +44,34 @@ Make sure the environment builds in develop using the steps below. If errors are
 
 - Delete test env if desired (e.g. conda env remove --name opso_0.4.4_test_env)
 
-### Justin Part 1: merge changes in develop into master
+### Release Part 1: merge changes in develop into master
 
 - [ ] Create a pull request from develop into master
 
 - [ ] Wait for docs and CI to pass on the pull request
 
-- [ ] Request review by Justin (master is protected so that PRs cannot be merged without approval)
+- [ ] Request review by another team member (master is protected so that PRs cannot be merged without approval)
 
-- [ ] Justin: approve pull request and merge from develop into master
+- [ ] 2nd team member: review and, if ready, approve pull request
+
+- [ ] merge from develop into master
 
 - [ ] Wait for the docs and CI to pass on master
 
 ### Create the final dist/* files:
-On machine, switch to master and pull in changes
+On local machine, checkout master and pull in changes
 
 Repeat the steps under “Make sure that the environment builds” section, but under master instead of develop.
 
 If all goes well, the final version of the dist/* files will be generated and can be published with the following instructions.
 
-### Justin Part 2: Tag & publish changes (follow the “First time PyPI steps” below if you haven’t done this before):
+### Release Part 2: Tag & publish changes (follow the “First time PyPI steps” below if you haven’t done this before):
 
-- [ ] Justin: once you are sure that the package is ready to be released, make GitHub release
+- [ ] once you are sure that the package is ready to be released, make GitHub release (don't need to include binaries)
 
 - [ ] Make sure that only the two files for this version are in the dist/ directory
 
-- [ ] Use twine to publish on PyPI twine upload --repository opensoundscape dist/*
+- [ ] Use twine to publish on PyPI `twine upload --repository opensoundscape dist/*`
 
 ### Clean-up
 Merge master  into develop so the development branch is not listed as being “one commit behind master.” As long as nobody has committed to master directly, the two branches should be identical, except for the fact that master just underwent the merge commit with develop.
@@ -78,7 +80,7 @@ Merge master  into develop so the development branch is not listed as being “o
 
 Each person only has to do this once
 
-Install twine e.g., conda install twine; if you prefer not to have this in your global environment you can probably separately install it in the virtual environment created for testing.
+Install twine e.g., `conda install twine`; if you prefer not to have this in your global environment you can probably separately install it in the virtual environment created for testing.
 
 Log into kitzeslab account on PyPI and get token - name it after yourself; make the scope just “Project: opensoundscape”
 (Each person only has to do this once) Update your ~/.pypirc with the following info:
