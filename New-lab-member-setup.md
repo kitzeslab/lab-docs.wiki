@@ -15,13 +15,13 @@ Table of contents:
 * Lab meetings and other check-ins
 * [Shared lab projects](https://docs.google.com/spreadsheets/d/1SYlYVj1xq0Pni6KHH_zMFf9iEkBRIMWDP_T9FcQZeGs/edit#gid=1876149147)/[project list](https://docs.google.com/document/d/1Ullye_8w8QlFZpWvFF_Q8Q50rA_NPqsXD8iI9yuEmzo/edit)
 * Keeping track of your project hours
-* [Datasets and drives](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit#gid=1520972385)
 * Pitt's hours system
 * [Suggested reading](#readings-and-tutorials)
 * Weekly reading (and get you something to read)
 * Help:
   * Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Eric Polinko (email your question to CSSD Help Desk <helpdesk `at` pitt `dot` edu> and ask for it to be assigned to Eric; or email him directly if urgent)
   * Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
+* [Datasets and drives](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit#gid=1520972385)
 
 
 ## Resources for the lab to get you
