@@ -44,7 +44,7 @@ Computing resources:
   * Slack
   * Google Drive 
   * Zotero
-  * Box (data folder, not the backup folder)
+  * OneDrive and/or Box (data folder, not the backup folder)
   * LastPass passwords
   * Kitzes Lab and JAKLAB GitHub organizations + OpenSoundscape
   * Raven Lite & Pro (pinned on #internal on Slack)
