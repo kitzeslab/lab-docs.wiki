@@ -64,7 +64,7 @@ Additional account setup you might want to do:
 * Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
 * Set up an alias for your Pitt email
 * Get GitHub education benefits to create private repositories
-* Join the Bio-EE and Bio-All mailing lists
+* Join the [Bio-EE](https://list.pitt.edu/mailman/listinfo/bio-ee) and [Bio-All](https://list.pitt.edu/mailman/listinfo/bio-all) mailing lists
 
 ## Software for you to install
 Here is a list of software you may or may not need to install and how to install it. Some of these are optional, i.e., they aren't required for working in the lab.
