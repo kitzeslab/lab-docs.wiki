@@ -156,7 +156,9 @@ No conda packages should be installed on the `base` environment. Create conda en
         base                  *  /anaconda3
 
 
-If you need to `pip install` packages, *you must `conda install pip` within the environment first*. You should also only `pip install` any packages after all desired conda packages have been installed (per the [best practices checklist](https://www.anaconda.com/using-pip-in-a-conda-environment/). To install pip within the environment first:
+If you need to `pip install` packages, you may have to `conda install pip` within the environment first *if you are using an older version of conda*. You should also only `pip install` any packages after all desired conda packages have been installed (per the [best practices checklist](https://www.anaconda.com/using-pip-in-a-conda-environment/). 
+
+To check whether you need to install pip within the environment first:
         
         (myenvironmentname) $ which pip
         /anaconda3/bin/pip  # DO NOT USE THIS PIP!!! :-(
