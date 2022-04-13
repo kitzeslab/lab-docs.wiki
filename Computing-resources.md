@@ -100,9 +100,10 @@ If you have followed both the alias and SSH keypair steps above, you can login w
 
 
 ## Cluster usage notes
+We have allocations on the h2p (Hail To Pitt) and Bridges-2 computing clusters. Both use the SLURM workload management systems, but there are some differences in how they are used. User guides for [h2p](https://crc.pitt.edu/resources/h2p-user-guide) and [Bridges-2](https://www.psc.edu/resources/bridges-2/user-guide-2-2/).
 
 ### Setup
-Set yourself up a storage directory on the cluster. Make a personal storage directory with your Pitt username within `/bgfs/jkitzes`:
+On h2p, set yourself up a storage directory on the cluster. Make a personal storage directory with your Pitt username within `/bgfs/jkitzes`:
 
         mkdir /bgfs/jkitzes/abc123
 
