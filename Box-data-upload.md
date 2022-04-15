@@ -37,7 +37,7 @@ The file upload will show progress. When its complete, you should be able to see
    - Host: `ftp.box.com`
    - Username: `yourusername@pitt.edu`
    - Password: `your-external-password`
-   - Port: We use `21`. See [Box's page about FTP](https://community.box.com/t5/Upload-and-Download-Files-and/Using-Box-with-FTP-or-FTPS/ta-p/26050) for more information.
+   - Port: Use `990` for FTPS. See [Box's page about FTP](https://community.box.com/t5/Upload-and-Download-Files-and/Using-Box-with-FTP-or-FTPS/ta-p/26050) for more information.
 * Click the "QuickConnect" button and wait for the connection to establish
 
 ### Use FileZilla & troubleshoot
