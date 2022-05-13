@@ -101,8 +101,9 @@ If you want to do programming on your own computer, here are some suggested opti
 ## Readings and tutorials
 
 **Everyone:**
-* Read Tessa's article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
-* Read this introduction to autonomous sound recorders: [link](https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/eap.1954)
+* Tessa's article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
+* Darras introduction to autonomous sound recorders: [link](https://esajournals.onlinelibrary.wiley.com/doi/epdf/10.1002/eap.1954)
+* Stowell paper on convolutional bioacoustics and deep learning: [link](https://arxiv.org/pdf/2112.06725.pdf)
 * Getting Things Done by David Allen
 
 **Folks using computing resources:**
