@@ -8,7 +8,8 @@ Table of contents:
 * [Cluster usage notes](#cluster-usage-notes)
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
 * [Use Bridges 2 HPC](#using-bridges-2), including using Ray
-* [Using Snowy](#using-snowy)
+* [Use Snowy](#use-snowy)
+* [Transfer data using Globus](#transfer-data-using-globus)
 
 ## SSH into `robin`: 
 Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
@@ -300,7 +301,7 @@ To add read permissions to a file in the shared folder, `chmod +r [file]` (can't
 
 ### Transfers
 
-Can use globus to transfer files (follow website instructions to add endpoint, or ask Sam to do it)
+Can use globus to transfer files (see information below)
 
 Put shared data in the shared locations described above
 
@@ -504,7 +505,7 @@ Make sure to use the command above to load the correct Python version before usi
 * activate an environment with the correct python version, e.g. `module load anaconda3/2020.11`
 * run `poetry install`
 
-# Using Snowy
+# Use Snowy
 Snowy is a local GPU machine that we use as a server and workhorse for GPU and CPU heavy tasks. 
 
 You can access Snowy via SSH. Ask Sam if you need snowy's IP address or login credentials. 
@@ -568,3 +569,37 @@ GPU/cuda errors such as this one are often resolved by rebooting the machine (as
 ```
 Failed to initialize NVML: Driver/library version mismatch
 ```
+
+## Transfer data using Globus
+
+Globus transfers data between two "endpoint" computers. Many servers, like Pitt's H2P cluster or Bridges, have a pre-created endpoint. For our personal computers or our lab servers, we have to set up our own endpoints.
+
+First time using Globus: set up the endpoint.
+* Log in to https://app.globus.org/activity with the correct Pitt account
+  * If you are setting up an endpoint on a personal computer, then log in to your own Pitt account
+  * If you are setting up an endpoint on a shared computer, then log in to the `jaklab` account
+* Install Globus Connect Personal if it's not installed already
+  * If you are setting up an endpoint on a shared computer, make sure to install this and set it up using a shared account. For example, the Robin endpoint is accessible through the Robin `admin` account... though maybe we should switch it to the Kitzes Lab account at some point :-)
+* Open Globus Connect Personal. You should see a dialog box with the option to click "Log In." 
+  * If not, this computer already has an endpoint associated it.
+  * If the endpoint is owned by another Pitt account, the `jaklab` account will not be able to access it. Check on accessibility of the endpoint by following the steps under "Prep the online transfer" below. If you can open the endpoint on the Globus web app, no further actions need to be taken in this step.
+  * Delete the old endpoint by going to "Preferences" > "General" > Click "Delete Globus Connect Personal configuration and exit"
+* After clicking "Log In" a webpage will open where you can set up the preferences for the endpoint, e.g. a description. Go through the process and exit. It helps to give the endpoint a descriptive name (e.g. indicate that it belongs to jaklab@pitt.edu)
+
+If transferring data from an external hard drive: prep the hard drive on your computer
+* Log in to the endpoint computer
+  * If the endpoint computer is Robin, log in to the `admin` account on Robin (this is how we access the Robin endpoint)
+* Attach the hard drive to your endpoint computer
+* Open the Globus Connect Personal app on the computer
+* Click the icon in the top menu bar > "Preferences" > "Access" and in the dialog box, make the hard drive that you want to transfer data from "Shareable"
+
+
+
+Open the two endpoints on the Globus web app
+* Open the Globus web app on your web browser (https://app.globus.org/activity)
+* Log into the Globus app using the `jaklab` Pitt account username and password
+* Go to File Manager on the webpage
+* On the left side
+  * If you can't access the connection, follow the instructions below under "First time using Globus" to set up the endpoint
+* Open the pitt#dtn connection 
+* Navigate to `/bgfs/jkitzes/jaklab/data`
