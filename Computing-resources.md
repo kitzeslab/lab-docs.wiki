@@ -572,7 +572,11 @@ Failed to initialize NVML: Driver/library version mismatch
 
 ## Transfer data using Globus
 
-Globus transfers data between two "endpoint" computers. Many servers, like Pitt's H2P cluster or Bridges, have a pre-created endpoint. For our personal computers or our lab servers, we have to set up our own endpoints.
+Globus transfers data between two "endpoint" computers. Many servers, like Pitt's H2P cluster or Bridges, have a pre-created endpoint. For our personal computers or our lab servers, we have to set up our own endpoints. We recommend using Robin instead of a personal computer for these transfers, but you can also set up an endpoint on your personal computer.
+
+First time using Globus: set up a web account
+* This step is only needed if you're creating an endpoint on a personal computer
+* Go to https://app.globus.org/, select the organization University of Pittsburgh, and log in using your regular Pitt credentials
 
 First time using Globus: set up the endpoint.
 * Log in to https://app.globus.org/activity with the correct Pitt account
@@ -586,20 +590,25 @@ First time using Globus: set up the endpoint.
   * Delete the old endpoint by going to "Preferences" > "General" > Click "Delete Globus Connect Personal configuration and exit"
 * After clicking "Log In" a webpage will open where you can set up the preferences for the endpoint, e.g. a description. Go through the process and exit. It helps to give the endpoint a descriptive name (e.g. indicate that it belongs to jaklab@pitt.edu)
 
-
 If transferring data from an external hard drive: prep the hard drive on your computer
 * Log in to the endpoint computer
   * If the endpoint computer is Robin, log in to the `kitzeslab` account on Robin (this is how we access the Robin endpoint)
 * Attach the hard drive to your endpoint computer
 * Open the Globus Connect Personal app on the computer
-* Click the icon in the top menu bar > "Preferences" > "Access" and in the dialog box, make the hard drive that you want to transfer data from "Shareable"
-
+* Click the icon in the top menu bar > "Preferences" > "Access"
+* If the hard drive does not appear in the dialog box, click the "+" button and navigate to it, pressing Open to add it to the dialog
+* Click the "Shareable" checkbox for the hard drive
 
 Open the two endpoints on the Globus web app
 * Open the Globus web app on your web browser (https://app.globus.org/activity)
-* Log into the Globus app using the `jaklab` Pitt account username and password
+* Log into the Globus app using the correct Pitt account
+  * If transferring from Robin, use the `jaklab` Pitt account username and password
+  * If transferring from your personal computer, use your personal Pitt account
 * Go to File Manager on the webpage
-* On the left side
-  * If you can't access the connection, follow the instructions below under "First time using Globus" to set up the endpoint
+* Open both of your connections in the two boxes labeled "Collection" as follows:
+  * Click in the box
+  * *Robin endpoint*: (via the jaklab Globus web account) the collection is named "Robin (kitzeslab user account)"
+  * *Personal computer endpoint*: (via your Pitt Globus web account) the should be whatever you named it
+  * If your collection doesn't snow up, follow the instructions above under "First time using Globus: set up the endpoint" 
 * Open the pitt#dtn connection 
 * Navigate to `/bgfs/jkitzes/jaklab/data`
