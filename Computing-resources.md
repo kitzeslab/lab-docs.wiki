@@ -579,20 +579,20 @@ First time using Globus: set up the endpoint.
   * If you are setting up an endpoint on a personal computer, then log in to your own Pitt account
   * If you are setting up an endpoint on a shared computer, then log in to the `jaklab` account
 * Install Globus Connect Personal if it's not installed already
-  * If you are setting up an endpoint on a shared computer, make sure to install this and set it up using a shared account. For example, the Robin endpoint is accessible through the Robin `admin` account... though maybe we should switch it to the Kitzes Lab account at some point :-)
+  * If you are setting up an endpoint on a shared computer, make sure to install this and set it up using a shared account. For example, the Robin endpoint is accessible through the Robin `kitzeslab` account
 * Open Globus Connect Personal. You should see a dialog box with the option to click "Log In." 
   * If not, this computer already has an endpoint associated it.
   * If the endpoint is owned by another Pitt account, the `jaklab` account will not be able to access it. Check on accessibility of the endpoint by following the steps under "Prep the online transfer" below. If you can open the endpoint on the Globus web app, no further actions need to be taken in this step.
   * Delete the old endpoint by going to "Preferences" > "General" > Click "Delete Globus Connect Personal configuration and exit"
 * After clicking "Log In" a webpage will open where you can set up the preferences for the endpoint, e.g. a description. Go through the process and exit. It helps to give the endpoint a descriptive name (e.g. indicate that it belongs to jaklab@pitt.edu)
 
+
 If transferring data from an external hard drive: prep the hard drive on your computer
 * Log in to the endpoint computer
-  * If the endpoint computer is Robin, log in to the `admin` account on Robin (this is how we access the Robin endpoint)
+  * If the endpoint computer is Robin, log in to the `kitzeslab` account on Robin (this is how we access the Robin endpoint)
 * Attach the hard drive to your endpoint computer
 * Open the Globus Connect Personal app on the computer
 * Click the icon in the top menu bar > "Preferences" > "Access" and in the dialog box, make the hard drive that you want to transfer data from "Shareable"
-
 
 
 Open the two endpoints on the Globus web app
