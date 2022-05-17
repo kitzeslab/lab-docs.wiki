@@ -586,9 +586,10 @@ First time using Globus: set up the endpoint.
 * If setting up the endpoint on a shared computer, complete the following steps while logged into the computer using a shared account that everyone can log into. For example, the Robin endpoint is accessible through the Robin `kitzeslab` account. So, you may have to complete the following steps by logging out of the administrator account and logging into the account that everyone can access, if those two accounts are different.
 * Open Globus Connect Personal. You should see a dialog box with the option to click "Log In." 
   * If not, this computer already has an endpoint associated it.
-  * If the endpoint is owned by another Pitt account, the `jaklab` account will not be able to access it. Check on accessibility of the endpoint by following the steps under "Prep the online transfer" below. If you can open the endpoint on the Globus web app, no further actions need to be taken in this step.
-  * Delete the old endpoint by going to "Preferences" > "General" > Click "Delete Globus Connect Personal configuration and exit"
-* After clicking "Log In" a webpage will open where you can set up the preferences for the endpoint, e.g. a description. Go through the process and exit. It helps to give the endpoint a descriptive name (e.g. indicate that it belongs to jaklab@pitt.edu)
+  * Each personal endpoint can only be owned by one Globus web account. If you're creating an account on a shared computer, make sure that the endpoint is owned by the `jaklab@pitt.edu` account. If the endpoint already exists, check that it is accessible by following the steps under "Prep the online transfer" below. 
+    * If you can open the endpoint on the Globus web app, no further actions need to be taken to set the endpoint up.
+    * If you can't open the endpoint on the Globus web app, delete the old endpoint by going to "Preferences" > "General" > Click "Delete Globus Connect Personal configuration and exit", then re-open Globus personal connect and the dialog with the Log In button should appear.
+* Click "Log In" on the dialog to open a webpage where you can set up the preferences for the endpoint, e.g. a description. Go through the process and exit. It helps to give the endpoint a descriptive name (e.g. indicate that it belongs to jaklab@pitt.edu)
 
 If transferring data from an external hard drive: prep the hard drive on your computer
 * Log in to the endpoint computer
