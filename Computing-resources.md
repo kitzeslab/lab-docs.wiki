@@ -580,10 +580,10 @@ First time using Globus: set up a web account
 
 First time using Globus: set up the endpoint.
 * Log in to https://app.globus.org/activity with the correct Pitt account
-  * If you are setting up an endpoint on a personal computer, then log in to your own Pitt account
-  * If you are setting up an endpoint on a shared computer, then log in to the `jaklab` account
-* Install Globus Connect Personal if it's not installed already
-  * If you are setting up an endpoint on a shared computer, make sure to install this and set it up using a shared account. For example, the Robin endpoint is accessible through the Robin `kitzeslab` account
+  * If you are setting up an endpoint on a **personal computer**, then log in to your own Pitt account
+  * If you are setting up an endpoint on a **shared computer**, then log in to the `jaklab@pitt.edu` account
+* Use an administrator account to install [Globus Connect Personal](https://www.globus.org/globus-connect-personal) if it's not installed already
+* If setting up the endpoint on a shared computer, complete the following steps while logged into the computer using a shared account that everyone can log into. For example, the Robin endpoint is accessible through the Robin `kitzeslab` account. So, you may have to complete the following steps by logging out of the administrator account and logging into the account that everyone can access, if those two accounts are different.
 * Open Globus Connect Personal. You should see a dialog box with the option to click "Log In." 
   * If not, this computer already has an endpoint associated it.
   * If the endpoint is owned by another Pitt account, the `jaklab` account will not be able to access it. Check on accessibility of the endpoint by following the steps under "Prep the online transfer" below. If you can open the endpoint on the Globus web app, no further actions need to be taken in this step.
