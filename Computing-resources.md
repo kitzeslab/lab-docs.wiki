@@ -605,10 +605,21 @@ Open the two endpoints on the Globus web app
   * If transferring from Robin, use the `jaklab` Pitt account username and password
   * If transferring from your personal computer, use your personal Pitt account
 * Go to File Manager on the webpage
-* Open both of your connections in the two boxes labeled "Collection" as follows:
-  * Click in the box
-  * *Robin endpoint*: (via the jaklab Globus web account) the collection is named "Robin (kitzeslab user account)"
-  * *Personal computer endpoint*: (via your Pitt Globus web account) the should be whatever you named it
+* Open both of your connections in the two boxes labeled "Collection" as follows
+  * Click in the box and either search or go to "Your collections"
+  * **Robin endpoint**: (via the jaklab Globus web account) the collection is under "Your collections" and should be named "Robin (kitzeslab user account)"
+  * **Personal computer endpoint**: (via your Pitt Globus web account) the collection is under "Your collections" and should be whatever you named it
+  * **Bridges2 endpoint** (via any account): search for the collection named "PSC Bridges2 with XSEDE authentication"
+  * **H2P.CRC endpoint** (via any account): search for the collection named "pitt#dtn"
   * If your collection doesn't snow up, follow the instructions above under "First time using Globus: set up the endpoint" 
-* Open the pitt#dtn connection 
-* Navigate to `/bgfs/jkitzes/jaklab/data`
+* For some collections (H2P.CRC and Bridges2) you will have to log in:
+  * pitt#dtn - log in with either your Pitt username and password or the jaklab username and password
+  * PSC Bridges 2 - log in with your **XSEDE** username and password (different from the username and password you use to SSH into Bridges2)
+* Navigate to the correct folder on each endpoint by typing in the path underneath the collection name
+  * Robin or any Mac computer: `/Volumes/EXTERNAL_HARD_DRIVE_NAME`
+  * Bridges2: `/ocean/projects/bio200037p/YOURUSERNAME/data` Create the "data" folder for your Bridges2 account if it doesn't exist by clicking the "New folder" button
+  * CRC: `/bgfs/jkitzes/jaklab/data` (if using the jaklab account to store data) or `/bgfs/jkitzes/YOURUSERNAME/data`. Create the "data" folder for your CRC account if it doesn't exist by clicking the "New folder" button
+* Click on the folder of data that you want to transfer and click "Start"
+* Check on progress by clicking on "Activity"
+* Every 24 hours you will need to refresh your credentials by going to "Activity", clicking on the task, then pressing
+* List this new location for the data in the "Location of in-use copies" column of the [Datasets and Drives document](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit?usp=drive_web&ouid=112703209855785583975)
