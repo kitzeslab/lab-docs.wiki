@@ -505,12 +505,12 @@ Make sure to use the command above to load the correct Python version before usi
 * activate an environment with the correct python version, e.g. `module load anaconda3/2020.11`
 * run `poetry install`
 
-## Monitor GPU usage on the cluster
-To monitor the GPU usage of your job on the cluster, you can use the same `nvidia-smi` command line utility as you would use on a local machine like Snowy. To monitor GPU usage of a currently-running job:
+## Monitor GPU/CPU usage on the cluster
+To monitor the GPU/CPU usage of a job on the cluster, you can use the same `nvidia-smi` and `htop` command line utilities as you would use on a local machine like Snowy. To monitor usage of a currently-running job:
 
 * Find the node on which the job is running. You can view the names, run time and nodes of your currently running jobs using `squeue -u YOURUSERNAME`.
 * When you first ssh into bridges, you are on a login node. From a login node you can ssh into the node your job is running on. e.g. if your job is running on node v001, from the login node: `ssh v001.ib.bridges2.psc.edu`.
-* Run `nvidia-smi` to look at GPU usage.
+* Run `htop` to look at CPU usage or `nvidia-smi` to look at GPU usage.
  
 # Use Snowy
 Snowy is a local GPU machine that we use as a server and workhorse for GPU and CPU heavy tasks. 
