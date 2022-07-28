@@ -111,9 +111,11 @@ If you want to do programming on your own computer, here are some suggested opti
 **Folks using computing resources:**
 * Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
 * Learn how to use the shell/terminal using [Justin's manual](http://datasci.kitzes.com/lessons/shell/)
-* Learn about using Python for data science using [Justin's manual](http://datasci.kitzes.com/lessons/python/) 
-* More general Python tutorial at [Udemy](https://www.udemy.com/course/complete-python-bootcamp/)
 * Learn how to use Git using [Justin's tutorial](http://datasci.kitzes.com/lessons/git/)
+Python learning options:
+* Learn about using Python for data science using [Justin's manual](http://datasci.kitzes.com/lessons/python/)
+* More general Python tutorial at [Udemy](https://www.udemy.com/course/complete-python-bootcamp/)
+* [DataCamp](https://www.datacamp.com/) - Intro to Python; Python for R users; Intro to deep learning in Python; etc. - there is a 3 month free membership for students, shell built into the system that you can type code into directly on the website
 * Find a tutorial/course, e.g. at http://codecademy.com
 * Read the OpenSoundscape documentation at http://opensoundscape.com
 
