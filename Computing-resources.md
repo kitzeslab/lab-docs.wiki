@@ -206,12 +206,15 @@ You can mount a hard drive on the VPN (i.e., `rook`) such that you can access it
 * Log into Pulse Secure
 * Navigate to Finder > Go > Connect to Server (or cmd+K)
 * Use `ifconfig` on the desired device to find the IP address or server name
-* Enter smb://server.name or smb://ip_adress... into the prompt to connect
+* Enter smb://server.name or smb://ip_address... into the prompt to connect
 * If necessary, enter your username and password for the remote disk/system
 
 To allow remote access to a folder from a Mac, such as a folder on Robin, follow [these instructions](https://support.apple.com/guide/mac-help/set-up-file-sharing-on-mac-mh17131/mac). Note that the path to a shared folder via smb is based on its "shared name" rather than the folder's path on the remote host. For example, `smb://robin.bio.pitt.edu/myfolder` rather than `smb://robin.bio.pitt.edu/Volumes/lacie/projects1/me/myfolder`
 
+In order to mount new storage `emu` please follow the above instructions but replace smb with nfs on step 4. That is
+* Enter `nfs://snowy_ip_address/media/emu` into the prompt to connect 
 
+It would get mounted on your machine as a drive and would be shown in Finder or can be accessed directly at `/Volumes/emu`.
 
 
 
