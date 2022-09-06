@@ -66,7 +66,7 @@ I also had to separately install `importlib_resources` because for some reason, 
 
 #### Set up as service
 
-* Create `/Library/LaunchDaemons/local.jupyterhub.plist` using [this file](https://github.com/kitzeslab/lab-docs/blob/master/config-files/jupyterhub-plist.md)
+* Create `/Library/LaunchDaemons/local.jupyterhub.plist` using [this file](https://github.com/kitzeslab/lab-docs/blob/master/config-files/local.jupyterhub.plist)
 * Change permissions on that file: `chmod 644 /Library/LaunchDaemons/local.jupyterhub.plist`
 * Load into launchd: `sudo launchctl load /Library/LaunchDaemons/local.jupyterhub.plist`
 * Start it: `sudo launchctl start local.jupyterhub`
