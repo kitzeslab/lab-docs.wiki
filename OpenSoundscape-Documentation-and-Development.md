@@ -21,6 +21,9 @@ for now, this is just a compilation of reminders, code snippets, and bug fixes. 
 
 
 ### Building the docs locally
+
+First, install pandocs (https://pandoc.org/installing.html)
+
 Follow the steps listed in the ReadTheDocs build page. This will include
 - making a fresh clone of opensoundscape git repo
 - creating a new environment (its ok to use conda instead of virtualenv to make the new environment)
@@ -52,6 +55,25 @@ python -m pip install --exists-action=w --no-cache-dir -r docs/requirements.txt
 cat docs/conf.py
 cd docs
 python -m sphinx -T -E -b html -d _build/doctrees -D language=en . _build/html
+```
+
+update: as of Sept. 20, 2022 the following sequence works on my M1 chip running osx 12:
+(I specified mistune<2.0.0 in docs/requirements.txt because 2.0.0 and above give  `AttributeError: module 'mistune' has no attribute 'BlockGrammar'`
+
+```
+  723  18:44  mkdir opso_docs
+  724  18:44  cd opso_docs
+  725  18:44  git clone --no-single-branch --depth 50 https://github.com/kitzeslab/opensoundscape.git .\n
+  726  18:44  git checkout --force origin/develop
+  727  18:44  git clean -d -f -f\n
+  729  18:45  conda create -n docs_develop python=3.9
+  730  18:45  conda activate docs_develop
+  733  18:46  python -m pip install --upgrade --no-cache-dir pip "setuptools<58.3.0"\n
+  734  18:48  python -m pip install --upgrade --no-cache-dir "pillow==5.4.1" "mock==1.0.1" "alabaster>=0.7,<0.8,!=0.7.5" "commonmark==0.9.1" "recommonmark==0.5.0" "sphinx<2" "sphinx-rtd-theme<0.5" "readthedocs-sphinx-ext<2.2" "jinja2<3.1.0"
+  742  18:51  python -m pip install --exists-action=w --no-cache-dir -r ~/opensoundscape/docs/requirements.txt
+  743  18:51  python -m sphinx -T -E -b html -d _build/doctrees -D language=en . _build/html
+  744  18:53  python -m sphinx -T -E -b html -d _build/doctrees -D language=en . _build/html
+
 ```
 
 ### Docs fail to import new dependency
