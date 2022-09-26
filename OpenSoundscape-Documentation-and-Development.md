@@ -1,5 +1,13 @@
 for now, this is just a compilation of reminders, code snippets, and bug fixes. It might become more of a guideline document eventually. 
 
+## Documentation "Hot Fixes" into Master branch without a release
+
+We can update documentation in the master branch without creating a new release if only .ipynb tutorial notebooks are changed. Any changes to python (.py) files must be merged to develop and part of a formal release. If you would like to update the tutorials on the master branch:
+- create a branch off of master (not off of develop)
+- perform the desired changes in the branch
+- create pull requests to merge the changes into __both__ the master branch and the develop branch
+- Resolve any conflicts and merge your branch into both master and develop
+
 ## Editing Modules and Dependencies
 
 ### Adding a dependency or modify dependencies
