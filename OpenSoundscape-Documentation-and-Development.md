@@ -23,7 +23,7 @@ We can update documentation in the master branch without creating a new release 
 ### If you add a module or change the name of a module
 - edit `/opensoundscape/__init__.py` to reflect all top-level modules
 - additionally, edit the `__init__.py` file in any submodule whose modules have changed
-
+- edit `/docs/api/modules.rst` to include the module in ReadTheDocs documentation
 
 ## Preparing and building OpenSoundScape Documentation
 
