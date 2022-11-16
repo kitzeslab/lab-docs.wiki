@@ -531,10 +531,10 @@ conda deactivate
 conda create -n username_environmentName python=3.7 pip
 
 #if desired, install opensoundscape:
-pip install opensoundscape==0.5.0
+pip install opensoundscape==0.7.1
 
-#to use Snowy's GPUs you need to install PyTorch in a very specific way (as of Nov 2021)
-conda install pytorch torchvision torchaudio cudatoolkit=11.1 -c pytorch-lts -c nvidia
+#to use Snowy's GPUs you need to install PyTorch in a very specific way (as of Nov 2022)
+conda install pytorch torchvision torchaudio pytorch-cuda=11.6 -c pytorch -c nvidia
 pip install numpy==1.22 
 
 # Note: if it says already installed but you still get incompatible CUDA error, try `pip uninstall pytorch torchvision` and `conda uninstall pytorch torchvision` then run the above command again. See this page for possible updates or the correct version for different hardware: https://pytorch.org/get-started/locally/ 
