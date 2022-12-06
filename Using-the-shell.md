@@ -20,6 +20,7 @@ Table of contents:
 * `mkdir /Users/tessa/Recordings/MSD-0001` - make the directory `MSD-0001` within preexisting directory `/Users/tessa/Recordings/`. 
 * `scp kitzeslab@<robin's URL>:/Volumes/seagate1/data/field-data/<date folder>/<card folder>/<filename>.WAV .` - copy a file into your current working directory (specified by `.`). 
 * `scp kitzeslab@<robin's URL>:/Volumes/seagate1/data/field-data/<date folder>/<card folder>/<filename>.WAV /Users/<username>/Recordings` - copy a file into the directory `/Users/<username>/Recordings`.
+* `cat myfiles.txt | zip myfiles.zip -@` - Zip a list of files (contained in myfiles.txt as absolute paths to the files with line breaks)
 
 # Helpful programs
 
