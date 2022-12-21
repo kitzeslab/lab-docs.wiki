@@ -16,3 +16,9 @@
 * [Backup protocol](https://github.com/rhine3/lab-admin/wiki/Backups)
 * [Moth filename conversion](https://github.com/rhine3/lab-docs/blob/master/scripts/moth-name-convert.py)
 * [Using staff benefit to take classes](https://github.com/kitzeslab/lab-docs/wiki/Taking-classes)
+
+#### OpenSoundscape
+* [Documentation: master branch](http://opensoundscape.org/en/latest/)
+* [Documentation: develop branch](http://opensoundscape.org/en/develop/)
+* [Documentation notes](https://github.com/kitzeslab/lab-docs/wiki/OpenSoundscape-Documentation)
+* [OpenSoundscape release protocol](https://github.com/kitzeslab/lab-docs/wiki/OpenSoundscape-Release-Protocol)
