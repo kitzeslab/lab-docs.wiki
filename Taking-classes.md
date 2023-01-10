@@ -1,3 +1,5 @@
+# Using Pitt's staff benefit to take classes
+
 To search for classes:
 * Open MyPitt and click on PeopleSoft/HighPoint CX 
 * Go to Class Information > Class Search
