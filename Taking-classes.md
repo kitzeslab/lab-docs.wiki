@@ -5,8 +5,14 @@ To search for classes:
 * Go to Class Information > Class Search
 * Do NOT click "add to cart."
 
+To enroll in the university as a guest student:
+* [Apply to CGS](https://www.cgs.pitt.edu/admissions-and-aid/non-degree-guest) 2-4 weeks prior to the first day of classes. You will need your personal information, education history, and transcripts
+
 To enroll in undergrad courses:
 * Enroll in the College of General Studies
+* Note that some undergrad classes still require permission codes ([e.g. computer science courses](https://courses.sci.pitt.edu/permission))
+  * Some may require instructor permission
+  * If you took the pre-requisites for a class at a different institution, there is an [enrollment assistance form](https://pitt.co1.qualtrics.com/jfe/form/SV_2f2b48OrXcZiq6G)
 
 To enroll in graduate classes:
 * Get permission from the instructor
