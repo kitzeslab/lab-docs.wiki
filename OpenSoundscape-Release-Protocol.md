@@ -28,11 +28,9 @@ Make sure the environment builds in develop using the steps below. If errors are
 
 - [ ] Run poetry build which will create two files in the dist/ directory, which should be named with the correct tag/version number
 
-- [ ] (optional: these steps are performed by the CI) Perform the below steps for each supported python version (currently Python 3.7 and Python 3.8):
-
-- Create a new Python 3.7 (or other version) environment and install pip there (e.g. conda create -n opso_0.4.4_test_env pip python=3.7)
-
-- Activate the new environment (make sure no other environments are activated and use which pip to check that your pip belongs to the new environment)
+#### optional: the following steps are performed by the CI. 
+You could perform them locally to test that tests pass on your local system
+> Create a new Python 3.7 (or other version) environment and install pip there (e.g. conda create -n opso_0.4.4_test_env pip python=3.7)Activate the new environment (make sure no other environments are activated and use which pip to check that your pip belongs to the new environment)
 
 - Pip install the wheel file there (e.g. pip install dist/opensoundscape-0.4.4-py3-none-any.whl)
 
@@ -43,6 +41,7 @@ Make sure the environment builds in develop using the steps below. If errors are
 - deactivate this test environment
 
 - Delete test env if desired (e.g. conda env remove --name opso_0.4.4_test_env)
+```
 
 ### Release Part 1: merge changes in develop into master
 
