@@ -30,18 +30,19 @@ Make sure the environment builds in develop using the steps below. If errors are
 
 #### optional: the following steps are performed by the CI. 
 You could perform them locally to test that tests pass on your local system
-> Create a new Python 3.7 (or other version) environment and install pip there (e.g. conda create -n opso_0.4.4_test_env pip python=3.7)Activate the new environment (make sure no other environments are activated and use which pip to check that your pip belongs to the new environment)
-
-- Pip install the wheel file there (e.g. pip install dist/opensoundscape-0.4.4-py3-none-any.whl)
-
-- Pip install pytest and run tests to make sure this opso works
-
-- run pytest
-
-- deactivate this test environment
-
-- Delete test env if desired (e.g. conda env remove --name opso_0.4.4_test_env)
-```
+> Create a new Python 3.7 (or other version) environment and install pip there (e.g. conda create -n opso_0.4.4_test_env pip python=3.7)
+>
+> Activate the new environment (make sure no other environments are activated and use which pip to check that your pip belongs to the new environment)
+>
+> Pip install the wheel file there (e.g. pip install dist/opensoundscape-0.4.4-py3-none-any.whl)
+>
+> Pip install pytest and run tests to make sure this opso works
+>
+> run pytest
+>
+> deactivate this test environment
+>
+> Delete test env if desired (e.g. conda env remove --name opso_0.4.4_test_env)
 
 ### Release Part 1: merge changes in develop into master
 
