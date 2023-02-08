@@ -2,6 +2,9 @@
 
 Steps for every release
 
+### Run poetry lock
+- [ ] Run `poetry lock` to update dependencies
+
 ### Update authors/citation
 - [ ] Update the author list and copywrite (docs/conf.py)
 - [ ] update suggested citation (README.md)
