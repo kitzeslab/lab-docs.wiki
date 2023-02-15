@@ -526,6 +526,12 @@ We use the ~/projects folder as a home directory for projects. Create a subfolde
 ## Setting up a python environment
 Python environments are managed with conda. Always install pip in a new environment. Name environments starting with your Pitt username or initials, ie sml161_py37env. 
 
+First, [install Miniconda](https://conda.io/projects/conda/en/stable/user-guide/install/linux.html) using the following steps. 
+* Find the latest installer for the needed Python version [here](https://docs.conda.io/en/latest/miniconda.html#linux-installers)
+* Use `wget` in the terminal and copy and paste the link to download the installer, e.g. `wget https://repo.anaconda.com/miniconda/Miniconda3-py310_23.1.0-1-Linux-x86_64.sh`
+* After the download is complete, use `bash` to start the installer and follow the instructions, e.g. `bash Miniconda3-py310_23.1.0-1-Linux-x86_64.sh`. Make sure to select the option to initialize Miniconda.
+* Log out and log back in again, or source your bashrc (`source ~/.bashrc`), to load the newly installed `conda` command
+
 ```
 conda deactivate
 conda create -n username_environmentName python=3.7 pip
