@@ -532,9 +532,17 @@ First, [install Miniconda](https://conda.io/projects/conda/en/stable/user-guide/
 * After the download is complete, use `bash` to start the installer and follow the instructions, e.g. `bash Miniconda3-py310_23.1.0-1-Linux-x86_64.sh`. Make sure to select the option to initialize Miniconda.
 * Log out and log back in again, or source your bashrc (`source ~/.bashrc`), to load the newly installed `conda` command
 
+Now create your own virtual environment.
+
 ```
+# To exit an environment if you're already in one
 conda deactivate
-conda create -n username_environmentName python=3.7 pip
+
+# To create your environment
+conda create -n username_environmentName python=3.8 pip 
+
+# Activate your environment to install packages
+conda activate username_environmentName 
 
 #if desired, install opensoundscape:
 pip install opensoundscape==0.7.1
