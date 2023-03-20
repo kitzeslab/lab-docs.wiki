@@ -37,10 +37,10 @@ Physical resources:
 * Purchase any needed books or tutorials
 
 Computing resources:
-* Robin, Phoebe, and Snowy (create by using Pitt UN/PW to log in on the physical machine)
 * Sponsored Pitt account, if needed (request through the help desk and write “Please assign to Dietrich IT").
-* Pittsburgh Supercomputing Center (see computing resources setup)
+* Robin, Phoebe, and Snowy (create by using Pitt UN/PW to log in on the physical machine)
 * Lab VPN (by emailing Eric Polinko)
+* Pittsburgh Supercomputing Center (see computing resources setup)
 * CRC ([Justin request here](https://crc.pitt.edu/add-a-user))
 * Kitzes Lab accounts/groups/subscriptions on:
   * Slack
