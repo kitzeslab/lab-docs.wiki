@@ -102,6 +102,8 @@ If you want to do programming on your own computer, here are some suggested opti
 
 
 ## Readings and tutorials
+**General lab info**:
+* [The Kitzes Lab Launchpad](https://docs.google.com/spreadsheets/d/1jiXCMHzZsG60YhxTN8a7-a_Wjbv3hm_mgyYUQD3ejXo/edit#gid=0)
 
 **Everyone:**
 * Tessa's article about our lab's work: [link](https://www.aba.org/wp-content/uploads/2020/04/Birding_20-2_11-Birdsong-ext.pdf)
