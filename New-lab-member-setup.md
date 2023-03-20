@@ -22,7 +22,8 @@ Table of contents:
 * Help:
   * Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Eric Polinko (email your question to CSSD Help Desk <helpdesk `at` pitt `dot` edu> and ask for it to be assigned to Eric; or email him directly if urgent)
   * Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
-* [Datasets and drives](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit#gid=1520972385)
+* [Datasets and drives](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit#gid=1520972385) - locations of our ARU and annotated datasets
+* [Log of analyses](https://docs.google.com/spreadsheets/d/1LdeV9WXHVt7MDR89ceWbYMVGODyI3E6mDsvIPo1GfWg/edit#gid=0) - log of all of our machine learning training, prediction, stats
 
 
 ## Resources for the lab to get you
