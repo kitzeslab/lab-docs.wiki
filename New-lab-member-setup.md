@@ -119,6 +119,9 @@ Python learning options:
 * Find a tutorial/course, e.g. at http://codecademy.com
 * Read the OpenSoundscape documentation at http://opensoundscape.com
 
+**Folks who will be using AudioMoths:**
+Tessa's AudioMoth guide - https://github.com/rhine3/audiomoth-guide/blob/master/guide.md
+
 **Folks who will be out in the field:**
 Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological Sciences Field Safety Manual](https://www.ple.pitt.edu/sites/default/files/Documents/pitt_biological_sciences_field_safety_manual.pdf).
 
