@@ -141,7 +141,7 @@ Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological
 * LarkWire (get account info from lab)
 
 **Other introductions to methods:**
-* [Occupancy modeling](https://www.nps.gov/olym/learn/nature/upload/OccupancyModelFactSheet.pdf)
+* Occupancy modeling - old link is broken, need a new one
 
 ## Leaving
 
