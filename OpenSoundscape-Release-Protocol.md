@@ -6,7 +6,7 @@ Steps for every release
 - [ ] Run `poetry lock` to update dependencies
 
 ### Update authors/citation
-- [ ] Update the author list and copywrite (docs/conf.py)
+- [ ] Update the author list and copywrite (docs/conf.py and pyproject.toml)
 - [ ] update suggested citation (README.md)
 
 ### Rerun notebooks:
