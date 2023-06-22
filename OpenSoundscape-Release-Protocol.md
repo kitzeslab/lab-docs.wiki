@@ -9,15 +9,6 @@ Steps for every release
 - [ ] Update the author list and copywrite (docs/conf.py and pyproject.toml)
 - [ ] update suggested citation (README.md)
 
-### Rerun notebooks:
-- [ ] In develop, run the notebooks and fix any errors (may need to pull from docs branch)
-
-- [ ] Remake auto-generated API documentation (follow steps taken by readthedocs: opensoundscape.org -> build page) 
-
-### Check the documentation:
-- [ ] Visit opensoundscape.org and check that the develop version of docs looks good, both for Tutorials and API. 
-- [ ] Go to the build page, view the raw error log, and search for 'exception' (the docs can build/pass even when errors occur)
-- [ ] If you see "No module named x" errors, add the missing packages to `autodoc_mock_imports` list in `/docs/conf.py`
 
 ### Update version numbers:
 
@@ -25,13 +16,22 @@ Steps for every release
 
 Make sure the environment builds in develop using the steps below. If errors are found at any point in the steps below before the final dist/* files are created, fix them in develop then restart steps from here.
 
-### Make sure that the environment builds for all supported Python version (currently Python 3.7 and Python 3.8)
+### Rerun notebooks:
+- [ ] Check out `develop` branch and run all tutorial notebooks. Fix any errors (may need to pull from docs branch) then push a commit with all of the notebooks. 
+
+### Check the documentation:
+- [ ] Visit `http://opensoundscape.org/en/develop/` and check that everything looks good, both for Tutorials and API. 
+- [ ] Go to the build page, view raw, and search for 'exception' (the docs can build/pass even when errors occur)
+- [ ] If you see "No module named x" errors, add the missing packages to `autodoc_mock_imports` list in `/docs/conf.py`, then repeat this process once the docs build
+- [ ] Optional: Build documentation locally (follow steps taken by readthedocs: opensoundscape.org -> build page) - this is useful for debugging issues on readthedocs
+
+### Run poetry build on develop to check that it works
 
 - [ ] Remove any previous dists in the dist/* directory
 
 - [ ] Run poetry build which will create two files in the dist/ directory, which should be named with the correct tag/version number
 
-#### optional: the following steps are performed by the CI. 
+#### optional: Run tests locally
 You could perform them locally to test that tests pass on your local system
 > Create a new Python 3.7 (or other version) environment and install pip there (e.g. conda create -n opso_0.4.4_test_env pip python=3.7)
 >
@@ -47,7 +47,7 @@ You could perform them locally to test that tests pass on your local system
 >
 > Delete test env if desired (e.g. conda env remove --name opso_0.4.4_test_env)
 
-### Release Part 1: merge changes in develop into master
+### Release Part 1: merge changes from develop into master
 
 - [ ] Create a pull request from develop into master
 
@@ -57,7 +57,7 @@ You could perform them locally to test that tests pass on your local system
 
 - [ ] 2nd team member: review and, if ready, approve pull request
 
-- [ ] merge from develop into master
+- [ ] 1st team member: merge from develop into master
 
 - [ ] Wait for the docs and CI to pass on master
 
