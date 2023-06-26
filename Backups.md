@@ -38,6 +38,17 @@ When new data comes in, we:
 * **Backblaze** backs up Robin and all external hard drives except for `seagate1`. 
     * Warning: if an external drive has been detached for over 30 days, Backblaze will stop backing it up and delete the remote copy of its backups!
 
+# Emu
+
+* `emu` is the new storage structure attached to our computing workhorse `snowy`. For reference on how to use `snowy` and access `emu` refer to [Computing resources](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources#mount-network-hard-drive-to-personal-computer)
+* There are two stages of backup performed for each dataset (field or annotated) as described below.
+    1. Local: Once the datasets are collated and finalized per the dataset management protocol, they need to be saved to the correspoding storage location on `emu`, path for which are as following.
+        - Field: `/media/emu/datasets/aru`
+        - Annotated: `/media/emu/datasets/labeled`
+
+    If the datasets are being moved over from external locations/drives, `/media/emu/copyto_emu.sh` script could be utilized to perform the data copy as it would provide log and statistics for the entire process with verification pre/post copy.
+    
+    2. Cloud: All finalized datasets should then be copied over to the lab AWS Glacier bucket. This can be achieved using `/media/emu/copyto_cloud.sh` script to be run on `snowy` through lab account. Details of script usage is provided in the docstring.
 
 <!--
 # Time machine-like
