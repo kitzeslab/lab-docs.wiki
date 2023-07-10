@@ -548,12 +548,12 @@ conda activate username_environmentName
 pip install opensoundscape==0.7.1
 
 #to use Snowy's GPUs you need to install PyTorch in a very specific way (last updated April 2023)
-# conda install pytorch torchvision torchaudio pytorch-cuda=11.6 -c pytorch -c nvidia 
+# conda install torch torchvision torchaudio pytorch-cuda=11.6 -c pytorch -c nvidia 
 
-pip install pytorch torchvision torchaudio #as of April 2023, this works on snowy and installs cuda 11.7
+pip install torch torchvision torchaudio #as of April 2023, this works on snowy and installs cuda 11.7
 pip install numpy==1.22 
 
-# Note: if it says already installed but you still get incompatible CUDA error, try `pip uninstall pytorch torchvision` and `conda uninstall pytorch torchvision` then run the above command again. See this page for possible updates or the correct version for different hardware: https://pytorch.org/get-started/locally/ 
+# Note: if it says already installed but you still get incompatible CUDA error, try `pip uninstall torch torchvision` and `conda uninstall torch torchvision` then run the above command again. See this page for possible updates or the correct version for different hardware: https://pytorch.org/get-started/locally/ 
 
 #if desired, install jupyter-lab
 conda install jupyter-lab
