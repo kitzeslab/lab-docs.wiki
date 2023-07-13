@@ -556,7 +556,7 @@ pip install numpy==1.22
 # Note: if it says already installed but you still get incompatible CUDA error, try `pip uninstall torch torchvision` and `conda uninstall torch torchvision` then run the above command again. See this page for possible updates or the correct version for different hardware: https://pytorch.org/get-started/locally/ 
 
 #if desired, install jupyter-lab
-conda install jupyter-lab
+conda install -c conda-forge jupyter-lab
 ```
 Note that you need to install pip in the new environment, otherwise, "pip install"-ed packages will be installed in the base environment! 
 
