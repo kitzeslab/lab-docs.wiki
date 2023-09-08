@@ -4,6 +4,9 @@
 * [Computing resources](https://github.com/rhine3/lab-admin/wiki/Computing-resources)
 * [Robin maintenance](https://github.com/rhine3/lab-docs/wiki/Robin-maintenance)
 
+#### Data and deployment management
+* [links to protocols and resources](https://github.com/kitzeslab/lab-docs/wiki/Deployment-and-Data-management)
+
 #### Reference
 * [Using the shell](https://github.com/rhine3/lab-docs/wiki/Using-the-shell)
 * [Using Git](https://github.com/rhine3/lab-admin/wiki/Using-Git)
