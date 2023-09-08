@@ -1,6 +1,4 @@
-All deployment and field data management steps, from setting up a deployment to aggregating, validating, and finalizing data and metadata, are included in: 
-
-[MASTER Protocol](https://docs.google.com/document/d/1l0UueU17L2v7BedFyrjpPvE-3ILUyw-0144HEDTvWGY/edit#)
+All deployment and field data management steps, from setting up a deployment to aggregating, validating, and finalizing data and metadata, are included in the [MASTER Protocol](https://docs.google.com/document/d/1l0UueU17L2v7BedFyrjpPvE-3ILUyw-0144HEDTvWGY/edit#)
 	
 Records of equipment, sites, point names, and deployments are located in: 
 [Master Data Entry](https://docs.google.com/spreadsheets/d/1aFVLxSpKm9uYyrbHoF0xWOGX_gKsK2nGkUEit_fHi00/edit#gid=743531180)	
