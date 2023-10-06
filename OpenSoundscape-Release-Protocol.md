@@ -23,6 +23,7 @@ Make sure the environment builds in develop using the steps below. If errors are
 - [ ] Visit `http://opensoundscape.org/en/develop/` and check that everything looks good, both for Tutorials and API. 
 - [ ] Go to the build page, view raw, and search for 'exception' (the docs can build/pass even when errors occur)
 - [ ] If you see "No module named x" errors, add the missing packages to `autodoc_mock_imports` list in `/docs/conf.py`, then repeat this process once the docs build
+- [ ] If you have changed the URL of any pages, add redirects to these pages where possible. Log into the kitzeslab ReadTheDocs and go to OpenSoundscape > Admin > Redirects and add Page Redirects. For example, if you changed the filename of a tutorial called "old_tutorial.ipynb" to "new_tutorial.ipynb", and the tutorial is located in "docs/tutorials", add a redirect from "/tutorials/old_tutorial.html" to "/tutorials/new_tutorial.html" (note use of .html, not .ipynb, extension)
 - [ ] Optional: Build documentation locally (follow steps taken by readthedocs: opensoundscape.org -> build page) - this is useful for debugging issues on readthedocs
 
 ### Run poetry build on develop to check that it works
