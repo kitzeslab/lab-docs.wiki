@@ -10,6 +10,7 @@ Table of contents:
 * [Use Bridges 2 HPC](#using-bridges-2), including using Ray
 * [Use Snowy](#use-snowy)
 * [Transfer data using Globus](#transfer-data-using-globus)
+* [Move default environment and package cache](#conda-env-location)
 
 ## SSH into `robin`: 
 Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
@@ -651,3 +652,21 @@ Open the two endpoints on the Globus web app
 * Check on progress by clicking on "Activity"
 * Every 24 hours you will need to refresh your credentials by going to "Activity", clicking on the task, then pressing
 * List this new location for the data in the "Location of in-use copies" column of the [Datasets and Drives document](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit?usp=drive_web&ouid=112703209855785583975)
+
+# Conda Env Location
+You might want to change where conda envs and pip cache is stored to save space on your home (`~`) directory. 
+
+Conda environment location: 
+
+Edit/create `~/.condarc` to contain the following:
+
+```
+envs_dirs:
+  - /Users/nolan/newpath
+```
+
+- might want to move existing environments, do you need to update their paths? 
+
+Change location of pip cache (where downloaded packages are stored so you don't have to re-download them):
+
+(to do: add instructions) 
