@@ -128,6 +128,28 @@ To submit jobs on the cluster, you need three things:
 2. The virtual environment to run the script in
 3. A slurm file that sets up the environment and runs the script
 
+Typical slurm script for CRC:
+
+```bash
+#!/usr/bin/env bash
+#SBATCH --job-name=train_bbcu_largeimage
+#SBATCH --output=train_bbcu_largeimage.out
+#SBATCH --error=train_bbcu_largeimage.err
+#SBATCH --time=0-05:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --cluster=gpu
+#SBATCH --partition=a100
+#SBATCH --cpus-per-task=12
+#SBATCH --gres=gpu:2
+
+echo "number of cpus:"
+echo $SLURM_JOB_CPUS_PER_NODE
+
+source activate opso_dev
+python train.py
+```
+
 #### 1. Your script to run
 
 This is the code you want to run. Make sure to test out the code locally. You should never run the script directly from the command line (e.g. don't call `python my_script.py`). When it comes time to use the script on the cluster, follow the next two steps to set it up using `slurm`. If your analysis is large, create a smaller version of it first and then submit it to the cluster using `slurm` as you will for your larger script. This will let you test that your slurm pipeline works, as well as that the results, timing, etc. are what you expected.
