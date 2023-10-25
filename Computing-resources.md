@@ -572,9 +572,10 @@ pip install opensoundscape==0.10.0
 
 # to use Snowy's GPUs you need to install PyTorch in a very specific way (last updated October 2023)
 # this often changes, and we need to update the strategy regularly 
+pip uninstall torch torchvision # remove previous versions
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu116
 
-# Note: if it says already installed but you still get incompatible CUDA error, try `pip uninstall torch torchvision` and `conda uninstall torch torchvision` then run the above command again. See this page for possible updates or the correct version for different hardware: https://pytorch.org/get-started/locally/. In the case of this command, I edited the `cu118` in the URL suggested by that page to `cu116` to match the currently installed CUDA Version on snowy, `11.6`. To check the current CUDA version, run `nvidia-smi` and look at the upper-right of the panel for CUDA Version. 
+# See this page for possible updates or the correct version for different hardware: https://pytorch.org/get-started/locally/. In the case of this command, I edited the `cu118` in the URL suggested by that page to `cu116` to match the currently installed CUDA Version on snowy, `11.6`. To check the current CUDA version, run `nvidia-smi` and look at the upper-right of the panel for CUDA Version. 
 
 #if desired, install jupyter-lab
 conda install -c conda-forge jupyterlab
