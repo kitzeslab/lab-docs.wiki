@@ -45,11 +45,36 @@ Here are some common command line commands:
 * `scp kitzeslab@<robin's URL>:/Volumes/seagate1/data/field-data/<date folder>/<card folder>/<filename>.WAV /Users/<username>/Recordings` - copy a file into the directory `/Users/<username>/Recordings`.
 * `cat myfiles.txt | zip myfiles.zip -@` - Zip a list of files (contained in myfiles.txt as absolute paths to the files with line breaks)
 
-# Helpful programs
+### Helpful command line programs
 
-### Watch your processor usage: `htop`
+#### Git
 
-### Run long programs: `tmux`
+* `git clone <url>` - download a remote repository to your computer
+* `git add <filename>` - add changes to the filename
+  * `git add -u` - adds ALL your changes
+* `git commit -m "description of commit"`
+* `git push` - push your changes on remote
+
+#### Copy files with `rsync`
+
+Rsync lets you copy and sync files between two destinations, including between two computers.
+
+Examples:
+
+* `rsync /Source/directory/goes/here /Destination/directory/goes/here`
+* `rsync myname@remote.pitt.edu /Local/place/I/want/files`
+* Helpful rsync flags
+  * `-a` - preserve as much info about files as possible ("archive" mode), e.g. date of creation
+  * `-z` - compress files, e.g. if over a connection
+  * `--progress` - show progress for each file
+  * `--ignore-existing` - skip copying files that have already been uploaded
+
+Example: 
+`rsync -az --progress --ignore-existing username@h2p.crc.pitt.edu /Volumes/MyProjectData/`
+
+#### Watch your processor usage: `htop`
+
+#### Run long programs: `tmux`
 
 This package allows you run programs in the background. Use this for long programs that you'd like to keep running, even if you leave, exit your SSH session, etc.
 
