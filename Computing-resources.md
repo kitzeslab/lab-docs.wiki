@@ -10,11 +10,11 @@ General computing
 * [Transfer data using Globus](#transfer-data-using-globus)
 
 Cluster-specific info
-* [Use h2p](#use-h2p)
-* [Use Bridges-2 HPC](#use-bridges-2), including using Ray
-* [Use Snowy, the lab computational server](#use-snowy)
-* [Use `robin`, the lab Mac server](#use-robin)
-* [Use `phoebe`, the lab Windows server](#use-phoebe)
+* [Use h2p](#use-h2p), Pitt CRC's computing cluster
+* [Use Bridges-2 HPC](#use-bridges-2), Pitt Supercomputing Center's computing cluster
+* [Use Snowy](#use-snowy), the lab computational server
+* [Use `robin`](#use-robin), the lab Mac server
+* [Use `phoebe`](#use-phoebe), the lab Windows server
 
 
 
