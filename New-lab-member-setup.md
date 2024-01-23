@@ -9,22 +9,34 @@ Table of contents:
 * [Leaving](#leaving)
 
 ## Things to discuss
+
+Overall info
 * Overall lab information:
   * Mission/goals
-  * Grants/projects/outputs
-* Lab meetings + Justin's standard zoom link
-* Weekly check-ins with another lab member or Justin
-* [Shared lab projects](https://docs.google.com/spreadsheets/d/1SYlYVj1xq0Pni6KHH_zMFf9iEkBRIMWDP_T9FcQZeGs/edit#gid=1876149147)/[project list](https://docs.google.com/document/d/1Ullye_8w8QlFZpWvFF_Q8Q50rA_NPqsXD8iI9yuEmzo/edit)
+  * Grants/projects/outputs on [Project sheet](https://docs.google.com/spreadsheets/d/1SYlYVj1xq0Pni6KHH_zMFf9iEkBRIMWDP_T9FcQZeGs/edit#gid=1876149147)/[project list](https://docs.google.com/document/d/1Ullye_8w8QlFZpWvFF_Q8Q50rA_NPqsXD8iI9yuEmzo/edit)
+* [Kitzes Lab Launchpad](https://docs.google.com/spreadsheets/d/1jiXCMHzZsG60YhxTN8a7-a_Wjbv3hm_mgyYUQD3ejXo/edit#gid=0)
+
+Weekly meetings
+* Project meetings
+* Lab meetings
+* Scheduling weekly check-ins with another lab member or Justin
+* In-person days
+
+Productivity
 * Keeping track of your project hours
 * Pitt's hours system
-* [Suggested reading](#readings-and-tutorials)
+
+Next steps
 * Weekly reading (and get you something to read)
-* Help:
-  * Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Eric Polinko (email your question to CSSD Help Desk <helpdesk `at` pitt `dot` edu> and ask for it to be assigned to Eric; or email him directly if urgent)
-  * Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
-* [Datasets and drives](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit#gid=1520972385) - locations of our ARU and annotated datasets
-* [Log of analyses](https://docs.google.com/spreadsheets/d/1LdeV9WXHVt7MDR89ceWbYMVGODyI3E6mDsvIPo1GfWg/edit#gid=0) - log of all of our machine learning training, prediction, stats
+* [Suggested reading](#readings-and-tutorials)
+
+Asking for help
+* Orientation: always ask anyone in the lab for help, the sooner we can help you get "unstuck" the better
+* Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Eric Polinko (email your question to CSSD Help Desk <helpdesk `at` pitt `dot` edu> and ask for it to be assigned to Eric; or email him directly if urgent)
+* Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
+
 * Setting up your backups on OneDrive
+
 
 
 ## Resources for the lab to get you
@@ -33,10 +45,10 @@ Physical resources:
 * A programmable Pitt ID (with 5-digit number on the back)
   * --> Access Clapp 103 (by sending card 2P number and 5-digit code to Dave Malicki)
 * Office supplies
-* Hardware: computer, external hard drive, monitors
+* Hardware: computer, external hard drive, monitors, external keyboards/mice, laptop stand, standing desk, anything else you need to feel set up
 * Purchase any needed books or tutorials
 
-Computing resources:
+Accounts to set up:
 * Sponsored Pitt account, if needed (request through the help desk and write “Please assign to Dietrich IT").
 * Robin, Phoebe, and Snowy (create by using Pitt UN/PW to log in on the physical machine)
 * Lab VPN (by emailing Eric Polinko)
@@ -51,7 +63,7 @@ Computing resources:
   * Kitzes Lab and JAKLAB GitHub organizations + OpenSoundscape
   * Raven Lite & Pro (pinned on #internal on Slack)
 
-## Accounts for you to set up
+## Set up on your own
 
 Accounts you should create on your own:
 * Google account for your preferred email address. If you want to add a Google account to a pre-existing non-Gmail address:
