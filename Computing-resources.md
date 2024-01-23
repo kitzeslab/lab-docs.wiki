@@ -1,20 +1,29 @@
-Table of contents:
+# Table of contents:
+
+This document describes information for **network computing** resources in the Kitzes Lab: servers you can access remotely to run code or download/upload data.
 
 General computing
 * [Configure an SSH alias](#configure-an-SSH-alias)
 * [Configure an SSH keypair](#configure-an-SSH-keypair)
-* [Cluster usage notes](#cluster-usage-notes)
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
-* [Move default environment and package cache](#conda-env-location)
+* [Move default environment and package cache](#change-conda-environment-location)
 * [Transfer data using Globus](#transfer-data-using-globus)
 
-Lab server info
-* [Use h2p]
-* [Use Bridges 2 HPC](#using-bridges-2), including using Ray
-* [Use Snowy, the lab server](#use-snowy)
-* [SSH into `robin`](#ssh-into-robin)
-* [Access `robin` GUI](#access-robin-gui)
-* [Access `phoebe` GUI](#access-phoebe-gui)
+Cluster-specific info
+* [Use h2p](#use-h2p)
+* [Use Bridges-2 HPC](#use-bridges-2), including using Ray
+* [Use Snowy, the lab computational server](#use-snowy)
+* [Use `robin`, the lab Mac server](#use-robin)
+* [Use `phoebe`, the lab Windows server](#use-phoebe)
+
+
+
+
+
+
+
+
+
 
 # General computing info
 
@@ -46,13 +55,13 @@ If you also don't want to type in a password every time you log in, you can set 
 
 2. Install `ssh-copy-id` on your personal computer. Mac users: you may need to install [Homebrew](https://brew.sh/) first.
 
-3. Connect to the VPN with the JMR-USER role. 
+3. Connect to the VPN with the JMR-USER role.
 
 4. Use `ssh-copy-id` on your personal computer to copy the public key to your home directory on `robin` or `h2p`:
 
         brew install ssh-copy-id
         ssh-copy-id -i ~/.ssh/id_rsa.pub robin #replace with h2p for cluster
-        
+
 5. Type your `robin` or `h2p` account password when prompted
 
 If you have followed both the alias and SSH keypair steps above, you can login without typing a password by simply typing `ssh robin` or `ssh h2p`.
@@ -71,29 +80,114 @@ You can mount a hard drive on the VPN (i.e., `rook`) such that you can access it
 To allow remote access to a folder from a Mac, such as a folder on Robin, follow [these instructions](https://support.apple.com/guide/mac-help/set-up-file-sharing-on-mac-mh17131/mac). Note that the path to a shared folder via smb is based on its "shared name" rather than the folder's path on the remote host. For example, `smb://robin.bio.pitt.edu/myfolder` rather than `smb://robin.bio.pitt.edu/Volumes/lacie/projects1/me/myfolder`
 
 In order to mount new storage `emu` please follow the above instructions but replace smb with nfs on step 4. That is
-* Enter `nfs://snowy_ip_address/media/emu` into the prompt to connect 
+* Enter `nfs://snowy_ip_address/media/emu` into the prompt to connect
 
 It would get mounted on your machine as a drive and would be shown in Finder or can be accessed directly at `/Volumes/emu`.
 
 
 
+## Change conda environment location
+You might want to change where conda envs and pip cache is stored to save space on your home (`~`) directory.
+
+Conda environment location:
+
+Edit/create `~/.condarc` to contain the following:
+
+```
+envs_dirs:
+  - /Users/nolan/newpath
+```
+
+- might want to move existing environments, do you need to update their paths?
+
+Change location of pip cache (where downloaded packages are stored so you don't have to re-download them):
+
+(to do: add instructions)
+
+
+
+## Transfer data using Globus
+
+Globus transfers data between two "endpoint" computers. Many servers, like Pitt's H2P cluster or Bridges, have a pre-created endpoint. For our personal computers or our lab servers, we have to set up our own endpoints. We recommend using Robin instead of a personal computer for these transfers, but you can also set up an endpoint on your personal computer.
+
+First time using Globus: set up a web account
+* This step is only needed if you're creating an endpoint on a personal computer
+* Go to https://app.globus.org/, select the organization University of Pittsburgh, and log in using your regular Pitt credentials
+
+First time using Globus: set up the endpoint.
+* Log in to https://app.globus.org/activity with the correct Pitt account
+  * If you are setting up an endpoint on a **personal computer**, then log in to your own Pitt account
+  * If you are setting up an endpoint on a **shared computer**, then log in to the `jaklab@pitt.edu` account
+* Use an administrator account to install [Globus Connect Personal](https://www.globus.org/globus-connect-personal) if it's not installed already
+* If setting up the endpoint on a shared computer, complete the following steps while logged into the computer using a shared account that everyone can log into. For example, the Robin endpoint is accessible through the Robin `kitzeslab` account. So, you may have to complete the following steps by logging out of the administrator account and logging into the account that everyone can access, if those two accounts are different.
+* Open Globus Connect Personal. You should see a dialog box with the option to click "Log In."
+  * If not, this computer already has an endpoint associated it.
+  * Each personal endpoint can only be owned by one Globus web account. If you're creating an account on a shared computer, make sure that the endpoint is owned by the `jaklab@pitt.edu` account. If the endpoint already exists, check that it is accessible by following the steps under "Prep the online transfer" below.
+    * If you can open the endpoint on the Globus web app, no further actions need to be taken to set the endpoint up.
+    * If you can't open the endpoint on the Globus web app, delete the old endpoint by going to "Preferences" > "General" > Click "Delete Globus Connect Personal configuration and exit", then re-open Globus personal connect and the dialog with the Log In button should appear.
+* Click "Log In" on the dialog to open a webpage where you can set up the preferences for the endpoint, e.g. a description. Go through the process and exit. It helps to give the endpoint a descriptive name (e.g. indicate that it belongs to jaklab@pitt.edu)
+
+If transferring data from an external hard drive: prep the hard drive on your computer
+* Log in to the endpoint computer
+  * If the endpoint computer is Robin, log in to the `kitzeslab` account on Robin (this is how we access the Robin endpoint)
+* Attach the hard drive to your endpoint computer
+* Open the Globus Connect Personal app on the computer
+* Click the icon in the top menu bar > "Preferences" > "Access"
+* If the hard drive does not appear in the dialog box, click the "+" button and navigate to it, pressing Open to add it to the dialog
+* Click the "Shareable" checkbox for the hard drive
+
+Open the two endpoints on the Globus web app
+* Open the Globus web app on your web browser (https://app.globus.org/activity)
+* Log into the Globus app using the correct Pitt account
+  * If transferring from Robin, use the `jaklab` Pitt account username and password
+  * If transferring from your personal computer, use your personal Pitt account
+* Go to File Manager on the webpage
+* Open both of your connections in the two boxes labeled "Collection" as follows
+  * Click in the box and either search or go to "Your collections"
+  * **Robin endpoint**: (via the jaklab Globus web account) the collection is under "Your collections" and should be named "Robin (kitzeslab user account)"
+  * **Personal computer endpoint**: (via your Pitt Globus web account) the collection is under "Your collections" and should be whatever you named it
+  * **Bridges2 endpoint** (via any account): search for the collection named "PSC Bridges2 with XSEDE authentication"
+  * **H2P.CRC endpoint** (via any account): search for the collection named "pitt#dtn"
+  * If your collection doesn't snow up, follow the instructions above under "First time using Globus: set up the endpoint"
+* For some collections (H2P.CRC and Bridges2) you will have to log in:
+  * pitt#dtn - log in with either your Pitt username and password or the jaklab username and password
+  * PSC Bridges 2 - log in with your **XSEDE** username and password (different from the username and password you use to SSH into Bridges2)
+* Navigate to the correct folder on each endpoint by typing in the path underneath the collection name
+  * Robin or any Mac computer: `/Volumes/EXTERNAL_HARD_DRIVE_NAME`
+  * Bridges2: `/ocean/projects/bio200037p/YOURUSERNAME/data` Create the "data" folder for your Bridges2 account if it doesn't exist by clicking the "New folder" button
+  * CRC: `/bgfs/jkitzes/jaklab/data` (if using the jaklab account to store data) or `/bgfs/jkitzes/YOURUSERNAME/data`. Create the "data" folder for your CRC account if it doesn't exist by clicking the "New folder" button
+* Click on the folder of data that you want to transfer and click "Start"
+* Check on progress by clicking on "Activity"
+* Every 24 hours you will need to refresh your credentials by going to "Activity", clicking on the task, then pressing
+* List this new location for the data in the "Location of in-use copies" column of the [Datasets and Drives document](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit?usp=drive_web&ouid=112703209855785583975)
 
 
 
 
 
-# Cluster-specific info 
 
 
-We have allocations on the h2p (Hail To Pitt) and Bridges-2 computing clusters. Both use the SLURM workload management systems, but there are some differences in how they are used. User guides for [h2p](https://crc.pitt.edu/resources/h2p-user-guide) and [Bridges-2](https://www.psc.edu/resources/bridges-2/user-guide-2-2/).
 
-## Using h2p
+
+
+
+
+
+# Cluster-specific info
+
+We have allocations on the h2p (Hail To Pitt) and Bridges-2 computing clusters.
+
+Both use the SLURM workload management systems, but there are some differences in how they are used. User guides for [h2p](https://crc.pitt.edu/resources/h2p-user-guide) and [Bridges-2](https://www.psc.edu/resources/bridges-2/user-guide-2-2/).
+
+
+
+## Use h2p
 
 H2P is the Pitt CRC's cluster. Justin needs to request an account to give you access.
 
 ### SSH into H2P
 
-Get onto the cluster with 
+Get onto the cluster with
 ```
 ssh h2p.crc.pitt.edu
 ```
@@ -116,12 +210,19 @@ On h2p, set yourself up a storage directory on the cluster. Make a personal stor
   * For installing OPSO: `/ihome/sam/bmooreii/workspace/crc-wrappers/jupyter-kernel/`
 * `module load`
 * `module list`
-* `module unload` 
+* `module unload`
 * `module purge`
 * `which python`
 
 
-### Submitting jobs on the cluster
+### Interactive session
+
+An interactive session can be used to run jobs directly on the command line without using the SLURM scheduler.
+
+Start an interactive bash session with one core, for 2 hours (more info [here](https://crc.pitt.edu/resources/htc-cluster/interactive-jobs)): `srun -n1 -t02:00:00 --pty bash`
+
+
+### Submitting jobs on the CRC
 
 To submit jobs on the cluster, you need three things:
 1. The script you want to run
@@ -156,7 +257,7 @@ This is the code you want to run. Make sure to test out the code locally. You sh
 
 #### 2. Virtual environment
 
-You must create a virtual environment for your script to use. This consists of two steps: loading the modules for your programming language, then installing packages in a virtual environment. 
+You must create a virtual environment for your script to use. This consists of two steps: loading the modules for your programming language, then installing packages in a virtual environment.
 
 To load modules, use the `module purge` and `module load` commands. For example, these commands load the python 3.7 module using the following commands in the command line. The `venv/wrap` module also needs to be loaded in order to create a virtual environment.
 
@@ -210,101 +311,40 @@ python my_script.py
 crc-job-stats.py
 ```
 
-When customizing this file, pay particular attention to the SBATCH settings at the top of the file. The [node configuration help on the CRC website](https://crc.pitt.edu/h2p#nodeconfig) will help you decide on settings like `cluster` and `partition`. 
+When customizing this file, pay particular attention to the SBATCH settings at the top of the file. The [node configuration help on the CRC website](https://crc.pitt.edu/h2p#nodeconfig) will help you decide on settings like `cluster` and `partition`.
 
 Try to set the "time" setting with a little bit of wiggle room, so that your script is sure to complete in the allotted time. If the job isn't complete before the timer is up, it will be cancelled, and your progress may be lost! To prevent losing much progress, it can help to set up your script to save incrementally (e.g., if the script does many analyses, it could write one analysis to a file before moving on to the next analysis). The amount of time a job takes on the cluster can be variable: for instance, a job that exceeds a time cutoff one day can run two hours under the cutoff the next day. It's unclear why there is this variability.
 
-After you have customized this script, submit the job to the cluster using `sbatch ./my_script.slurm`. 
+After you have customized this script, submit the job to the cluster using `sbatch ./my_script.slurm`.
 
 #### 4. Checking on script after submission
 
-Some useful commands allow you to check on the status of the cluster and your submitted scripts. In particular, `crc-squeue.py` will show you whether your submitted jobs have started running, and if so, how long they have been running. You can use `sinfo` to see how busy each cluster/partition is, as it will take longer for resources to be freed on busier partitions (e.g. those with "mix"). More information on these commands can be found [here](https://crc.pitt.edu/h2p#basiccommands). 
+Some useful commands allow you to check on the status of the cluster and your submitted scripts. In particular, `crc-squeue.py` will show you whether your submitted jobs have started running, and if so, how long they have been running. You can use `sinfo` to see how busy each cluster/partition is, as it will take longer for resources to be freed on busier partitions (e.g. those with "mix"). More information on these commands can be found [here](https://crc.pitt.edu/h2p#basiccommands).
 
 Another way to check the status of your job is to inspect the output, e.g. `cat my_script.out`. The output file will not be created until the job is running on the cluster. In some cases, we have found that the output file is not created or populated until the script runs--this can be confusing if your job times out before the output file is created.
 
-## Interactive session
-
-Start an interactive bash session with one core, for 2 hours (more info [here](https://crc.pitt.edu/resources/htc-cluster/interactive-jobs)): `srun -n1 -t02:00:00 --pty bash`
-
-<!-- ## Configuring Ethernet
-
-Note: these instructions are now outdated. I'm keeping them here for posterity.
-
-To configure internet on your computer, request an IP address by completing [this form](https://www.biology.pitt.edu/facilities/networking). 
-
-Some tips on filling out this form: 
-* The Ethernet Port Address is the 12-digit number on the wall port nearest your computer (it starts with "OCH").
-* If your computer has a built-in Ethernet port, find the port's MAC address. Note that this is different from your computer's WiFi MAC address.
-* If your computer does not have a built-in Ethernet port, you need an Ethernet adapter. Plug in your adapter and find its MAC address.
-        * On an Apple computer, find the MAC address by opening the "Network Utility" program > clicking on "Info" > selecting the adapter in the drop-down menu. The "Hardware Address" listed here is the MAC address of your Ethernet port. -->
 
 
 
-## SSH into `robin`: 
-Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
-
-We will also have to ask for you to be added to the JMR-USER VPN role.
-
-To SSH, 
-1. Get onto the JMR-USER VPN using Pulse Secure. (You'll have to select the JMR-USER role.) :
-
-   * Download Pulse Secure
-   * Make a new connection named "Pitt VPN" with server `sremote.pitt.edu`.
-   * Connect to the connection. Read the instructions on which secondary password to use for Duo authentication
-   * Enter your Pitt username and password.
-   * Select the JMR-USER Lab role after completing the Duo login
-   
-2. SSH into `robin` with the lab username:
-
-        ssh <username>@robin.<rest of domain name>
-
-3. Enter your password for your account on `robin` when prompted.
-
-## Access `robin` GUI
-
-You can log into the graphical interface of our Mac computer, Robin, remotely. On a Mac machine, e.g. your laptop:
-
-* Log into Pulse Secure
-* Open Finder
-* Open "Connect to Server" dialogue (press CMD+K or navigate menus: Go > Connect to Server)
-* Enter in `vnc://robin.<rest of domain name>` and press "Connect"
-* In the dialog box that appears, enter the name and password of whatever account you want to use
-* This will open up a program called "Screen Sharing" where you can use your mouse and keyboard to interact with Robin as if you are sitting in front of it.
-
-Some things to keep in mind:
-* This will allow you to control the screen on the Robin desktop in 103 Clapp. If the monitor is turned on it will look like a ghost is using the computer--and anyone in 103 Clapp could see what you are doing!
-* If one user account is using the screen on the desktop and another account tries to log in, the screen sharing program will notify you. In that case, select the “log in as yourself” option in the notification box, and a new screen will be created that doesn’t show up on the desktop.
-* For security, it is good practice to log out when you are finished with the Robin GUI. To log out, literally log out on the shared screen itself, e.g. click on the Apple menu on the screen share > Log out. It's not enough to just close the screen sharing program. For some tasks it may not be possible or desirable to log out (e.g. running a program in the background). In that case, just lock your screen using the "Lock screen" option in the Apple menu.
-
-## Access `phoebe` GUI
-
-You can log into the graphical interface of our Windows computer, Phoebe, remotely. On a Mac machine, e.g. your laptop:
-
-1. Open the Mac App Store and search for Microsoft Remote Desktop
-2. Install Microsoft Remote Desktop 10
-3. Connect to your JMR-USER Pulse Secure role
-4. Open Microsoft Remote Desktop
-5. Open Connections > Add PC and use the following settings:
-   * PC name: the IP address of Robin
-   * Friendly name: anything (e.g. Phoebe)
-6. Click "add" then double click on the computer icon to connect. Ignore any warnings that might pop up.
-7. Log out of your account when you are finished to close the window
 
 
-## Using Bridges-2
+
+
+
+## Use Bridges-2
 
 ### Help
 
 [Bridges-2 User Guide/Docs: https://www.psc.edu/resources/bridges-2/user-guide/](https://www.psc.edu/resources/bridges-2/user-guide-2/)
 
-Submit a help ticket: help@psc.edu 
+Submit a help ticket: help@psc.edu
 
 To use Bridges-2 you will need to create an XSEDE account at https://portal.xsede.org/.
 Then ask justin to add your account to the group.
 
 ### Logging in
 
-First, make sure you have ssh set up by logging into XSEDE website and setting up dual authentication. 
+First, make sure you have ssh set up by logging into XSEDE website and setting up dual authentication.
 
 Set up a password for the PSC at https://apr.psc.edu/
 
@@ -344,7 +384,7 @@ GPU (request full 8-gpu nodes)
 
 Two places to typically store files
 
-Home space: 
+Home space:
 $HOME - for small stuff like scripts
 
 $PROJECT - storage (10Tb)
@@ -425,13 +465,13 @@ cancel job (get job number from squeue)
 
 https://www.psc.edu/resources/bridges-2/user-guide-2/
 
-Use `gpu-shared` partition to request part of a node. 
+Use `gpu-shared` partition to request part of a node.
 * Max number of GPUs you can request on GPU-shared is 4 (each node has 8 GPUs)
 * Each gpu has 5 CPUs; request the correct number
 
 Add ‘module load cuda’ to your slurm script
 
-Example slurm script: 
+Example slurm script:
 
 ```
 #!/usr/bin/env bash
@@ -470,7 +510,7 @@ module load anaconda3/2020.07
 workon ray
 ```
 
-and in python, 
+and in python,
 
 ```python
 import ray
@@ -478,7 +518,7 @@ import os
 from glob import glob
 
 # define a function that you want to run in parallel using ray
-# add the @ray.remote "decorator" immediately before the function like this 
+# add the @ray.remote "decorator" immediately before the function like this
 @ray.remote
 def analyze(f):
   return f
@@ -521,7 +561,7 @@ then open your ~/.bashrc and add these lines:
 ```
 export PATH=$PATH:~/.local/bin #or wherever virtualenvwrapper_lazy.sh is
 
-source virtualenvwrapper_lazy.sh 
+source virtualenvwrapper_lazy.sh
 
 export WORKON_HOME=~/.cache/pypoetry/virtualenvs
 ```
@@ -534,7 +574,7 @@ use [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) as 
 
 to deactivate the environment:
 
-`deactivate` 
+`deactivate`
 
 ### OPSO poetry installation
 navigate to home directory, since that's where we want to keep opso. Use poetry to build dependencies in a new environment.
@@ -542,7 +582,7 @@ navigate to home directory, since that's where we want to keep opso. Use poetry 
 Note: you must load the right Python version using `module load <anaconda_name>` before you create the poetry environment (see more info below)
 
 
-``` 
+```
 cd ~ #go to home
 
 git clone https://github.com/kitzeslab/opensoundscape.git #get opso
@@ -571,19 +611,26 @@ To monitor the GPU/CPU usage of a job on the cluster, you can use the same `nvid
 * Find the node on which the job is running. You can view the names, run time and nodes of your currently running jobs using `squeue -u YOURUSERNAME`.
 * When you first ssh into bridges, you are on a login node. From a login node you can ssh into the node your job is running on. e.g. if your job is running on node v001, from the login node: `ssh v001.ib.bridges2.psc.edu`.
 * Run `htop` to look at CPU usage or `nvidia-smi` to look at GPU usage.
- 
-# Use Snowy
-Snowy is a local GPU machine that we use as a server and workhorse for GPU and CPU heavy tasks. 
 
-You can access Snowy via SSH. Ask Sam if you need snowy's IP address or login credentials. 
+
+
+
+
+
+## Use Snowy
+Snowy is a local GPU machine that we use as a server and workhorse for GPU and CPU heavy tasks.
+
+You can access Snowy via SSH. Look at the lab's IP address list if you need snowy's IP address.
+
+Ask Sam if you need login credentials for snowy.
 
 ## File Structures
 We use the ~/projects folder as a home directory for projects. Create a subfolder with your username, and then further subfolders for each project. For instance, ~/projects/sml161/SONG50_i_now_speak_raven
 
 ## Setting up a python environment
-Python environments are managed with conda. Always install pip in a new environment. Name environments starting with your Pitt username or initials, ie sml161_py37env. 
+Python environments are managed with conda. Always install pip in a new environment. Name environments starting with your Pitt username or initials, ie sml161_py37env.
 
-First, [install Miniconda](https://conda.io/projects/conda/en/stable/user-guide/install/linux.html) using the following steps. 
+First, [install Miniconda](https://conda.io/projects/conda/en/stable/user-guide/install/linux.html) using the following steps.
 * Find the latest installer for the needed Python version [here](https://docs.conda.io/en/latest/miniconda.html#linux-installers)
 * Use `wget` in the terminal and copy and paste the link to download the installer, e.g. `wget https://repo.anaconda.com/miniconda/Miniconda3-py310_23.1.0-1-Linux-x86_64.sh`
 * After the download is complete, use `bash` to start the installer and follow the instructions, e.g. `bash Miniconda3-py310_23.1.0-1-Linux-x86_64.sh`. Make sure to select the option to initialize Miniconda.
@@ -596,25 +643,25 @@ Now create your own virtual environment.
 conda deactivate
 
 # To create your environment
-conda create -n username_environmentName python=3.8 pip 
+conda create -n username_environmentName python=3.8 pip
 
 # Activate your environment to install packages
-conda activate username_environmentName 
+conda activate username_environmentName
 
 #if desired, install opensoundscape:
 pip install opensoundscape==0.10.0
 
 # to use Snowy's GPUs you need to install PyTorch in a very specific way (last updated October 2023)
-# this often changes, and we need to update the strategy regularly 
+# this often changes, and we need to update the strategy regularly
 pip uninstall torch torchvision # remove previous versions
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu116
 
-# See this page for possible updates or the correct version for different hardware: https://pytorch.org/get-started/locally/. In the case of this command, I edited the `cu118` in the URL suggested by that page to `cu116` to match the currently installed CUDA Version on snowy, `11.6`. To check the current CUDA version, run `nvidia-smi` and look at the upper-right of the panel for CUDA Version. 
+# See this page for possible updates or the correct version for different hardware: https://pytorch.org/get-started/locally/. In the case of this command, I edited the `cu118` in the URL suggested by that page to `cu116` to match the currently installed CUDA Version on snowy, `11.6`. To check the current CUDA version, run `nvidia-smi` and look at the upper-right of the panel for CUDA Version.
 
 #if desired, install jupyter-lab
 conda install -c conda-forge jupyterlab
 ```
-Note that you need to install pip in the new environment, otherwise, "pip install"-ed packages will be installed in the base environment! 
+Note that you need to install pip in the new environment, otherwise, "pip install"-ed packages will be installed in the base environment!
 
 Note 2: if your environment is using the wrong ffmpeg (you might get no backend errors, for instance), it may be that in the above command, conda installed a local ffmpeg but you want to use the system one. It worked for me to simply delete the one in the conda environment, though this is very hacky (`rm -r /home/kitzeslab/miniconda3/envs/opso060/bin/ffmpeg`).
 
@@ -626,20 +673,20 @@ Note 2: if your environment is using the wrong ffmpeg (you might get no backend 
 jupyter-lab --no-browser --port=8080
 ```
 
-* In a new browser window, use SSH to connect a local port (for instance, 8080) to the port Jupyter is running on (from the command above, by default also 8080). Use snowy's username and IP address, and provide the password if prompted. 
+* In a new browser window, use SSH to connect a local port (for instance, 8080) to the port Jupyter is running on (from the command above, by default also 8080). Use snowy's username and IP address, and provide the password if prompted.
 ```
 ssh -L 8080:localhost:8080 username@remote_ip_address
 ```
 
 * Now, open a web browser (Chrome) and visit the URL where Jupyter is running (it's printed in the terminal when you start Jupyter), e.g. http://localhost:8080/?token=....
 
-When you are finished, use Ctrl+C to cancel the jupyter lab process from the command line. 
+When you are finished, use Ctrl+C to cancel the jupyter lab process from the command line.
 
 To make a conda environment available in JupyterLab, use
 
 `ipython kernel install --user --name=environment_name`
 
-replacing `environment_name` with the name of your conda environment. 
+replacing `environment_name` with the name of your conda environment.
 
 ### remove a python environment
 
@@ -653,75 +700,63 @@ GPU/cuda errors such as this one are often resolved by rebooting the machine (as
 Failed to initialize NVML: Driver/library version mismatch
 ```
 
-## Transfer data using Globus
 
-Globus transfers data between two "endpoint" computers. Many servers, like Pitt's H2P cluster or Bridges, have a pre-created endpoint. For our personal computers or our lab servers, we have to set up our own endpoints. We recommend using Robin instead of a personal computer for these transfers, but you can also set up an endpoint on your personal computer.
 
-First time using Globus: set up a web account
-* This step is only needed if you're creating an endpoint on a personal computer
-* Go to https://app.globus.org/, select the organization University of Pittsburgh, and log in using your regular Pitt credentials
 
-First time using Globus: set up the endpoint.
-* Log in to https://app.globus.org/activity with the correct Pitt account
-  * If you are setting up an endpoint on a **personal computer**, then log in to your own Pitt account
-  * If you are setting up an endpoint on a **shared computer**, then log in to the `jaklab@pitt.edu` account
-* Use an administrator account to install [Globus Connect Personal](https://www.globus.org/globus-connect-personal) if it's not installed already
-* If setting up the endpoint on a shared computer, complete the following steps while logged into the computer using a shared account that everyone can log into. For example, the Robin endpoint is accessible through the Robin `kitzeslab` account. So, you may have to complete the following steps by logging out of the administrator account and logging into the account that everyone can access, if those two accounts are different.
-* Open Globus Connect Personal. You should see a dialog box with the option to click "Log In." 
-  * If not, this computer already has an endpoint associated it.
-  * Each personal endpoint can only be owned by one Globus web account. If you're creating an account on a shared computer, make sure that the endpoint is owned by the `jaklab@pitt.edu` account. If the endpoint already exists, check that it is accessible by following the steps under "Prep the online transfer" below. 
-    * If you can open the endpoint on the Globus web app, no further actions need to be taken to set the endpoint up.
-    * If you can't open the endpoint on the Globus web app, delete the old endpoint by going to "Preferences" > "General" > Click "Delete Globus Connect Personal configuration and exit", then re-open Globus personal connect and the dialog with the Log In button should appear.
-* Click "Log In" on the dialog to open a webpage where you can set up the preferences for the endpoint, e.g. a description. Go through the process and exit. It helps to give the endpoint a descriptive name (e.g. indicate that it belongs to jaklab@pitt.edu)
 
-If transferring data from an external hard drive: prep the hard drive on your computer
-* Log in to the endpoint computer
-  * If the endpoint computer is Robin, log in to the `kitzeslab` account on Robin (this is how we access the Robin endpoint)
-* Attach the hard drive to your endpoint computer
-* Open the Globus Connect Personal app on the computer
-* Click the icon in the top menu bar > "Preferences" > "Access"
-* If the hard drive does not appear in the dialog box, click the "+" button and navigate to it, pressing Open to add it to the dialog
-* Click the "Shareable" checkbox for the hard drive
 
-Open the two endpoints on the Globus web app
-* Open the Globus web app on your web browser (https://app.globus.org/activity)
-* Log into the Globus app using the correct Pitt account
-  * If transferring from Robin, use the `jaklab` Pitt account username and password
-  * If transferring from your personal computer, use your personal Pitt account
-* Go to File Manager on the webpage
-* Open both of your connections in the two boxes labeled "Collection" as follows
-  * Click in the box and either search or go to "Your collections"
-  * **Robin endpoint**: (via the jaklab Globus web account) the collection is under "Your collections" and should be named "Robin (kitzeslab user account)"
-  * **Personal computer endpoint**: (via your Pitt Globus web account) the collection is under "Your collections" and should be whatever you named it
-  * **Bridges2 endpoint** (via any account): search for the collection named "PSC Bridges2 with XSEDE authentication"
-  * **H2P.CRC endpoint** (via any account): search for the collection named "pitt#dtn"
-  * If your collection doesn't snow up, follow the instructions above under "First time using Globus: set up the endpoint" 
-* For some collections (H2P.CRC and Bridges2) you will have to log in:
-  * pitt#dtn - log in with either your Pitt username and password or the jaklab username and password
-  * PSC Bridges 2 - log in with your **XSEDE** username and password (different from the username and password you use to SSH into Bridges2)
-* Navigate to the correct folder on each endpoint by typing in the path underneath the collection name
-  * Robin or any Mac computer: `/Volumes/EXTERNAL_HARD_DRIVE_NAME`
-  * Bridges2: `/ocean/projects/bio200037p/YOURUSERNAME/data` Create the "data" folder for your Bridges2 account if it doesn't exist by clicking the "New folder" button
-  * CRC: `/bgfs/jkitzes/jaklab/data` (if using the jaklab account to store data) or `/bgfs/jkitzes/YOURUSERNAME/data`. Create the "data" folder for your CRC account if it doesn't exist by clicking the "New folder" button
-* Click on the folder of data that you want to transfer and click "Start"
-* Check on progress by clicking on "Activity"
-* Every 24 hours you will need to refresh your credentials by going to "Activity", clicking on the task, then pressing
-* List this new location for the data in the "Location of in-use copies" column of the [Datasets and Drives document](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit?usp=drive_web&ouid=112703209855785583975)
 
-# Conda Env Location
-You might want to change where conda envs and pip cache is stored to save space on your home (`~`) directory. 
+## Use `robin`
 
-Conda environment location: 
 
-Edit/create `~/.condarc` to contain the following:
+Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
 
-```
-envs_dirs:
-  - /Users/nolan/newpath
-```
+We will also have to ask for you to be added to the JMR-USER VPN role.
 
-- might want to move existing environments, do you need to update their paths? 
+To SSH,
+1. Get onto the JMR-USER VPN using Pulse Secure. (You'll have to select the JMR-USER role.) :
 
-Change location of pip cache (where downloaded packages are stored so you don't have to re-download them):
+   * Download Pulse Secure
+   * Make a new connection named "Pitt VPN" with server `sremote.pitt.edu`.
+   * Connect to the connection. Read the instructions on which secondary password to use for Duo authentication
+   * Enter your Pitt username and password.
+   * Select the JMR-USER Lab role after completing the Duo login
 
-(to do: add instructions) 
+2. SSH into `robin` with the lab username:
+
+        ssh <username>@robin.<rest of domain name>
+
+3. Enter your password for your account on `robin` when prompted.
+
+
+### Access `robin` GUI
+
+You can log into the graphical interface of our Mac computer, Robin, remotely. On a Mac machine, e.g. your laptop:
+
+* Log into Pulse Secure
+* Open Finder
+* Open "Connect to Server" dialogue (press CMD+K or navigate menus: Go > Connect to Server)
+* Enter in `vnc://robin.<rest of domain name>` and press "Connect"
+* In the dialog box that appears, enter the name and password of whatever account you want to use
+* This will open up a program called "Screen Sharing" where you can use your mouse and keyboard to interact with Robin as if you are sitting in front of it.
+
+Some things to keep in mind:
+* This will allow you to control the screen on the Robin desktop in 103 Clapp. If the monitor is turned on it will look like a ghost is using the computer--and anyone in 103 Clapp could see what you are doing!
+* If one user account is using the screen on the desktop and another account tries to log in, the screen sharing program will notify you. In that case, select the “log in as yourself” option in the notification box, and a new screen will be created that doesn’t show up on the desktop.
+* For security, it is good practice to log out when you are finished with the Robin GUI. To log out, literally log out on the shared screen itself, e.g. click on the Apple menu on the screen share > Log out. It's not enough to just close the screen sharing program. For some tasks it may not be possible or desirable to log out (e.g. running a program in the background). In that case, just lock your screen using the "Lock screen" option in the Apple menu.
+
+
+
+## Use `phoebe` 
+
+You can log into the graphical interface of our Windows computer, Phoebe, remotely. On a Mac machine, e.g. your laptop:
+
+1. Open the Mac App Store and search for Microsoft Remote Desktop
+2. Install Microsoft Remote Desktop 10
+3. Connect to your JMR-USER Pulse Secure role
+4. Open Microsoft Remote Desktop
+5. Open Connections > Add PC and use the following settings:
+   * PC name: the IP address of Robin
+   * Friendly name: anything (e.g. Phoebe)
+6. Click "add" then double click on the computer icon to connect. Ignore any warnings that might pop up.
+7. Log out of your account when you are finished to close the window
