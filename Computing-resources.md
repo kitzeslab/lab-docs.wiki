@@ -1,11 +1,18 @@
 Table of contents:
 
+Robin
 * [SSH into `robin`](#ssh-into-robin)
 * [Access `robin` GUI](#access-robin-gui)
+
+Phoebe
 * [Access `phoebe` GUI](#access-phoebe-gui)
+
+General computing
 * [Configure an SSH alias](#configure-an-SSH-alias)
 * [Configure an SSH keypair](#configure-an-SSH-keypair)
 * [Cluster usage notes](#cluster-usage-notes)
+
+
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
 * [Use Bridges 2 HPC](#using-bridges-2), including using Ray
 * [Use Snowy](#use-snowy)
@@ -104,6 +111,13 @@ If you have followed both the alias and SSH keypair steps above, you can login w
 ## Cluster usage notes
 We have allocations on the h2p (Hail To Pitt) and Bridges-2 computing clusters. Both use the SLURM workload management systems, but there are some differences in how they are used. User guides for [h2p](https://crc.pitt.edu/resources/h2p-user-guide) and [Bridges-2](https://www.psc.edu/resources/bridges-2/user-guide-2-2/).
 
+### SSH into a cluster
+
+Get onto the cluster with 
+```
+ssh h2p.crc.pitt.edu
+```
+
 ### Setup
 On h2p, set yourself up a storage directory on the cluster. Make a personal storage directory with your Pitt username within `/bgfs/jkitzes`:
 
@@ -120,6 +134,12 @@ On h2p, set yourself up a storage directory on the cluster. Make a personal stor
 * General info about wait times: see https://weekly.aws.barrymoo.dev/
 * Use JupyterHub: while logged into Pulse, type into your browser `hub.crc.pitt.edu`
   * For installing OPSO: `/ihome/sam/bmooreii/workspace/crc-wrappers/jupyter-kernel/`
+* `module load`
+* `module list`
+* `module unload` 
+* `module purge`
+* `which python`
+
 
 ### Submitting jobs on the cluster
 
