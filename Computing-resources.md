@@ -1,4 +1,4 @@
-# Table of contents:
+# Table of contents
 
 This document describes information for **network computing** resources in the Kitzes Lab: servers you can access remotely to run code or download/upload data.
 
