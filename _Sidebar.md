@@ -5,7 +5,7 @@
 * [Robin maintenance](https://github.com/rhine3/lab-docs/wiki/Robin-maintenance)
 
 #### Data and deployment management
-* [links to protocols and resources](https://github.com/kitzeslab/lab-docs/wiki/Deployment-and-Data-management)
+* [Links to protocols and resources](https://github.com/kitzeslab/lab-docs/wiki/Deployment-and-Data-management)
 
 #### Reference
 * [Using Git](https://github.com/rhine3/lab-admin/wiki/Using-Git)
