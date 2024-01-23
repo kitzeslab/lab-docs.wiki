@@ -3,6 +3,7 @@
 This document describes information for **network computing** resources in the Kitzes Lab: servers you can access remotely to run code or download/upload data.
 
 General computing
+* [Use the command line](#use-the-command-line)
 * [Configure an SSH alias](#configure-an-SSH-alias)
 * [Configure an SSH keypair](#configure-an-SSH-keypair)
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
@@ -22,10 +23,41 @@ Cluster-specific info
 
 
 
-
-
-
 # General computing info
+
+## Use the command line
+
+The command line is a text interface that is very important for programming
+
+Here are some common command line commands:
+* `ssh kitzeslab@my.remote.pitt.edu` - SSH ("secure shell") into a remote server named `my.remote.pitt.edu` using the "kitzeslab" username
+* `pwd` - print working directory. This is the directory, aka the "folder", that you're issuing commands from.
+* `ls` - list contents of the current working directory
+* `ls /Volumes/seagate1/` - list the contents of the directory `/Volumes/seagate1/`
+* `ls -lh` - list the files with more information: `l` = long list, `h` = human-readable file sizes
+* `cd` - change directories into your home directory
+* `cd ..` - go up one directory, e.g. from `/Volumes/seagate1/` to `/Volumes/`.
+* `cd seagate1/` - change directories into `seagate1/`. This is a relative path, i.e. the shell attempts to change into a directory contained within the current working directory.
+* `cd /Volumes/seagate1` - change directories into `/Volumes/seagate1/`. This is an absolute path, i.e. you can do this from any working directory
+* `mkdir hello` - make a directory called `hello` within the current directory
+* `mkdir /Users/tessa/Recordings/MSD-0001` - make the directory `MSD-0001` within preexisting directory `/Users/tessa/Recordings/`. 
+* `scp kitzeslab@<robin's URL>:/Volumes/seagate1/data/field-data/<date folder>/<card folder>/<filename>.WAV .` - copy a file into your current working directory (specified by `.`). 
+* `scp kitzeslab@<robin's URL>:/Volumes/seagate1/data/field-data/<date folder>/<card folder>/<filename>.WAV /Users/<username>/Recordings` - copy a file into the directory `/Users/<username>/Recordings`.
+* `cat myfiles.txt | zip myfiles.zip -@` - Zip a list of files (contained in myfiles.txt as absolute paths to the files with line breaks)
+
+# Helpful programs
+
+### Watch your processor usage: `htop`
+
+### Run long programs: `tmux`
+
+This package allows you run programs in the background. Use this for long programs that you'd like to keep running, even if you leave, exit your SSH session, etc.
+
+* New tmux session: `tmux new -s <descriptive-session-name>`
+* Detach from session: ^B then D
+* View sessions: `tmux ls`
+* Reattach to session: `tmux attach -t <descriptive-session-name>`
+
 
 ## Configure an SSH alias
 If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log into Robin with the command `ssh robin` or the [Center for Research Computing](https://crc.pitt.edu/)'s `h2p` cluster located at `h2p.crc.pitt.edu`. You need to be added to these machines before you can access them.
