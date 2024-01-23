@@ -9,26 +9,26 @@ Table of contents:
 
 ## Things to discuss
 
-Overall info
+**Overall info**
 * Overall lab information:
   * Mission/goals
   * Grants/projects/outputs on [Project sheet](https://docs.google.com/spreadsheets/d/1SYlYVj1xq0Pni6KHH_zMFf9iEkBRIMWDP_T9FcQZeGs/edit#gid=1876149147)/[project list](https://docs.google.com/document/d/1Ullye_8w8QlFZpWvFF_Q8Q50rA_NPqsXD8iI9yuEmzo/edit)
-* [Kitzes Lab Launchpad](https://docs.google.com/spreadsheets/d/1jiXCMHzZsG60YhxTN8a7-a_Wjbv3hm_mgyYUQD3ejXo/edit#gid=0)
+* Important links: [Kitzes Lab Launchpad](https://docs.google.com/spreadsheets/d/1jiXCMHzZsG60YhxTN8a7-a_Wjbv3hm_mgyYUQD3ejXo/edit#gid=0)
 
-Weekly meetings
-* Project meetings
-* Lab meetings
+**Weekly meetings**
+* Project meetings: weekly check-ins about shared lab projects
+* Lab meetings: presentations, etc.
 * Scheduling weekly check-ins with another lab member or Justin
-* In-person days
+* In-person days: Mondays and Wednesdays
 
-Productivity
+**Productivity**
 * Keeping track of your project hours
   * Project codes
-  * Setting goals
-  * Reading, misc
-* Pitt's hours system
+  * Setting goals with Justin's check-in system
+  * Other categories: Reading, misc
+* Pitt's hours entry system
 
-Asking for help
+**Asking for help**
 * Orientation: always ask anyone in the lab for help, the sooner we can help you get "unstuck" the better
 * Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Eric Polinko (email your question to CSSD Help Desk <helpdesk `at` pitt `dot` edu> and ask for it to be assigned to Eric; or email him directly if urgent)
 * Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
