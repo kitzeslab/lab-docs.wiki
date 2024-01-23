@@ -3,8 +3,7 @@
 Table of contents:
 * [Things to discuss](#things-to-discuss)
 * [Resources for the lab to get you](#resources-for-the-lab-to-get-you)
-* [Accounts for you to set up](#accounts-for-you-to-set-up)
-* [Software for you to install](#software-for-you-to-install)
+* [Set up on your own](#set-up-on-your-own)
 * [Readings and tutorials](#readings-and-tutorials)
 * [Leaving](#leaving)
 
@@ -24,20 +23,24 @@ Weekly meetings
 
 Productivity
 * Keeping track of your project hours
+  * Project codes
+  * Setting goals
+  * Reading, misc
 * Pitt's hours system
-
-Next steps
-* Weekly reading (and get you something to read)
-* [Suggested reading](#readings-and-tutorials)
 
 Asking for help
 * Orientation: always ask anyone in the lab for help, the sooner we can help you get "unstuck" the better
 * Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Eric Polinko (email your question to CSSD Help Desk <helpdesk `at` pitt `dot` edu> and ask for it to be assigned to Eric; or email him directly if urgent)
 * Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
 
-* Setting up your backups on OneDrive
-
-
+Next steps
+* Getting you resources: see section below
+* Setting up your resources: see section below
+* Weekly reading and tutorials: see section below
+* Schedule crash courses (you might need some or all)
+  * Machine learning
+  * Computing
+  * Hardware and deployments
 
 ## Resources for the lab to get you
 
@@ -48,20 +51,21 @@ Physical resources:
 * Hardware: computer, external hard drive, monitors, external keyboards/mice, laptop stand, standing desk, anything else you need to feel set up
 * Purchase any needed books or tutorials
 
-Accounts to set up:
+Accounts for the lab to help you set up:
 * Sponsored Pitt account, if needed (request through the help desk and write “Please assign to Dietrich IT").
 * Robin, Phoebe, and Snowy (create by using Pitt UN/PW to log in on the physical machine)
 * Lab VPN (by emailing Eric Polinko)
 * Pittsburgh Supercomputing Center (see computing resources setup)
 * University of Pittsburgh's Center for Research Computing (CRC) - [Justin request here](https://crc.pitt.edu/add-a-user)
-* Kitzes Lab accounts/groups/subscriptions on:
-  * Slack
-  * Google Drive 
-  * Zotero
-  * OneDrive and/or Box (data folder, not the backup folder)
-  * LastPass passwords
-  * Kitzes Lab and JAKLAB GitHub organizations + OpenSoundscape
-  * Raven Lite & Pro (pinned on #internal on Slack)
+
+Kitzes Lab accounts/groups/subscriptions on:
+* Slack
+* Google Drive 
+* Zotero
+* OneDrive and/or Box (data folder, not the backup folder)
+* LastPass passwords
+* Kitzes Lab and JAKLAB GitHub organizations + OpenSoundscape
+* Raven Lite & Pro (pinned on #internal on Slack)
 
 ## Set up on your own
 
@@ -72,8 +76,7 @@ Accounts you should create on your own:
     * Fill in your information
 * Zotero account
 * GitHub account
-* LastPass account (use Pitt's offer to get free premium access)
-* OneDrive account (all your data should be backed up using OneDrive)
+* LastPass account (use Pitt's offer to get free premium access) 
 
 Additional account setup you might want to do:
 * Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
@@ -82,9 +85,7 @@ Additional account setup you might want to do:
 * Add the kitzeslab calendar to your calendar.
 * Join the [Bio-EE](https://list.pitt.edu/mailman/listinfo/bio-ee) and [Bio-All](https://list.pitt.edu/mailman/listinfo/bio-all) mailing lists
 
-## Software for you to install
-Here is a list of software you may or may not need to install and how to install it. Some of these are optional, i.e., they aren't required for working in the lab.
-
+Software to install: not all of these are required for every lab member and some are optional for everyone
 * [Zotero + browser connector](https://www.zotero.org/download/)
 * Zoom
 * Slack
@@ -102,7 +103,9 @@ Here is a list of software you may or may not need to install and how to install
     * Click "Install Office" > "Office 365 Apps" on the top right
     * Open the downloaded `.pkg` and follow the installation process
     * Once the installation is complete, open one of the apps and sign in to your Pitt account.
-* Chrome and LastPass browser extension (optional)
+* OneDrive account
+  * All your data, documents, code, etc. should be backed up using OneDrive
+* Chrome and browser extensions (LastPass, Zotero)
 * Raven
   - Download program (see #internal on Slack for links)
   - Activate subscription with lab subscription code and email (see #internal on Slack)
@@ -159,6 +162,18 @@ Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological
 
 **Other introductions to methods:**
 * Occupancy modeling - old link is broken, need a new one
+
+## Computing crash course
+
+[Insert info, resources, etc. here]
+
+## Machine learning crash course
+
+[Insert info, resources, etc. here]
+
+## Hardware and deployment crash course
+
+[Insert info, resources, etc. here]
 
 ## Leaving
 
