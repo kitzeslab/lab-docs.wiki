@@ -49,11 +49,7 @@ Here are some common command line commands:
 
 #### Git
 
-* `git clone <url>` - download a remote repository to your computer
-* `git add <filename>` - add changes to the filename
-  * `git add -u` - adds ALL your changes
-* `git commit -m "description of commit"`
-* `git push` - push your changes on remote
+Git is a program you can use to manage code. For more info on how to use it, see here: https://github.com/kitzeslab/lab-docs/wiki/Using-Git
 
 #### Copy files with `rsync`
 
