@@ -1,73 +1,22 @@
 Table of contents:
 
-Robin
-* [SSH into `robin`](#ssh-into-robin)
-* [Access `robin` GUI](#access-robin-gui)
-
-Phoebe
-* [Access `phoebe` GUI](#access-phoebe-gui)
-
 General computing
 * [Configure an SSH alias](#configure-an-SSH-alias)
 * [Configure an SSH keypair](#configure-an-SSH-keypair)
 * [Cluster usage notes](#cluster-usage-notes)
-
-
 * [Mount network hard drive to personal computer](#mount-network-hard-drive-to-personal-computer)
-* [Use Bridges 2 HPC](#using-bridges-2), including using Ray
-* [Use Snowy](#use-snowy)
-* [Transfer data using Globus](#transfer-data-using-globus)
 * [Move default environment and package cache](#conda-env-location)
+* [Transfer data using Globus](#transfer-data-using-globus)
 
-## SSH into `robin`: 
-Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
+Lab server info
+* [Use h2p]
+* [Use Bridges 2 HPC](#using-bridges-2), including using Ray
+* [Use Snowy, the lab server](#use-snowy)
+* [SSH into `robin`](#ssh-into-robin)
+* [Access `robin` GUI](#access-robin-gui)
+* [Access `phoebe` GUI](#access-phoebe-gui)
 
-We will also have to ask for you to be added to the JMR-USER VPN role.
-
-To SSH, 
-1. Get onto the JMR-USER VPN using Pulse Secure. (You'll have to select the JMR-USER role.) :
-
-   * Download Pulse Secure
-   * Make a new connection named "Pitt VPN" with server `sremote.pitt.edu`.
-   * Connect to the connection. Read the instructions on which secondary password to use for Duo authentication
-   * Enter your Pitt username and password.
-   * Select the JMR-USER Lab role after completing the Duo login
-   
-2. SSH into `robin` with the lab username:
-
-        ssh <username>@robin.<rest of domain name>
-
-3. Enter your password for your account on `robin` when prompted.
-
-## Access `robin` GUI
-
-You can log into the graphical interface of our Mac computer, Robin, remotely. On a Mac machine, e.g. your laptop:
-
-* Log into Pulse Secure
-* Open Finder
-* Open "Connect to Server" dialogue (press CMD+K or navigate menus: Go > Connect to Server)
-* Enter in `vnc://robin.<rest of domain name>` and press "Connect"
-* In the dialog box that appears, enter the name and password of whatever account you want to use
-* This will open up a program called "Screen Sharing" where you can use your mouse and keyboard to interact with Robin as if you are sitting in front of it.
-
-Some things to keep in mind:
-* This will allow you to control the screen on the Robin desktop in 103 Clapp. If the monitor is turned on it will look like a ghost is using the computer--and anyone in 103 Clapp could see what you are doing!
-* If one user account is using the screen on the desktop and another account tries to log in, the screen sharing program will notify you. In that case, select the “log in as yourself” option in the notification box, and a new screen will be created that doesn’t show up on the desktop.
-* For security, it is good practice to log out when you are finished with the Robin GUI. To log out, literally log out on the shared screen itself, e.g. click on the Apple menu on the screen share > Log out. It's not enough to just close the screen sharing program. For some tasks it may not be possible or desirable to log out (e.g. running a program in the background). In that case, just lock your screen using the "Lock screen" option in the Apple menu.
-
-## Access `phoebe` GUI
-
-You can log into the graphical interface of our Windows computer, Phoebe, remotely. On a Mac machine, e.g. your laptop:
-
-1. Open the Mac App Store and search for Microsoft Remote Desktop
-2. Install Microsoft Remote Desktop 10
-3. Connect to your JMR-USER Pulse Secure role
-4. Open Microsoft Remote Desktop
-5. Open Connections > Add PC and use the following settings:
-   * PC name: the IP address of Robin
-   * Friendly name: anything (e.g. Phoebe)
-6. Click "add" then double click on the computer icon to connect. Ignore any warnings that might pop up.
-7. Log out of your account when you are finished to close the window
+# General computing info
 
 ## Configure an SSH alias
 If the idea of typing in a long address every time you SSH doesn't excite you, it's easy to set up a simple SSH alias so that you can log into Robin with the command `ssh robin` or the [Center for Research Computing](https://crc.pitt.edu/)'s `h2p` cluster located at `h2p.crc.pitt.edu`. You need to be added to these machines before you can access them.
@@ -88,6 +37,7 @@ If the idea of typing in a long address every time you SSH doesn't excite you, i
 3. Now write your file and exit back to the terminal.
 
 ## Configure an SSH keypair
+
 If you also don't want to type in a password every time you log in, you can set up an automatic login from your personal laptop using a keypair. (Only do this if you're certain your personal computer is secure!) These steps work for both `robin` and the cluster. These steps assume you have already configured an SSH alias (above).
 
 1. If you don't already have an ssh keypair, generate a keypair by running this command on your personal computer, then pressing `return` 3x:
@@ -108,10 +58,40 @@ If you also don't want to type in a password every time you log in, you can set 
 If you have followed both the alias and SSH keypair steps above, you can login without typing a password by simply typing `ssh robin` or `ssh h2p`.
 
 
-## Cluster usage notes
+## Mount network hard drive to personal computer
+
+You can mount a hard drive on the VPN (i.e., `rook`) such that you can access it as if it is a hard drive connected to your personal computer.
+
+* Log into Pulse Secure
+* Navigate to Finder > Go > Connect to Server (or cmd+K)
+* Use `ifconfig` on the desired device to find the IP address or server name
+* Enter smb://server.name or smb://ip_address... into the prompt to connect
+* If necessary, enter your username and password for the remote disk/system
+
+To allow remote access to a folder from a Mac, such as a folder on Robin, follow [these instructions](https://support.apple.com/guide/mac-help/set-up-file-sharing-on-mac-mh17131/mac). Note that the path to a shared folder via smb is based on its "shared name" rather than the folder's path on the remote host. For example, `smb://robin.bio.pitt.edu/myfolder` rather than `smb://robin.bio.pitt.edu/Volumes/lacie/projects1/me/myfolder`
+
+In order to mount new storage `emu` please follow the above instructions but replace smb with nfs on step 4. That is
+* Enter `nfs://snowy_ip_address/media/emu` into the prompt to connect 
+
+It would get mounted on your machine as a drive and would be shown in Finder or can be accessed directly at `/Volumes/emu`.
+
+
+
+
+
+
+
+
+# Cluster-specific info 
+
+
 We have allocations on the h2p (Hail To Pitt) and Bridges-2 computing clusters. Both use the SLURM workload management systems, but there are some differences in how they are used. User guides for [h2p](https://crc.pitt.edu/resources/h2p-user-guide) and [Bridges-2](https://www.psc.edu/resources/bridges-2/user-guide-2-2/).
 
-### SSH into a cluster
+## Using h2p
+
+H2P is the Pitt CRC's cluster. Justin needs to request an account to give you access.
+
+### SSH into H2P
 
 Get onto the cluster with 
 ```
@@ -242,25 +222,6 @@ Some useful commands allow you to check on the status of the cluster and your su
 
 Another way to check the status of your job is to inspect the output, e.g. `cat my_script.out`. The output file will not be created until the job is running on the cluster. In some cases, we have found that the output file is not created or populated until the script runs--this can be confusing if your job times out before the output file is created.
 
-## Mount network hard drive to personal computer
-
-You can mount a hard drive on the VPN (i.e., `rook`) such that you can access it as if it is a hard drive connected to your personal computer.
-
-* Log into Pulse Secure
-* Navigate to Finder > Go > Connect to Server (or cmd+K)
-* Use `ifconfig` on the desired device to find the IP address or server name
-* Enter smb://server.name or smb://ip_address... into the prompt to connect
-* If necessary, enter your username and password for the remote disk/system
-
-To allow remote access to a folder from a Mac, such as a folder on Robin, follow [these instructions](https://support.apple.com/guide/mac-help/set-up-file-sharing-on-mac-mh17131/mac). Note that the path to a shared folder via smb is based on its "shared name" rather than the folder's path on the remote host. For example, `smb://robin.bio.pitt.edu/myfolder` rather than `smb://robin.bio.pitt.edu/Volumes/lacie/projects1/me/myfolder`
-
-In order to mount new storage `emu` please follow the above instructions but replace smb with nfs on step 4. That is
-* Enter `nfs://snowy_ip_address/media/emu` into the prompt to connect 
-
-It would get mounted on your machine as a drive and would be shown in Finder or can be accessed directly at `/Volumes/emu`.
-
-
-
 ## Interactive session
 
 Start an interactive bash session with one core, for 2 hours (more info [here](https://crc.pitt.edu/resources/htc-cluster/interactive-jobs)): `srun -n1 -t02:00:00 --pty bash`
@@ -276,6 +237,59 @@ Some tips on filling out this form:
 * If your computer has a built-in Ethernet port, find the port's MAC address. Note that this is different from your computer's WiFi MAC address.
 * If your computer does not have a built-in Ethernet port, you need an Ethernet adapter. Plug in your adapter and find its MAC address.
         * On an Apple computer, find the MAC address by opening the "Network Utility" program > clicking on "Info" > selecting the adapter in the drop-down menu. The "Hardware Address" listed here is the MAC address of your Ethernet port. -->
+
+
+
+## SSH into `robin`: 
+Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
+
+We will also have to ask for you to be added to the JMR-USER VPN role.
+
+To SSH, 
+1. Get onto the JMR-USER VPN using Pulse Secure. (You'll have to select the JMR-USER role.) :
+
+   * Download Pulse Secure
+   * Make a new connection named "Pitt VPN" with server `sremote.pitt.edu`.
+   * Connect to the connection. Read the instructions on which secondary password to use for Duo authentication
+   * Enter your Pitt username and password.
+   * Select the JMR-USER Lab role after completing the Duo login
+   
+2. SSH into `robin` with the lab username:
+
+        ssh <username>@robin.<rest of domain name>
+
+3. Enter your password for your account on `robin` when prompted.
+
+## Access `robin` GUI
+
+You can log into the graphical interface of our Mac computer, Robin, remotely. On a Mac machine, e.g. your laptop:
+
+* Log into Pulse Secure
+* Open Finder
+* Open "Connect to Server" dialogue (press CMD+K or navigate menus: Go > Connect to Server)
+* Enter in `vnc://robin.<rest of domain name>` and press "Connect"
+* In the dialog box that appears, enter the name and password of whatever account you want to use
+* This will open up a program called "Screen Sharing" where you can use your mouse and keyboard to interact with Robin as if you are sitting in front of it.
+
+Some things to keep in mind:
+* This will allow you to control the screen on the Robin desktop in 103 Clapp. If the monitor is turned on it will look like a ghost is using the computer--and anyone in 103 Clapp could see what you are doing!
+* If one user account is using the screen on the desktop and another account tries to log in, the screen sharing program will notify you. In that case, select the “log in as yourself” option in the notification box, and a new screen will be created that doesn’t show up on the desktop.
+* For security, it is good practice to log out when you are finished with the Robin GUI. To log out, literally log out on the shared screen itself, e.g. click on the Apple menu on the screen share > Log out. It's not enough to just close the screen sharing program. For some tasks it may not be possible or desirable to log out (e.g. running a program in the background). In that case, just lock your screen using the "Lock screen" option in the Apple menu.
+
+## Access `phoebe` GUI
+
+You can log into the graphical interface of our Windows computer, Phoebe, remotely. On a Mac machine, e.g. your laptop:
+
+1. Open the Mac App Store and search for Microsoft Remote Desktop
+2. Install Microsoft Remote Desktop 10
+3. Connect to your JMR-USER Pulse Secure role
+4. Open Microsoft Remote Desktop
+5. Open Connections > Add PC and use the following settings:
+   * PC name: the IP address of Robin
+   * Friendly name: anything (e.g. Phoebe)
+6. Click "add" then double click on the computer icon to connect. Ignore any warnings that might pop up.
+7. Log out of your account when you are finished to close the window
+
 
 ## Using Bridges-2
 
