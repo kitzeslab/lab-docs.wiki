@@ -26,10 +26,6 @@ Set up an SSH key if you want:
 * Change the url of your origin to the SSH url using `git remote set-url origin <new_url>`
 
 [back to top](#table-of-contents)
-# Pull changes
-
-
-[back to top](#table-of-contents)
 # Developing with branches
 
 If you're working on an ongoing bug fix or new feature implementation, use a separate, descriptively named branch. 
@@ -61,6 +57,11 @@ $ git checkout -b <new_branch_name>
 $ git checkout <branch_name>
 ```
 
+Add all changes - helpful if many files have been deleted
+
+```
+git add -u
+```
 
 ### Workflow
 
