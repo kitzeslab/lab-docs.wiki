@@ -24,6 +24,7 @@ Table of contents:
   * Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
 * [Datasets and drives](https://docs.google.com/spreadsheets/d/15GlOO3d76q5PweilC7NqJnCeS9qvG2QcRApPY5wuX4U/edit#gid=1520972385) - locations of our ARU and annotated datasets
 * [Log of analyses](https://docs.google.com/spreadsheets/d/1LdeV9WXHVt7MDR89ceWbYMVGODyI3E6mDsvIPo1GfWg/edit#gid=0) - log of all of our machine learning training, prediction, stats
+* Setting up your backups on OneDrive
 
 
 ## Resources for the lab to get you
@@ -33,7 +34,6 @@ Physical resources:
   * --> Access Clapp 103 (by sending card 2P number and 5-digit code to Dave Malicki)
 * Office supplies
 * Hardware: computer, external hard drive, monitors
-* Software: Backblaze subscription
 * Purchase any needed books or tutorials
 
 Computing resources:
@@ -61,6 +61,7 @@ Accounts you should create on your own:
 * Zotero account
 * GitHub account
 * LastPass account (use Pitt's offer to get free premium access)
+* OneDrive account (all your data should be backed up using OneDrive)
 
 Additional account setup you might want to do:
 * Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
@@ -75,13 +76,13 @@ Here is a list of software you may or may not need to install and how to install
 * [Zotero + browser connector](https://www.zotero.org/download/)
 * Zoom
 * Slack
-* Pulse Secure (optional - only needed if using VPN)
+* [Pulse Secure (optional - only needed if using VPN)] - NO LONGER IS CORRECT, NEED TO UPDATE
   - Pitt students & staff:
     * Go to https://software.pitt.edu/ OR log in to my.pitt.edu and find "Software Download Service"
     * Search for Pulse VPN Desktop Client
   - Temporary employees:
     * Grab from [this link](http://technology.pitt.edu/software/pulse-client-installers)
-* Microsoft Office (optional)
+* Microsoft Office
   - Pitt students and staff:
     * Log in to [my.pitt.edu](https://www.my.pitt.edu/)
     * Click on "Office 365" in the right menu
@@ -99,6 +100,7 @@ If you want to do programming on your own computer, here are some suggested opti
 * (Mac) Python & module manager: [Anaconda/conda](https://conda.io/docs/user-guide/install/macos.html)
 * (Mac) Manage packages outside Python ecosystem: [HomeBrew](https://brew.sh/)
 * iTerm2
+* Visual Studio Code
 
 
 ## Readings and tutorials
