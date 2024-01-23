@@ -1,7 +1,13 @@
 # Table of contents
+* [Learn the basics](#learn-the-basics)
 * [Initial setup](#initial-setup)
 * [Pull upstream changes](#pull-upstream-changes)
 * [Developing with branches](#developing-with-branches)
+
+
+# Learn the basics
+
+Follow [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you are a first-time user, or need a refresher on how to use Git.
 
 
 # Initial setup
@@ -18,19 +24,6 @@ Set up an SSH key if you want:
 * Copy your public key from `~/.ssh/id_rsa.pub` (create key with `ssh-keygen`)
 * Find the SSH url of your repository by clicking on the "clone" button in the repo and "Use SSH" in the upper right corner of the dialogue box
 * Change the url of your origin to the SSH url using `git remote set-url origin <new_url>`
-
-# TODO
-
-Rewrite this with the following instructions:
-* How to clone 
-* How to stay up-to-date
-* How to switch branches
-* How to push your changes
-
-
-## Learn the basics
-
-Follow [Justin's lesson on Git](http://datasci.kitzes.com/lessons/git/) if you are a first-time user, or need a refresher on how to use Git.
 
 [back to top](#table-of-contents)
 # Pull changes
