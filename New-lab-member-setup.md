@@ -30,7 +30,7 @@ Table of contents:
 
 **Asking for help**
 * Orientation: always ask anyone in the lab for help, the sooner we can help you get "unstuck" the better
-* Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Pitt IT (email your question to Pitt IT Help Desk <helpdesk `at` pitt `dot` edu> - if it is bio department or lab-specific it is often helpful to ask for it to be assigned to Eric)
+* Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Pitt IT (email your question to Pitt IT Help Desk <helpdesk `at` pitt `dot` edu> - if it is bio department or lab-specific it is often helpful to ask for it to be assigned to Eric Polinko)
 * Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
 
 Next steps
