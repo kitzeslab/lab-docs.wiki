@@ -1,3 +1,7 @@
+# Justin's classses
+
+If Justin is teaching a class, it will usually be possible to sit in on the class even without formally enrolling. There are video recordings available from previous classes that Justin has taught.
+
 # Using Pitt's staff benefit to take classes
 
 To search for classes:
