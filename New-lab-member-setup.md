@@ -89,12 +89,7 @@ Software to install: not all of these are required for every lab member and some
 * [Zotero + browser connector](https://www.zotero.org/download/)
 * Zoom
 * Slack
-* [Pulse Secure (optional - only needed if using VPN)] - NO LONGER IS CORRECT, NEED TO UPDATE
-  - Pitt students & staff:
-    * Go to https://software.pitt.edu/ OR log in to my.pitt.edu and find "Software Download Service"
-    * Search for Pulse VPN Desktop Client
-  - Temporary employees:
-    * Grab from [this link](http://technology.pitt.edu/software/pulse-client-installers)
+* Global Protect (OPTIONAL: the Pitt VPN system. Only needed if you want to work from home and need remote access to the computers in the lab). Follow set-up instructions on the [Pitt IT website](https://services.pitt.edu/TDClient/33/Portal/KB/ArticleDet?ID=293).
 * Microsoft Office
   - Pitt students and staff:
     * Log in to [my.pitt.edu](https://www.my.pitt.edu/)
