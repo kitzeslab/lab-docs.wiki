@@ -175,7 +175,7 @@ Read the Field Safety Manual in the Google Drive folder and the [Pitt Biological
 
 Each week, there are 2 seminars that you can attend if interested.
 * Mondays 11AM-12PM there is a departmental seminar in A221 Langley Hall. These talks are normally by invited speakers - but the topics are often molecular biology and not necessarily relevant/interesting to us.
-* Wednesdays 12PM-1PM in A219B Langley Hall there is an Ecology & Evolution seminar. These are normally talks by E&E graduate students, with a few invited speakers each term. These are more likely to be relevant to our work. The 2023-2024 schedule is [here.](https://docs.google.com/spreadsheets/d/1IKow4D4hmxp7XEtvVCsmQ4sfBNZuc--48yb7miMX4pU/edit#gid=1597903456)
+* Wednesdays 12PM-1PM in A219B Langley Hall there is an Ecology & Evolution seminar. These are normally talks by E&E graduate students, with a few invited speakers. These are more likely to be relevant to our work. The 2023-2024 schedule is [here.](https://docs.google.com/spreadsheets/d/1IKow4D4hmxp7XEtvVCsmQ4sfBNZuc--48yb7miMX4pU/edit#gid=1597903456)
 
 
 ## Leaving
