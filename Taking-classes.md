@@ -1,6 +1,9 @@
-# Justin's classses
+# Justin's classes
 
-If Justin is teaching a class, it will usually be possible to sit in on the class even without formally enrolling. There are video recordings available from previous classes that Justin has taught.
+If Justin is teaching a class, it will usually be possible to sit in on the class even without formally enrolling. There are video recordings available from previous classes that Justin has taught. Ask Justin if you want access to these videos. The courses are:
+* Advanced biostatistics
+* Hierarchical Modeling
+* How to write a paper 
 
 # Using Pitt's staff benefit to take classes
 
