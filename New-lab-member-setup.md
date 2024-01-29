@@ -76,7 +76,7 @@ Accounts you should create on your own:
     * Fill in your information
 * Zotero account
 * GitHub account
-* LastPass account (use Pitt's offer to get free premium access) 
+* LastPass account (use [Pitt's offer](https://lastpass.com/partnerpremium/pitt) to get free premium access) 
 
 Additional account setup you might want to do:
 * Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
