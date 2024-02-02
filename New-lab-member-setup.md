@@ -66,6 +66,7 @@ Kitzes Lab accounts/groups/subscriptions on:
 * LastPass passwords
 * Kitzes Lab and JAKLAB GitHub organizations + OpenSoundscape
 * Raven Lite & Pro (pinned on #internal on Slack)
+* Weights and Biases
 
 ## Set up on your own
 
@@ -77,6 +78,7 @@ Accounts you should create on your own:
 * Zotero account
 * GitHub account
 * LastPass account (use [Pitt's offer](https://lastpass.com/partnerpremium/pitt) to get free premium access) 
+* Weights and Biases (https://wandb.ai)
 
 Additional account setup you might want to do:
 * Set up computing resources using [the manual on this wiki](https://github.com/kitzeslab/lab-docs/wiki/Computing-resources)
