@@ -56,7 +56,7 @@ Accounts for the lab to help you set up:
 * Robin, Phoebe, and Snowy (create by using Pitt UN/PW to log in on the physical machine)
 * Lab VPN (by emailing Eric Polinko)
 * Pittsburgh Supercomputing Center (see computing resources setup)
-* University of Pittsburgh's Center for Research Computing (CRC) - [Justin request here](https://crc.pitt.edu/add-a-user)
+* University of Pittsburgh's Center for Research Computing (CRC) - [Justin request here](https://crc.pitt.edu/sponsored_account)
 
 Kitzes Lab accounts/groups/subscriptions on:
 * Slack
