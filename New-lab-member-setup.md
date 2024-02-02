@@ -26,7 +26,7 @@ Table of contents:
   * Project codes
   * Setting goals with Justin's check-in system
   * Other categories: Reading, misc
-* Pitt's hours entry system
+* Pitt's hours entry system (Pitt Worx; hours must be submitted regularly or pay will be delayed)
 
 **Asking for help**
 * Orientation: always ask anyone in the lab for help, the sooner we can help you get "unstuck" the better
