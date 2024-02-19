@@ -1,3 +1,11 @@
+## Readthedocs autodoc building
+
+The branches that are automatically built can be set up at:
+
+https://readthedocs.org/dashboard/
+
+(login with kitzeslab account) 
+
 ## Release process documentation
 
 Steps for every release
