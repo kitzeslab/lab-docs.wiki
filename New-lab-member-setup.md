@@ -106,6 +106,7 @@ Software to install: not all of these are required for every lab member and some
 * Raven
   - Download program (see #internal on Slack for links)
   - Activate subscription with lab subscription code and email (see #internal on Slack)
+* Backblaze (ask Justin to set up a Backblaze account for you, for backing up your mac) 
 
 If you want to do programming on your own computer, here are some suggested optional downloads for Mac. You'll also be able to SSH into our lab computer to program from it.
 
