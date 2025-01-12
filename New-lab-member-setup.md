@@ -44,6 +44,13 @@ Next steps
 
 ## Resources for the lab to get you
 
+For academic visitors & volunteers (Justin should do these steps):
+* Need to complete export control form via Matt Rager
+* Paragraph to put in the invitation letter that goes over what the visitor will be doing, along with the official dates of the unpaid visit
+* Copy of the CV/resume from the visitor
+* Sponsored Pitt account, if needed (request through the help desk and write “Please assign to Dietrich IT").
+* For sponsored Pitt account email Hernán with a message confirming Justin is sponsoring account, and containing user's first/last name & DOB
+
 Physical resources:
 * A programmable Pitt ID (with 5-digit number on the back)
   * --> Access Clapp 103 (by sending card 2P number and 5-digit code to Dave Malicki)
@@ -52,7 +59,6 @@ Physical resources:
 * Purchase any needed books or tutorials
 
 Accounts for the lab to help you set up:
-* Sponsored Pitt account, if needed (request through the help desk and write “Please assign to Dietrich IT").
 * Robin, Phoebe, and Snowy (create by using Pitt UN/PW to log in on the physical machine)
 * Lab VPN (by emailing Eric Polinko)
 * Pittsburgh Supercomputing Center (see computing resources setup)
