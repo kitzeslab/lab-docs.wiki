@@ -48,8 +48,7 @@ For academic visitors & volunteers (Justin should do these steps):
 * Need to complete export control form via Matt Rager
 * Paragraph to put in the invitation letter that goes over what the visitor will be doing, along with the official dates of the unpaid visit
 * Copy of the CV/resume from the visitor
-* Sponsored Pitt account, if needed (request through the help desk and write “Please assign to Dietrich IT").
-* For sponsored Pitt account email Hernán with a message confirming Justin is sponsoring account, and containing user's first/last name & DOB
+* Once this is done, Pitt should create a sponsored Pitt account for the visitor
 
 Physical resources:
 * A programmable Pitt ID (with 5-digit number on the back)
