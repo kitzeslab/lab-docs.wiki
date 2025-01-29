@@ -123,6 +123,7 @@ If you want to do programming on your own computer, here are some suggested opti
 
 ## Readings and tutorials
 **General lab info**:
+* [Bioacoustics Resource Page](https://docs.google.com/document/d/10APGahxU_GJewO8mkN2wzG0y-LHw3p_TAcYJDdHAQmg/edit?tab=t.0)
 * [The Kitzes Lab Launchpad](https://docs.google.com/spreadsheets/d/1jiXCMHzZsG60YhxTN8a7-a_Wjbv3hm_mgyYUQD3ejXo/edit#gid=0)
 
 **Everyone:**
