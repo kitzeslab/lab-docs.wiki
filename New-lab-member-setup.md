@@ -140,7 +140,7 @@ Python learning options:
 * More general Python tutorial at [Udemy](https://www.udemy.com/course/complete-python-bootcamp/)
 * [DataCamp](https://www.datacamp.com/) - Intro to Python; Python for R users; Intro to deep learning in Python; etc. - there is a 3 month free membership for students, shell built into the system that you can type code into directly on the website
 * Find a tutorial/course, e.g. at http://codecademy.com
-* Read the OpenSoundscape documentation at http://opensoundscape.com
+* Read the OpenSoundscape documentation at http://opensoundscape.org
 
 **Folks who will be using AudioMoths:**
 * Basic intro from Open Acoustic Devices - https://www.openacousticdevices.info/getting-started
