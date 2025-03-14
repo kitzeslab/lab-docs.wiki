@@ -75,9 +75,11 @@ Example:
 This package allows you run programs in the background. Use this for long programs that you'd like to keep running, even if you leave, exit your SSH session, etc.
 
 * New tmux session: `tmux new -s <descriptive-session-name>`
+  * Or just type `tmux` and the session will be given a number
 * Detach from session: ^B then D
 * View sessions: `tmux ls`
 * Reattach to session: `tmux attach -t <descriptive-session-name>`
+* Enable scrolling in a session using your mouse: `ctrl b :` to get into command mode, and `setw -g mouse on` to enable scrolling
 
 
 ## Configure an SSH alias
