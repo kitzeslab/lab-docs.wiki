@@ -8,6 +8,7 @@
 * [Links to protocols and resources](https://github.com/kitzeslab/lab-docs/wiki/Deployment-and-Data-management)
 
 #### Reference
+* [Python tips](https://github.com/kitzeslab/lab-docs/wiki/Python-tips)
 * [Using Git](https://github.com/rhine3/lab-admin/wiki/Using-Git)
 * [Code style notes](https://github.com/rhine3/lab-admin/wiki/Code-style-notes)
 * [R (external link)](https://mikoontz.github.io/data-carpentry-week/)
