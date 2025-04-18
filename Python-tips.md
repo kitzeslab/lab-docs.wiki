@@ -1,5 +1,3 @@
-# Python tips
-
 Sam's configuration parameters put in the cell at the top of figure-making notebooks. This may be useful when creating figures for manuscripts, or just for Python Notebooks in general.
 
 ```
