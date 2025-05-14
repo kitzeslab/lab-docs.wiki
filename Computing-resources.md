@@ -669,20 +669,31 @@ To monitor the GPU/CPU usage of a job on the cluster, you can use the same `nvid
 
 
 
-
-
-
 ## Use Snowy
 Snowy is a local GPU machine that we use as a server and workhorse for GPU and CPU heavy tasks.
 
 You can access Snowy via SSH. Look at the lab's IP address list if you need snowy's IP address.
 
-Ask Sam if you need login credentials for snowy.
+### SSH into Snowy
 
-## File Structures
-We use the ~/projects folder as a home directory for projects. Create a subfolder with your username, and then further subfolders for each project. For instance, ~/projects/sml161/SONG50_i_now_speak_raven
+1. Ask Louis to give you login credentials for snowy
 
-## Setting up a python environment
+2. Get onto our lab's VPN using GlobalProtect
+
+   * Ask for someone in the lab to open a ticket to get you added to our lab's VPN role
+   * Download GlobalProtect - look up the link to download it on the Pitt Software Download Service
+   * Log in via GlobalProtect - enter your Pitt username and password, read the instructions for Duo authentication
+
+3. SSH into the server, e.g., `snowy` with your username:
+
+        ssh <username>@snowy.<rest of domain name>
+
+4. Enter your password for your account on `snowy` when prompted.
+
+### File Structures
+We use the `~/projects` folder as a home directory for projects. Create a subfolder with your username, and then further subfolders for each project. For instance, `~/projects/sml161/SONG50_i_now_speak_raven`
+
+### Setting up a python environment
 Python environments are managed with conda. Always install pip in a new environment. Name environments starting with your Pitt username or initials, ie sml161_py37env.
 
 First, [install Miniconda](https://conda.io/projects/conda/en/stable/user-guide/install/linux.html) using the following steps.
@@ -703,10 +714,10 @@ conda create -n username_environmentName python=3.8 pip
 # Activate your environment to install packages
 conda activate username_environmentName
 
-#if desired, install opensoundscape:
-pip install opensoundscape==0.10.0
+# If desired, install the most recent version of OpenSoundscape:
+pip install opensoundscape==VERSION_NUMBER_GOES_HERE
 
-# to use Snowy's GPUs you need to install PyTorch in a very specific way 
+# To use Snowy's GPUs you need to install PyTorch in a very specific way 
 
 (last updated October 2023)
 # this often changes, and we need to update the strategy regularly
@@ -747,7 +758,7 @@ To make a conda environment available in JupyterLab, use
 
 replacing `environment_name` with the name of your conda environment.
 
-### remove a python environment
+### Remove a python environment
 
 ```
 conda env remove -n env_name
@@ -768,24 +779,9 @@ Failed to initialize NVML: Driver/library version mismatch
 ## Use `robin`
 
 
-Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
+Our lab Mac server, `robin`, can be used for data storage and small analyses. It is no longer connected to the internet.
 
 We will also have to ask for you to be added to our lab's VPN role.
-
-To SSH,
-
-1. Get onto our lab's VPN using GlobalProtect
-
-   * Ask for someone in the lab to open a ticket to get you added to our lab's VPN role
-   * Download GlobalProtect - look up the link to download it on the Pitt Software Download Service
-   * Log in via GlobalProtect - enter your Pitt username and password, read the instructions for Duo authentication
-
-2. SSH into `robin` with the lab username:
-
-        ssh <username>@robin.<rest of domain name>
-
-3. Enter your password for your account on `robin` when prompted.
-
 
 ### Access `robin` GUI
 
