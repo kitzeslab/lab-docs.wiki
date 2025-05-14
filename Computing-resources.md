@@ -741,8 +741,7 @@ Note 2: if your environment is using the wrong ffmpeg (you might get no backend 
 * Start jupyter lab by running on port 8080 or any unused port. You will automatically be reassigned a different port if the one you request is already in use. Take note of the URL that is printed.
 ```
 jupyter lab --no-browser --port=8080
-# jupyter-lab --no-browser --port=8080 #outdated command
-
+# jupyter-lab --no-browser --port=8080 #outdated command?
 ```
 
 * In a new browser window, use SSH to connect a local port (for instance, 8080) to the port Jupyter is running on (from the command above, by default also 8080). Use snowy's username and IP address, and provide the password if prompted.
