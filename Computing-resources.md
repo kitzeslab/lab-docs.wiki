@@ -91,8 +91,8 @@ If the idea of typing in a long address every time you SSH doesn't excite you, i
 
 2. Insert these lines with your own Pitt username after `User`, and the correct domain name for HostName. Note that each indented line must be tabbed, not spaced.
 
-        Host robin #or h2p for cluster
-                HostName %h.<rest of domain name> #rest of domain name is crc.pitt.edu for cluster
+        Host snowy #or h2p for cluster, bridges2 for bridges2
+                HostName %h.<rest of domain name> #rest of domain name = the part of the domain name that doesn't include "snowy" or "h2p" or "bridges2"
                 ForwardX11 yes
                 ForwardX11Trusted yes
                 Compression yes
