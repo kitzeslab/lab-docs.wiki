@@ -13,9 +13,9 @@ General computing
 Cluster-specific info
 * [Use h2p](#use-h2p), Pitt CRC's computing cluster
 * [Use Bridges-2 HPC](#use-bridges-2), Pitt Supercomputing Center's computing cluster
-* [Use Snowy](#use-snowy), the lab computational server
-* [Use `robin`](#use-robin), the lab Mac server
+* [Use Snowy](#use-snowy), the lab Linux computational server
 * [Use `phoebe`](#use-phoebe), the lab Windows server
+* [Use `robin`](#use-robin), an extra Mac desktop
 
 
 
@@ -772,35 +772,6 @@ Failed to initialize NVML: Driver/library version mismatch
 
 
 
-
-
-
-
-## Use `robin`
-
-
-Our lab Mac server, `robin`, can be used for data storage and small analyses. It is no longer connected to the internet.
-
-We will also have to ask for you to be added to our lab's VPN role.
-
-### Access `robin` GUI
-
-You can log into the graphical interface of our Mac computer, Robin, remotely. On a Mac machine, e.g. your laptop:
-
-* Log into Pulse Secure
-* Open Finder
-* Open "Connect to Server" dialogue (press CMD+K or navigate menus: Go > Connect to Server)
-* Enter in `vnc://robin.<rest of domain name>` and press "Connect"
-* In the dialog box that appears, enter the name and password of whatever account you want to use
-* This will open up a program called "Screen Sharing" where you can use your mouse and keyboard to interact with Robin as if you are sitting in front of it.
-
-Some things to keep in mind:
-* This will allow you to control the screen on the Robin desktop in 103 Clapp. If the monitor is turned on it will look like a ghost is using the computer--and anyone in 103 Clapp could see what you are doing!
-* If one user account is using the screen on the desktop and another account tries to log in, the screen sharing program will notify you. In that case, select the “log in as yourself” option in the notification box, and a new screen will be created that doesn’t show up on the desktop.
-* For security, it is good practice to log out when you are finished with the Robin GUI. To log out, literally log out on the shared screen itself, e.g. click on the Apple menu on the screen share > Log out. It's not enough to just close the screen sharing program. For some tasks it may not be possible or desirable to log out (e.g. running a program in the background). In that case, just lock your screen using the "Lock screen" option in the Apple menu.
-
-
-
 ## Use `phoebe` 
 
 You can log into the graphical interface of our Windows computer, Phoebe, remotely. On a Mac machine, e.g. your laptop:
@@ -814,3 +785,12 @@ You can log into the graphical interface of our Windows computer, Phoebe, remote
    * Friendly name: anything (e.g. Phoebe)
 6. Click "add" then double click on the computer icon to connect. Ignore any warnings that might pop up.
 7. Log out of your account when you are finished to close the window
+
+
+
+
+## Use `robin`
+
+Our lab Mac server, `robin`, can be used for data storage and small analyses. It is no longer connected to the internet, so it can only be used for hardware tasks (e.g. formatting SD cards)
+
+
