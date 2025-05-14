@@ -104,13 +104,13 @@ If the idea of typing in a long address every time you SSH doesn't excite you, i
 
 If you also don't want to type in a password every time you log in, you can set up an automatic login from your personal laptop using a keypair. (Only do this if you're certain your personal computer is secure!) These steps work for both `robin` and the cluster. These steps assume you have already configured an SSH alias (above).
 
-1. If you don't already have an ssh keypair, generate a keypair by running this command on your personal computer, then pressing `return` 3x:
+1. Log in to GlobalProtect
+
+2. If you don't already have an ssh keypair, generate a keypair by running this command on your personal computer, then pressing `return` 3x:
 
         ssh-keygen
 
-2. Install `ssh-copy-id` on your personal computer. Mac users: you may need to install [Homebrew](https://brew.sh/) first.
-
-3. Connect to the VPN with the JMR-USER role.
+3. Install `ssh-copy-id` on your personal computer. Mac users: you may need to install [Homebrew](https://brew.sh/) first.
 
 4. Use `ssh-copy-id` on your personal computer to copy the public key to your home directory on `robin` or `h2p`:
 
@@ -124,7 +124,7 @@ If you have followed both the alias and SSH keypair steps above, you can login w
 
 ## Mount network hard drive to personal computer
 
-You can mount a hard drive on the VPN (i.e., `rook`) such that you can access it as if it is a hard drive connected to your personal computer.
+You can mount a drive on a computer that you can connect to virtually such that you can access it as if it is a hard drive connected to your personal computer.
 
 * Log into Pulse Secure
 * Navigate to Finder > Go > Connect to Server (or cmd+K)
@@ -770,16 +770,15 @@ Failed to initialize NVML: Driver/library version mismatch
 
 Our lab Mac server, `robin`, can be used for data storage and small analyses. If you don't already have an account, create one by logging into your Pitt computing account while physically sitting at `robin` (not via SSH).
 
-We will also have to ask for you to be added to the JMR-USER VPN role.
+We will also have to ask for you to be added to our lab's VPN role.
 
 To SSH,
-1. Get onto the JMR-USER VPN using Pulse Secure. (You'll have to select the JMR-USER role.) :
 
-   * Download Pulse Secure
-   * Make a new connection named "Pitt VPN" with server `sremote.pitt.edu`.
-   * Connect to the connection. Read the instructions on which secondary password to use for Duo authentication
-   * Enter your Pitt username and password.
-   * Select the JMR-USER Lab role after completing the Duo login
+1. Get onto our lab's VPN using GlobalProtect
+
+   * Ask for someone in the lab to open a ticket to get you added to our lab's VPN role
+   * Download GlobalProtect - look up the link to download it on the Pitt Software Download Service
+   * Log in via GlobalProtect - enter your Pitt username and password, read the instructions for Duo authentication
 
 2. SSH into `robin` with the lab username:
 
