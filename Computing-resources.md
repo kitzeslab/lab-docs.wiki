@@ -697,6 +697,7 @@ We use the `~/projects` folder as a home directory for projects. Create a subfol
 Python environments are managed with conda. Always install pip in a new environment. Name environments starting with your Pitt username or initials, ie sml161_py37env.
 
 First, [install Miniconda](https://conda.io/projects/conda/en/stable/user-guide/install/linux.html) using the following steps.
+* Log in to your Snowy account
 * Find the latest installer for the needed Python version [here](https://docs.conda.io/en/latest/miniconda.html#linux-installers)
 * Use `wget` in the terminal and copy and paste the link to download the installer, e.g. `wget https://repo.anaconda.com/miniconda/Miniconda3-py310_23.1.0-1-Linux-x86_64.sh`
 * After the download is complete, use `bash` to start the installer and follow the instructions, e.g. `bash Miniconda3-py310_23.1.0-1-Linux-x86_64.sh`. Make sure to select the option to initialize Miniconda.
