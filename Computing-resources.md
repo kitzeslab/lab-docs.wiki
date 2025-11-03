@@ -152,9 +152,24 @@ To connect to a remote machine, hover your mouse over the relevant connection an
 
 Tip from Davis: on Windows, if you're getting errors during SSH into snowy on VSCode, you may have a ESET security firewall blocking outgoing connections. You can add VS Code as an allowed application through the firewall configuration. 
 
+Detailed instructions for firewall setup on ESET firewall program:
 
+- press f5 to go to advanced setup (alternatively click setup -> advanced setup)
+- On the left click Network access Protection -> Firewall
+- Under this you should see Rules
+- Edit, click on edit to add specific rule
+- Add a New Rule (click add)
 
+Setup as follows:
+- Name: Visual Studio Code
+- Enabled
+- Application: Path (typically C:\Users\<YourUsername>\AppData\Local\Programs\Microsoft VS Code\Code.exe for windows)
+- Direction: Both(Inbound & Outbound)
+- Protocol: TCP & UDP
 
+Click Ok
+
+Click Ok again to apply and close
 
 
 
