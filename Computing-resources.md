@@ -139,6 +139,24 @@ In order to mount new storage `emu` please follow the above instructions but rep
 
 It would get mounted on your machine as a drive and would be shown in Finder or can be accessed directly at `/Volumes/emu`.
 
+## Setting up VS Code for remote development
+
+Install the Remote Explorer extension in VS Code. 
+
+If you are on a Windows machine, you typically want to connect VS code to WSL 2 (windows subsystem for linux)
+
+In the Remote Explorer extension panel, hover over the "SSH" heading and click the + icon to create a new connection. 
+(Note that this is just a visual way of updating your .ssh/config file: your existing remote connections in that file should show up in the Remote Explorer panel automatically!)
+
+To connect to a remote machine, hover your mouse over the relevant connection and click the arrow to connect in the current VS Code window or the second button to connect in a new window. If you don't have an ssh key pair set up for this connection (see above), it will ask you to enter your password to complete the connection. 
+
+Tip from Davis: on Windows, if you're getting errors during SSH into snowy on VSCode, you may have a ESET security firewall blocking outgoing connections. You can add VS Code as an allowed application through the firewall configuration. 
+
+
+
+
+
+
 
 
 ## Change conda environment location
