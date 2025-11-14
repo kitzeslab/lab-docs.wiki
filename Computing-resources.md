@@ -805,6 +805,11 @@ GPU/cuda errors such as this one are often resolved by rebooting the machine (as
 Failed to initialize NVML: Driver/library version mismatch
 ```
 
+If your process tries to use up all the machines memory (RAM), it will be killed by `earlyoom`. This is designed to stop the machine crashing. You can see if your process got killed by running:
+```
+sudo journalctl -u earlyoom | grep sending
+```
+If you see your process in this list, it means it was using too much RAM and had to be killed. This might happen if you tried to get predictions on millions of files. You will need to change your code to use less memory, for example by looping over a smaller subset of the data and saving the predictions to files along the way.
 
 
 ## Use `phoebe` 
