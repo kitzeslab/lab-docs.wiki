@@ -31,7 +31,7 @@ Table of contents:
 **Asking for help**
 * Orientation: always ask anyone in the lab for help, the sooner we can help you get "unstuck" the better
 * Tech issues: ask the lab, and if needed, fill out a help ticket to get help from Pitt IT (email your question to Pitt IT Help Desk <helpdesk `at` pitt `dot` edu> - if it is bio department or lab-specific it is often helpful to ask for it to be assigned to Eric Polinko)
-* Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Dave Malicki. His office is across from the main office.
+* Facilities issues (e.g., a window breaks, or you are locked out with nobody else in the lab): contact Alex Parent. His office is across from the main office.
 
 Next steps
 * Getting you resources: see section below
@@ -52,7 +52,7 @@ For academic visitors & volunteers (Justin should do these steps):
 
 Physical resources:
 * A programmable Pitt ID (with 5-digit number on the back)
-  * --> Access Clapp 103 (by sending card 2P number and 5-digit code to Dave Malicki)
+  * --> Access Clapp 103 (by sending card 2P number and 5-digit code to facilities manager Alex Parent)
 * Office supplies
 * Hardware: computer, external hard drive, monitors, external keyboards/mice, laptop stand, standing desk, anything else you need to feel set up
 * Purchase any needed books or tutorials
