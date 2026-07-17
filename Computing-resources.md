@@ -757,7 +757,7 @@ conda activate username_environmentName
 pip install opensoundscape==VERSION_NUMBER_GOES_HERE
 ```
 
-# To use Snowy's GPUs you need to install PyTorch and/or Tensorflow in a very specific way 
+> To use Snowy's GPUs you need to install PyTorch and/or Tensorflow in a very specific way 
 
 In general, use these two pages to find the package version that is compatible with snowy's cuda version:
 
@@ -769,12 +769,12 @@ To check the current CUDA version, run `nvidia-smi` and look at the upper-right 
 
 Note that the exact package version (and snowy's CUDA version) will change on a regular basis.
 
-if desired, install jupyter-lab
+First `pip uninstall torch torchaudio torchvision tensorflow` then install the exact versions required.
+
+if desired, also install jupyter-lab
 ```
 conda install -c conda-forge jupyterlab
 ```
-
-Note that you need to install pip in the new environment, otherwise, "pip install"-ed packages will be installed in the base environment!
 
 Note 2: if your environment is using the wrong ffmpeg (you might get no backend errors, for instance), it may be that in the above command, conda installed a local ffmpeg but you want to use the system one. It worked for me to simply delete the one in the conda environment, though this is very hacky (`rm -r /home/kitzeslab/miniconda3/envs/opso060/bin/ffmpeg`).
 
