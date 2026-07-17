@@ -723,8 +723,13 @@ You can access Snowy via SSH. Look at the lab's IP address list if you need snow
 
 4. Enter your password for your account on `snowy` when prompted.
 
-### File Structures
-We use the `~/projects` folder as a home directory for projects. Create a subfolder with your username, and then further subfolders for each project. For instance, `~/projects/sml161/SONG50_i_now_speak_raven`
+### File Organization
+We use the `~/projects` folder as a home directory for projects. Create a subfolder with your username, and then further subfolders for each project. For instance, `~/projects/sml161/SONG50_i_now_speak_raven`.
+The home drive is backed up, so this is the place to store all code and critical, small files. You should also ideally sync your code folders to github repositories. Do not put large files/outputs here, like embeddingsor machine learnign model predictions, because the home drive fills up quickly.
+
+Original datasets are stored on /media/emu/datasets, /media/auk/datasets/ and /media/kiwi/datasets and follow specific dataset formatting standards (see google docs [master protocol](https://docs.google.com/document/d/1l0UueU17L2v7BedFyrjpPvE-3ILUyw-0144HEDTvWGY/edit?tab=t.0) )
+
+Intermediate data, such as machine learning model outputs that can be gigabytes in size, are stored in /media/auk/projects/[username]/[project_code] - the folder structure should typically mirror your ~/projects/[username]/[project] structure. This folder is not backed up, so only put reproducible outputs here, not your code! 
 
 ### Setting up a python environment
 Python environments are managed with conda. Always install pip in a new environment. Name environments starting with your Pitt username or initials, ie sml161_py37env.
@@ -751,16 +756,18 @@ conda activate username_environmentName
 # If desired, install the most recent version of OpenSoundscape:
 pip install opensoundscape==VERSION_NUMBER_GOES_HERE
 
-# To use Snowy's GPUs you need to install PyTorch in a very specific way 
+# To use Snowy's GPUs you need to install PyTorch and/or Tensorflow in a very specific way 
 
-(last updated October 2023)
-# this often changes, and we need to update the strategy regularly
-# as of Oct 2024, we can actually just use the most up to date package versions, so you might get the 
-# right version when you just `pip install opensoundscape`. If you get cuda errors try this:
-pip uninstall torch torchvision # remove previous versions
-pip3 install torch torchvision torchaudio
+In general, use these two pages to find the package version that is compatible with snowy's cuda version:
 
-# See this page for possible updates or the correct version for different hardware: https://pytorch.org/get-started/locally/. To check the current CUDA version, run `nvidia-smi` and look at the upper-right of the panel for CUDA Version. As of Oct 2024 we have 12.2 but it works fine with the current torch packages designed for 12.4. 
+Pytorch: https://pytorch.org/get-started/locally/
+
+TensorFlow: https://www.tensorflow.org/install/source#gpu
+
+To check the current CUDA version, run `nvidia-smi` and look at the upper-right of the panel for CUDA Version. As of Oct 2024 we have 12.2 but it works fine with the current torch packages designed for 12.4. 
+
+Note that the exact package version (and snowy's CUDA version) will change on a regular basis.
+
 
 #if desired, install jupyter-lab
 conda install -c conda-forge jupyterlab
